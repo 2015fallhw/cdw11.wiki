@@ -4,9 +4,11 @@
 
 2D 繪圖:
 
+組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
+
 個人 github 倉儲:
 
-個人 pelican 網誌:
+個人 pelican 網誌: http://cdw11-ag100.rhcloud.com/static/blog/40323204-cdw11-bao-gao.html
 
 個人其他連結:
 
