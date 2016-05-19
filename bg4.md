@@ -40,7 +40,7 @@
 
 個人 github pages 網頁:
 
-個人其他連結:
+個人openshift網站:http://cdw11-40323203.rhcloud.com/bg4_40323203/chain
 
 ***
 
