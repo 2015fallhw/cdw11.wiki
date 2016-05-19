@@ -8,10 +8,7 @@
 
 個人 github 倉儲:
 
-個人 pelican 網誌: 
-
 個人其他連結:
-
 
 
 -----------------------------------------------------------
@@ -21,7 +18,7 @@
 
 2D 繪圖:
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40123224/cdw11
 
 個人 github pages 網頁: 
 
@@ -35,7 +32,7 @@
 
 2D 繪圖:
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40123250/cdw11
 
 個人 github pages 網頁:
 
