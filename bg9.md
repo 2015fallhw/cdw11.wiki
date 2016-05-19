@@ -63,11 +63,11 @@
 
 2D 繪圖:
 
-組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
+組別 github 倉儲: 
 
 個人 github 倉儲: 
 
-個人 github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40323253-cdw11-bao-gao.html
+個人 github pages 網頁: 
 
 個人其他連結:
 
