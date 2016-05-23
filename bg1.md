@@ -43,7 +43,7 @@ cdw13:http://40123129-cdw11.rhcloud.com/bg1_40123129_2/twocircle/0/0
 
 個人 github pages 網頁: http://ppt.cc/6UFwh
 
-個人openshift:http://ppt.cc/ofvTZ
+CDW13:http://ppt.cc/ofvTZ
 
 個人其他連結:
 
