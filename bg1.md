@@ -41,9 +41,9 @@ cdw13:http://40123129-cdw11.rhcloud.com/bg1_40123129_2/twocircle/0/0
 
 
 
-個人 github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40123134-cdw11-bao-gao.html
+個人 github pages 網頁: http://ppt.cc/6UFwh
 
-個人openshift:http://python-40123134.rhcloud.com/bg1_40123134_3/twocircle/0/0
+個人openshift:http://ppt.cc/ofvTZ
 
 個人其他連結:
 
