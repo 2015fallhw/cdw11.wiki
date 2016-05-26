@@ -25,7 +25,7 @@
 
 垂直鍊條：http://cdw11bg5-40323206.rhcloud.com/bg5_40323206_2/eighteenthirty
 
-組別 githud 倉儲：https://github.com/michell1995huang/cdw11_g5
+組別 github 倉儲：https://github.com/michell1995huang/cdw11_g5
 
 個人 github 倉儲:
 
