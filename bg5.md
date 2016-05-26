@@ -68,8 +68,8 @@
 
 ---------------------------------------
 40323253 
-
-2D 繪圖(垂直鍊條): http://cdw11bg5-40323206.rhcloud.com/bg5_40323253_1/eighteenthirty
+ 
+2D 繪圖(垂直鍊條):
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
