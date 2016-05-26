@@ -75,7 +75,7 @@
 
 個人 github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40323253-cdw11-bao-gao.html
 
-個人其他連結:
+其他連結: http://imgur.com/
 
 ---------------------------------------
 40323255
