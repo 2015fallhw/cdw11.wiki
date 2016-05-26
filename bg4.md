@@ -76,8 +76,9 @@
 
 個人 github pages 網頁: 
 
-1.cdw11作業: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw11-bao-gao.html
-
+1.cdw11作業: 
+組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw11-bao-gao.html
+班級倉儲: http://cdw11-ag100.rhcloud.com/static/blog/40323208-cdw11-bao-gao.html
 個人其他連結:
 
 ***
