@@ -58,7 +58,7 @@
 
 2D 繪圖(30度鏈條): http://40323251-40323251.rhcloud.com/bg5_40323251_2/eighteenthirty
 
-個人 github 倉儲: 
+個人 github 倉儲: https://github.com/40323251/cdw11_g5_40323251
 
 組別 github 倉儲:https://github.com/hsungchang/cdw11_g5
 
