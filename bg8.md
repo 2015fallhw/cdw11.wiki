@@ -46,7 +46,9 @@
 
 40323237
 
-2D 繪圖:
+個人2D 繪圖:
+
+1.個人 openshift網站(上36齒下18齒):http://nah2-pythona.rhcloud.com/bg8_40323237/twocircle2
 
 組別 github 倉儲:
 
