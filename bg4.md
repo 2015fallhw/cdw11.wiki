@@ -36,7 +36,7 @@
 
 個人 2D 繪圖:
 
-1.個人openshift網站(上30下18齒) : http://cdw11-40323203.rhcloud.com/bg4_40323203/chain
+1.個人 openshift網站(上30下18齒) : http://cdw11-40323203.rhcloud.com/bg4_40323203/chain
 
 組別 github 倉儲 : https://github.com/40323203/bg4_cdw11
 
