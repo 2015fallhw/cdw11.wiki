@@ -20,9 +20,13 @@
 
 2D 繪圖:
 
+組別 github 倉儲 : https://github.com/40323203/bg4_cdw11
+
 個人 github 倉儲:
 
 個人 github pages 網頁:
+
+1. cdw11 : http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw11-bao-gao.html
 
 個人其他連結:
 
