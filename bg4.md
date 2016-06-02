@@ -93,7 +93,7 @@ abcd:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskabcd](http://bg4cdw1
 
 2.cdw13作業: 
 
-組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw11-bao-gao.html
+組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw13-bao-gao.html
 
 個人 openshift網頁:
 
