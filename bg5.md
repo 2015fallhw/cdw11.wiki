@@ -65,6 +65,7 @@
 個人 github pages 網頁: 
 
 個人其他連結:
+(期中前的報告):http://2015fallhw.github.io/cdw2/post/40323251-qi-zhong-bao-gao.html
 
 
 
