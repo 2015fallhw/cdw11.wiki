@@ -62,7 +62,7 @@
 
 組別 github 倉儲:https://github.com/hsungchang/cdw11_g5
 
-個人 github pages 網頁: 
+個人 github pages 網頁: http://40323251-40323251.rhcloud.com/static/blog/40323251-cdw11-bao-gao.html
 
 個人其他連結:
 
