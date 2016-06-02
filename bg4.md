@@ -38,7 +38,7 @@
 
 1.個人openshift網站(上30下18齒) : http://cdw11-40323203.rhcloud.com/bg4_40323203/chain
 
-個人 github 倉儲 : 
+組別 github 倉儲 : https://github.com/40323203/bg4_cdw11
 
 個人 github pages 網頁:
 
@@ -47,6 +47,8 @@
 2.cdw13 : http://cdw11-40323203.rhcloud.com/static/blog/40323203-cdw13-bao-gao.html
 
 個人其他連結:
+
+1.個人 onshape:
 
 ***
 
