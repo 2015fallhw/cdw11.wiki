@@ -2,21 +2,19 @@
 
 40323250
 
-Openshift 鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323250_2/eighteenthirty
+鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323250_2/eighteenthirty
 
-2D 繪圖:
+齒輪嚙合: http://cdw11-40323250.rhcloud.com/bg9_40323250/gear_50
 
-組別 github 倉儲: 
+組別 github 倉儲: https://github.com/40323250/bg9_cdw11
 
-個人 github 倉儲:
+cdw11: http://cdw11-40323250.rhcloud.com/static/blog/40323250-cdw11bao-gao.html
 
-cdw11:http://cdw11-40323250.rhcloud.com/static/blog/40323250-cdw11bao-gao.html
+cdw13: http://cdw11-40323250.rhcloud.com/static/blog/40323250-cdw13bao-gao.html
 
-cdw13 : http://cdw11-40323250.rhcloud.com/static/blog/40323250-cdw13bao-gao.html
+個人期末報告: http://cdw11-40323250.rhcloud.com/static/blog/40323250-qi-mo-bao-gao.html
 
-個人 pelican 網誌: 
-
-個人其他連結:
+個人其他連結: 
 
 
 
