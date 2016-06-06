@@ -30,7 +30,8 @@ _________________________________________________________________
 
 組員 : 40123216 
  
-第十六週2D齒輪聶合 : http://gearrr16-40123216.rhcloud.com/
+第十六週2D齒輪嚙合 : http://gearrr16-40123216.rhcloud.com/
+第十六週3D齒輪嚙合 : https://cad.onshape.com/documents/b6034d595ad24a2b5f1d1959/w/2620cd63baa1ebad753dbcad/e/f681639e390f0a5e1d35645b
 
 第十六週心得 :
 
