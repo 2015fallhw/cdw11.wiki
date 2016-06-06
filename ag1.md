@@ -62,6 +62,8 @@ https://cad.onshape.com/documents/3c6654b66598ba5c8b705139/w/5a56bdaca9b01b12352
 
 同齒: https://cad.onshape.com/documents/70892abe9d93f8ea64bbabfa/w/d5350e78ec7cc5f496c73877/e/9583c554da2987b836d53f1f
 
+不同齒: https://cad.onshape.com/documents/5f114bc245ec009ffb715fe9/w/652cf53cd3eab838da4c1038/e/4a98499a55ba5f70dfaa1fb0 
+
 ------------------------------------
 
 組員:
