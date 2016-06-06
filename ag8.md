@@ -39,7 +39,14 @@
 
 40323145
 
+2D 繪圖:
 
+組別 github 倉儲:
+
+個人 github 倉儲: 
+
+個人其他連結:
+3D :https://cad.onshape.com/documents/dd57fc2aecf7abd4f684869e/w/fd3eaca6216a313ecb82bd75/e/754ec51af67a7d0682831b3a
 
 40323154
 
