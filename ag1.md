@@ -2,7 +2,7 @@
 
 40023139
 
-2D 繪圖:
+2D 繪圖:http://cdw161-40023139.rhcloud.com/ag1/gear
 
 組別 github 倉儲:
 
