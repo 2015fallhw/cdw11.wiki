@@ -47,8 +47,10 @@ ________________________________________________________________
 
 組員: 40123227
 
-第十六週學習成果 :http://40123227gear-cadp13bg8.rhcloud.com/ (舊)
-                 http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_1 (新)
+第十六週學習成果 :
+
+http://40123227gear-cadp13bg8.rhcloud.com/ (舊)
+http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_1 (新)
 
 第十六週心得 :
 
