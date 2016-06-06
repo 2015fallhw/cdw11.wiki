@@ -6,9 +6,9 @@
 
 組別 github 倉儲:
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40023139/cdw16                                                                           
 
-個人其他連結:zzzzzzzz
+個人其他連結:
 
 ----------------------------------
 
