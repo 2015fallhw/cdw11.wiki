@@ -1,6 +1,13 @@
 40323123
+2D 繪圖:
 
+3D 齒輪嚙合:https://cad.onshape.com/documents/393b2ac161a64b9785f99864/w/d87d4a368d1348e3aab76145/e/936c1dc0caa45ac1bce4c080
 
+組別 github 倉儲:https://github.com/40323131/cdw2_g8
+
+個人 github 倉儲:https://github.com/smpss91341/0502update_test
+
+個人其他連結: 
 
 40323131
 2D 繪圖:
