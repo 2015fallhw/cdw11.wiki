@@ -1,6 +1,6 @@
 組長:40323109
 
-第十一週心得 :
+第十一週心得 :https://github.com/2015fallhw/cdw11/blob/master/static/content/a/g4/40323109-20160507.md
 
 2D 繪圖:
 
