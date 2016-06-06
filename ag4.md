@@ -77,4 +77,9 @@
 
 個人其他連結:
 
-自評:
+同齒: https://cad.onshape.com/documents/04367570a69bddb7224a3b87/w/8489c549386051beaa8c7e60/e/79bf506ec972aad91fa11962
+
+不同齒: https://cad.onshape.com/documents/22cb85a60490707745a98b74/w/dcb3aee5a03b3828224c4c70/e/44ccf3da0a2bd99802e5662c
+
+自評:60
+
