@@ -24,6 +24,14 @@
 
 個人其他連結:
 
+onshape 齒輪 :
+
+https://cad.onshape.com/documents/3c6654b66598ba5c8b705139/w/5a56bdaca9b01b12352faf0e/e/e7fd6e1ededed6c80a075f86
+
+不同齒:
+
+https://cad.onshape.com/documents/3c6654b66598ba5c8b705139/w/5a56bdaca9b01b12352faf0e/e/58c7aa53c24011e473149e43
+
 ----------------------------------
 
 組員:
