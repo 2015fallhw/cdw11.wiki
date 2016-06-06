@@ -1,5 +1,7 @@
 組長:40323109
 
+第十一週心得 :
+
 2D 繪圖:
 
 組別 github 倉儲:
@@ -39,7 +41,7 @@
 --------------------------------------------------------------------
 組員:40323138
 
-第十一週心得 :http://cdw11-ag100.rhcloud.com/static/blog/40323138-cdw11-bao-gao.html
+第十一週 :http://cdw11-ag100.rhcloud.com/static/blog/40323138-cdw11-bao-gao.html
 
 2D 繪圖:
 
