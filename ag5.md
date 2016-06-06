@@ -22,11 +22,11 @@
 
 組別 github 倉儲:
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/pkluke22
 
 個人 pelican 網誌:
 
-個人其他連結:
+個人其他連結:https://github.com/pkluke22/w14.1(2D齒輪)
 
 ***
 40123145
