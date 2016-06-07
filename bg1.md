@@ -73,7 +73,7 @@ CDW13:http://ppt.cc/ofvTZ
 
 個人 github pages 網頁: 
 
-個人其他連結:
+個人 OpenShift 連結: http://cdw2bg1-40123156.rhcloud.com/
 
 
 
