@@ -80,13 +80,19 @@ http://cdw2bg1-40123156.rhcloud.com/bg1_40123156_2/threegear
 
 
 ---------------------------------------
+40123133
 
+2D 繪圖:
+ 
+http://python-40123133.rhcloud.com/bg1_40123133_2/twocircle
 
-2D 繪圖: 
+http://python-40123133.rhcloud.com/bg1_40123133_2/test_gear
 
 個人 github 倉儲: 
 
 個人 github pages 網頁: 
+
+個人 OpenShift 連結:http://python-40123133.rhcloud.com/
 
 個人其他連結:
 
