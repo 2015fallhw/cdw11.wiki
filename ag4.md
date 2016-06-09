@@ -43,7 +43,13 @@
 
 第十一週 :http://cdw11-ag100.rhcloud.com/static/blog/40323138-cdw11-bao-gao.html
 
-2D 繪圖:
+2D 齒輪組:http://cdw11-40323138.rhcloud.com/a40323138/gears
+
+鏈條組合:http://cdw11-40323138.rhcloud.com/a40323138/eighteenthirty
+
+3D製圖同齒:
+
+3D製圖不同齒:
 
 組別 github 倉儲:
 
