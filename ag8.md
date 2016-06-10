@@ -7,7 +7,7 @@
 
 個人 github 倉儲:https://github.com/smpss91341/0502update_test
 
-個人其他連結: 
+個人其他連結: http://cdw11-ag100.rhcloud.com/static/blog/40323123-cdw11-qi-mo-bao-gao.html
 
 40323131
 2D 繪圖:
