@@ -30,13 +30,13 @@
 
 40323105
 
-2D 繪圖: http://cdw13-40323105.rhcloud.com/a40323105/ag1_2D
+2D 繪圖: http://cdw0610-40323105.rhcloud.com/a40323105_1/ag1_2D
 
-組別 github 倉儲: 
+個人openshift : http://cdw0610-40323105.rhcloud.com/static/blog/40323105-final-bao-gao.html
 
 個人 github 倉儲: https://github.com/40323105/cdw11
 
-個人其他連結:
+個人其他連結: 
 
 onshape 齒輪 :
 
@@ -46,6 +46,7 @@ https://cad.onshape.com/documents/3c6654b66598ba5c8b705139/w/5a56bdaca9b01b12352
 
 https://cad.onshape.com/documents/3c6654b66598ba5c8b705139/w/5a56bdaca9b01b12352faf0e/e/58c7aa53c24011e473149e43
 
+自評75
 ----------------------------------
 
 組員:
