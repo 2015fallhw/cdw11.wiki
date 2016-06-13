@@ -30,7 +30,7 @@
 
 2D 繪圖:
 
-組別 github 倉儲:
+組別 github 倉儲: http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
@@ -64,7 +64,7 @@
 
 2D 繪圖:
 
-組別 github 倉儲:
+組別 github 倉儲:  http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
