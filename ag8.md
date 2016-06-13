@@ -28,7 +28,7 @@
 
 2D 鍊條(上30 下18)   http://cdw13-2014w11.rhcloud.com/ag8_31/eighteenthirty
 
-自評:85分
+自評:80分
 
 
 40323137
