@@ -79,7 +79,7 @@ app.register_blueprint(users.a.g7. ag7_a12345678_1. ag7_a12345678_1)
 11.	輸入git add -A，將新增、修改、刪除所有的檔案。
 12.	輸入git status，檢查。
 13.	輸入git commit -m "message"，快速提交，而"message"內為敘述。
-14.	輸入git push https://github.com/12345678/.....，把資料推到遠端的個人倉儲。
+14.	輸入git push https: // github.com/12345678/.....，把資料推到遠端的個人倉儲。
 15.	確認有無衝突，輸入帳號與密碼後，成功推至遠端。
 
 16.	在已經有openshift的各組網站前提下，把資料複製到python2的資料夾下(\tmp\python2)。
