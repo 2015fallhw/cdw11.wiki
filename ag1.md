@@ -23,7 +23,6 @@
 個人 github 倉儲:
 
 個人其他連結:
-onshape 齒輪 :
 
 
   不同齒:https://cad.onshape.com/documents/783b130ace219bf7c747bb2e/w/b0de2b16dd090f2e40b99aa3/e/f934465416a774e92d2da8d3___
