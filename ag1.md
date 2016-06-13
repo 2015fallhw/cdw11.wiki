@@ -27,7 +27,7 @@
 同齒: https://cad.onshape.com/documents/70892abe9d93f8ea64bbabfa/w/d5350e78ec7cc5f496c73877/e/9583c554da2987b836d53f1f
 
 
-不同齒: https://cad.onshape.com/documents/5f114bc245ec009ffb715fe9/w/652cf53cd3eab838da4c1038/e/4a98499a55ba5f70dfaa1fb0 
+不同齒: https://cad.onshape.com/documents/783b130ace219bf7c747bb2e/w/b0de2b16dd090f2e40b99aa3/e/f934465416a774e92d2da8d3
 
 --------------------------------------------
 
