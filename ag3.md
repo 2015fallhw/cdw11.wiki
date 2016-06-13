@@ -36,13 +36,14 @@
 
 組員:40323108
 
-2D 繪圖:
+2D 繪圖:http://cdw11-40323108.rhcloud.com/
 
 組別 github 倉儲:
 
 個人 github 倉儲:https://github.com/40323108/cdw11
 
-個人其他連結:3D齒輪囓合:https://cad.onshape.com/documents/f1800ff3b67c0602858b9c13/w/a2b760b15bf8f093d51cf838/e/229f66cfc5c3f7d1bb028926
+個人其他連結: 
+https://cad.onshape.com/documents/f1800ff3b67c0602858b9c13/w/a2b760b15bf8f093d51cf838/e/229f66cfc5c3f7d1bb028926
 
 ------------------------------------------------------------------------------------------------------
 
