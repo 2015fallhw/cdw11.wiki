@@ -31,9 +31,9 @@ _________________________________________________________________
 
 個人 openshift 鏈結 : http://python2-40123149.rhcloud.com
 
-2D齒輪組合鏈結 : http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_1
+2D齒輪組合鏈結壹 : http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_1
 
-                http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_3
+2D齒輪組合鏈結貳 : http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_3
 
 2D鍊條組合鏈結 : http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_2
 
