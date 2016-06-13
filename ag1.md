@@ -9,6 +9,8 @@
 個人其他連結:
 齒輪
 https://cad.onshape.com/documents/2955806994030e25553db6e6/w/03b2c5354f0ef177ff88732c/e/88198c526d3cd53d3faad205
+不同齒
+https://cad.onshape.com/documents/c11cf3b3baaae153c599f095/w/d8e358e88f1eb7fecb2524c2/e/d84e396162d3e4884e00f327
 
 ----------------------------------
 
