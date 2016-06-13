@@ -9,6 +9,8 @@
 個人 github 倉儲:https://github.com/40023139/cdw16                                                                           
 
 個人其他連結:
+齒輪
+https://cad.onshape.com/documents/2955806994030e25553db6e6/w/03b2c5354f0ef177ff88732c/e/88198c526d3cd53d3faad205
 
 ----------------------------------
 
