@@ -4,7 +4,7 @@
      
 2D 繪圖:
 
-組別 github 倉儲:
+組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
@@ -19,11 +19,14 @@
 
 2D 繪圖:
 
-組別 github 倉儲:
+組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
 個人其他連結:
+
+onshape 齒輪: https://cad.onshape.com/documents/7baf5e52d783dea25bf7e0fd/w/be67e01439ead85f344a2911/e/ff109adc1eead6bb0be32a40
+https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b0e125/e/6b647705749396b5af1fd75f
 
 自評:65
 
@@ -55,7 +58,7 @@
 
 3D製圖不同齒:
 
-組別 github 倉儲:
+組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
@@ -87,7 +90,7 @@
 
 2D 繪圖:
 
-組別 github 倉儲:
+組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
