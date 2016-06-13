@@ -69,17 +69,16 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 第十一周: http://2015fallhw.github.io/cdw2/post/40323144-hui-bao-ag4-40323144-chu-bu-hui-tu-zhu-ji-yu-lian-jie.html
 
-2D 繪圖:
+2D 繪圖: http://cdw2-nfu40323144.rhcloud.com/ag4_40323144a/aaaa
+ http://cdw2-nfu40323144.rhcloud.com/ag4_40323144bacd/bacd
+ http://cdw2-nfu40323144.rhcloud.com/ag4_40323144task3/task3
+ http://cdw2-nfu40323144.rhcloud.com/ag4/task1
 
 組別 github 倉儲:  http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
 個人 github 倉儲:
 
-個人其他連結:2D鍊條製作
- http://cdw2-nfu40323144.rhcloud.com/ag4_40323144a/aaaa
- http://cdw2-nfu40323144.rhcloud.com/ag4_40323144bacd/bacd
- http://cdw2-nfu40323144.rhcloud.com/ag4_40323144task3/task3
- http://cdw2-nfu40323144.rhcloud.com/ag4/task1
+個人其他連結:
 
 自評:65
 
