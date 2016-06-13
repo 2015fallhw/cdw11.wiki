@@ -43,7 +43,7 @@
 
 第11週:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123145-cdw11-bao-gao.html
 
-2D鍊條:http://python40123145-40123145.rhcloud.com/ag5_40123145_2/twocircle
+第13週:http://python40123145-40123145.rhcloud.com/ag5_40123145_2/twocircle
 
 第16週:http://python40123145-40123145.rhcloud.com/ag5_40123145_2/threegear
 
