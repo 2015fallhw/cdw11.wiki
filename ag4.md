@@ -74,7 +74,11 @@
 
 個人 github 倉儲:
 
-個人其他連結:
+個人其他連結:2D鍊條製作
+ http://cdw2-nfu40323144.rhcloud.com/ag4_40323144a/aaaa
+ http://cdw2-nfu40323144.rhcloud.com/ag4_40323144bacd/bacd
+ http://cdw2-nfu40323144.rhcloud.com/ag4_40323144task3/task3
+ http://cdw2-nfu40323144.rhcloud.com/ag4/task1
 
 自評:65
 
