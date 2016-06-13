@@ -4,8 +4,6 @@
 
 2D 繪圖:http://cdw161-40023139.rhcloud.com/ag1/gear
 
-組別 github 倉儲:
-
 個人 github 倉儲:https://github.com/40023139/cdw16                                                                           
 
 個人其他連結:
