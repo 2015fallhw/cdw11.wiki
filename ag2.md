@@ -40,11 +40,11 @@
 
 40323122
 
-2D 繪圖:
+3D 繪圖:https://cad.onshape.com/documents/d323777ee3cdbccb14a3fca2/w/74f3fc05dd97d9f0702d42fb/e/0cf8b2e0e5846fff15764cf9
 
-組別 github 倉儲:
+組別 github 倉儲:https://github.com/40323122/cdw11
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323122/cdw11
 
 個人 pelican 網誌:
 
