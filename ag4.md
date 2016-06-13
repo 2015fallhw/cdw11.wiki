@@ -18,6 +18,10 @@
 第十一周:  http://2015fallhw.github.io/cdw2/post/40323135-hui-bao-ag4-40323135-chu-bu-hui-tu-zhu-ji-yu-lian-jie.html
 
 2D 繪圖:
+http://cdw11-40323135.rhcloud.com/ag4_40323135bacd/bacd
+http://cdw11-40323135.rhcloud.com/ag4_40323138task3/task3
+http://cdw11-40323135.rhcloud.com/ag4/task1
+http://cdw11-40323135.rhcloud.com/ag4_40323135a/aaaa
 
 組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
