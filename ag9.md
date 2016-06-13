@@ -6,6 +6,8 @@
 
 >[https://cad.onshape.com/documents/a572c0b3c2573ad6e392aae0/w/cdf8c2c3384208c50d5c4b39/e/84d37f83989db2a50f6d6bc5](https://cad.onshape.com/documents/a572c0b3c2573ad6e392aae0/w/cdf8c2c3384208c50d5c4b39/e/84d37f83989db2a50f6d6bc5)
 
+>AG9-班級協同網址(CDW11網頁):http://cdw0610-40323105.rhcloud.com/static/blog/category/ag9.html]
+(http://2015fallhw.github.io/cdw2/post/category/ag9.html)
 ***
 
 ## 組長:
@@ -13,10 +15,11 @@
 >40323125 
 
 >個人倉儲:https://github.com/40323125/cdw2
+         https://github.com/40323125/cdw11
 
 >負責項目:編輯CDW2、繪製鍊條字母C
 
->cdw11報告:http://python-40323125.rhcloud.com/
+>2D鍊條繪圖:http://python-40323125.rhcloud.com/
 
 ## 組員:
 
