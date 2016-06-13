@@ -29,7 +29,11 @@ _________________________________________________________________
 
 個人 github 倉儲 : https://github.com/40123149/cdw11
 
+個人 openshift 鏈結 : http://python2-40123149.rhcloud.com
+
 2D齒輪組合鏈結 : http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_1
+
+                http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_3
 
 2D鍊條組合鏈結 : http://python2-40123149.rhcloud.com/ag7_40123149/ag7_40123149_2
 
