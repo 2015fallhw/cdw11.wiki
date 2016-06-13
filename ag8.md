@@ -10,7 +10,8 @@
 個人其他連結: http://cdw11-ag100.rhcloud.com/static/blog/40323123-cdw11-qi-mo-bao-gao.html
 
 40323131
-2D 繪圖:
+
+2D 齒輪嚙和:http://cdw13-2014w11.rhcloud.com/ag8_31/gear_31
 
 3D 齒輪嚙合:https://cad.onshape.com/documents/34d8644efab67bf0946fa023/w/19806b1f9e2ebf2d73c84fb8/e/964bf3ac10310dfc0fab150f
 
