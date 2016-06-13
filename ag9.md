@@ -48,6 +48,8 @@
 
 >2D鍊條繪圖:http://40323149aa-4460.rhcloud.com/
 
+>3D齒輪機構:<br>https://cad.onshape.com/documents/23afa49b7a0869046c631f38/w/5563dda418510cbd34866680/e/48cff9293b3696a4326b282a
+
 >40323150 
 
 >個人倉儲:<br>https://github.com/40323150/cdw2<br>https://github.com/40323150/cdw11
