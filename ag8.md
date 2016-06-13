@@ -9,6 +9,8 @@
 
 個人其他連結: http://cdw11-ag100.rhcloud.com/static/blog/40323123-cdw11-qi-mo-bao-gao.html
 
+
+
 40323131
 
 2D 齒輪嚙和:http://cdw13-2014w11.rhcloud.com/ag8_31/gear_31
@@ -19,7 +21,14 @@
 
 個人 github 倉儲:https://github.com/40323131/cdw13
 
-個人其他連結: 
+個人其他連結:
+
+2D 鍊條(左18 右30)   http://cdw13-2014w11.rhcloud.com/ag8_31/twocircle
+
+
+2D 鍊條(上30 下18)   http://cdw13-2014w11.rhcloud.com/ag8_31/eighteenthirty
+
+
 
 
 40323137
