@@ -62,31 +62,47 @@ _________________________________________________________________
 操作流程簡略介紹
 
 01.輸入git pull使個人近端倉儲與班上的倉儲同步。
+
 02.輸入cd tmp進入tmp的資料夾(Y:\tmp )。
+
 03.輸入cd cdw11進入tmp的資料夾(Y:\tmp\cdw11)，準備完成。
 
 04.複製檔案(tmp\cdw11\users\a\g100\cdw12 or cdw13)到各組下的資料夾(tmp\cdw2\users\a\g7)，然後利用SciTE開啟進行修改。
+
 05.修改檔名與涵式名稱，命名成ag7_a12345678_1 or 2 or ……
+
 06.修改2D齒輪參數進行調整，並了解其配合與作動方式。此外了解鍊條之相切圓關係後，便可利用小鏈結進行組合。
+
 07.完成修改個人python檔後，同樣利用SciTE開啟myflaskapp.py檔(tmp\cdw11)。
 
 08.完成修改個人的python檔後，同樣利用SciTE開啟myflaskapp.py檔(tmp\cdw11)。
+
 09.增加 import users.a.g7.ag7_a12345678_1，此為導入ag7_a12345678_1檔案。
+
 10.增加 app.register_blueprint(users.s2a.g7. ag7_a12345678_1. ag7_a12345678_1)此為註冊ag7_a12345678_1檔案。
 app.register_blueprint(users.a.g7. ag7_a12345678_1. ag7_a12345678_1)
 此為註冊ag7_a12345678_1檔案，完成修改。
 
 11.輸入git add -A，將新增、修改、刪除所有的檔案。
+
 12.輸入git status，檢查。
+
 13.輸入git commit -m "message"，快速提交，而"message"內為敘述。
+
 14.輸入git push https: // github.com/12345678/.....，把資料推到遠端的個人倉儲。
+
 15.確認有無衝突，輸入帳號與密碼後，成功推至遠端。
 
 16.在已經有openshift的各組網站前提下，把資料複製到python2的資料夾下(\tmp\python2)。
+
 17.輸入cd python2進入python2的資料夾(Y:\tmp\python2)。
+
 18.輸入git add -A，將新增、修改、刪除所有的檔案。
+
 19.輸入git status，檢查。
+
 20.輸入git commit -m "message"，快速提交，而"message"內為敘述。
+
 21.輸入git push ssh/……………………，把資料推到遠端的openshift個人網站，成功完成。
 
 _________________________________________________________________
