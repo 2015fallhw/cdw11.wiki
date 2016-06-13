@@ -35,7 +35,7 @@
 
 組別 github 倉儲:
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40123145
 
 個人 pelican 網誌:
 
