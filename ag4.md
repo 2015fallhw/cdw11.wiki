@@ -33,7 +33,11 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 --------------------------------------------------------------------
 組員:40323136
 
-第十一周心得:  http://2015fallhw.github.io/cdw2/post/40323136-hui-bao-ag4-40323136-chu-bu-hui-tu-zhu-ji-yu-lian-jie.html
+第十一周:  http://2015fallhw.github.io/cdw2/post/40323136-hui-bao-ag4-40323136-chu-bu-hui-tu-zhu-ji-yu-lian-jie.html
+          http://task-40323136.rhcloud.com/ag4_40323136a/aaaa  
+          http://task-40323136.rhcloud.com/ag4/task1
+          http://task-40323136.rhcloud.com/ag4_40323136bacd/bacd
+          http://task-40323136.rhcloud.com/ag4_40323136task3/task3
 
 2D 繪圖:
 
