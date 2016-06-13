@@ -28,6 +28,8 @@
 --------------------------------------------------------------------
 組員:40323136
 
+第十一周心得:  http://2015fallhw.github.io/cdw2/post/40323136-hui-bao-ag4-40323136-chu-bu-hui-tu-zhu-ji-yu-lian-jie.html
+
 2D 繪圖:
 
 組別 github 倉儲: http://2015fallhw.github.io/cdw2/post/category/ag4.html
