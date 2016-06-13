@@ -24,8 +24,7 @@ https://cad.onshape.com/documents/2955806994030e25553db6e6/w/03b2c5354f0ef177ff8
 
 個人其他連結:
 
-同齒: https://cad.onshape.com/documents/70892abe9d93f8ea64bbabfa/w/d5350e78ec7cc5f496c73877/e/9583c554da2987b836d53f1f
-
+同齒: https://cad.onshape.com/documents/783b130ace219bf7c747bb2e/w/b0de2b16dd090f2e40b99aa3/e/e0c613499bea76d1ecba2fc1
 
 不同齒: https://cad.onshape.com/documents/783b130ace219bf7c747bb2e/w/b0de2b16dd090f2e40b99aa3/e/f934465416a774e92d2da8d3
 
