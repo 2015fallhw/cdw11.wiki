@@ -26,7 +26,7 @@
 
 個人 pelican 網誌:
 
-個人其他連結:https://github.com/pkluke22/w14.1(2D齒輪)
+個人其他連結:
 
 ***
 40123145
