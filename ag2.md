@@ -30,9 +30,9 @@
 
 3D 繪圖:https://cad.onshape.com/documents/50da47cb5356847474e675e7/w/6e85dcecef117cb6fa5a3c2e/e/93ef6750956882b1d0b49ffd
 
-組別 github 倉儲:
+組別 github 倉儲:https://github.com/40323120/cdw11
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323120/cdw11
 
 個人 pelican 網誌:
 
