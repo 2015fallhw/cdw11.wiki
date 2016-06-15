@@ -43,7 +43,13 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 
 組別 github 倉儲: https://github.com/40323250/bg9_cdw11
 
-組別 心得 網頁: http://cdw11-40323250.rhcloud.com/static/blog/category/bg9.html
+w11 心得：http://cdw11-40323250.rhcloud.com/static/blog/40323218-cdw11-bao-gao.html
+
+w13 心得：http://cdw11-40323250.rhcloud.com/static/blog/40323218-cdw13-bao-gao.html
+
+w14 心得：http://cdw11-40323250.rhcloud.com/static/blog/40323218-cdw14-bao-gao.html
+
+期末報告：http://cdw11-40323250.rhcloud.com/static/blog/40323218-qi-mo-bao-gao.html
 
 Onshape：
 https://cad.onshape.com/documents/4799e7123fe701837034aac5/w/00a3b1d19e0f55c9af921648/e/f3555043b3a3bb61d4d3a4c3
