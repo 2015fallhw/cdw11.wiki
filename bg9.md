@@ -67,7 +67,7 @@ w13 進度：http://cdw11-40323250.rhcloud.com/static/blog/40323230-w13bao-gao.h
 
 期末報告：http://cdw11-40323250.rhcloud.com/static/blog/40323230-w14bao-gao.html
 
-OnShape_spur_gear:
+OnShape_spur_gear（incloud gearbox）:
 https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd4c216/e/c9ba0e830afd4c98e41b246b
 
 ---------------------------------------
