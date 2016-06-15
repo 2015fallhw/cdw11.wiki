@@ -73,15 +73,23 @@ https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd
 ---------------------------------------
 40323231
 
-2D 繪圖:
+鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323231_2/eighteenthirty
 
-組別 github 倉儲: 
+四齒輪齒輪嚙合 : http://cdw11-40323250.rhcloud.com/bg9_40323231_4/fourcircle
 
-個人 github 倉儲: 
+組別 : github 倉儲: https://github.com/40323250/bg9_cdw11
 
-個人 github pages 網頁: 
+作業1 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-1bao-gao.html
 
-個人其他連結:
+作業2 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-2bao-gao.html
+
+作業3 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-3bao-gao.html
+
+作業4 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-4bao-gao.html
+
+作業5 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-5bao-gao.html
+
+OnShape 齒輪 : https://cad.onshape.com/documents/653f7a78f2348bbe113bac8e/w/aa6dc32eff7660a0e65f8014/e/b060ad4a9b8e664b3d3228a7
 
 ---------------------------------------
 40323233
