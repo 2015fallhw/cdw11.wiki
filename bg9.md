@@ -23,11 +23,9 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 
 40323214
 
-垂直鍊條：http://cdw11-40323250.rhcloud.com/bg9_40323218_1/eighteenthirty
+2D 繪圖: 
 
-四個齒輪嚙合：http://cdw11-40323250.rhcloud.com/bg9_40323218_3/fourcircle
-
-個人 github 倉儲:
+個人 github 倉儲: 
 
 個人 github pages 網頁: 
 
@@ -39,13 +37,16 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 ---------------------------------------
 40323218
 
-2D 繪圖: 
+垂直鍊條：http://cdw11-40323250.rhcloud.com/bg9_40323218_1/eighteenthirty
 
-個人 github 倉儲: 
+四個齒輪嚙合：http://cdw11-40323250.rhcloud.com/bg9_40323218_3/fourcircle
 
-個人 github pages 網頁: 
+組別 github 倉儲: https://github.com/40323250/bg9_cdw11
 
-個人其他連結:
+組別 心得 網頁: http://cdw11-40323250.rhcloud.com/static/blog/category/bg9.html
+
+Onshape：
+https://cad.onshape.com/documents/4799e7123fe701837034aac5/w/00a3b1d19e0f55c9af921648/e/f3555043b3a3bb61d4d3a4c3
 
 ---------------------------------------
 40323230
