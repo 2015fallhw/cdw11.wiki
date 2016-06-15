@@ -17,8 +17,6 @@
 
 3D 齒輪嚙合:https://cad.onshape.com/documents/34d8644efab67bf0946fa023/w/19806b1f9e2ebf2d73c84fb8/e/964bf3ac10310dfc0fab150f
 
-組別 github 倉儲:
-
 個人 github 倉儲:https://github.com/40323131/cdw13
 
 個人其他連結:
