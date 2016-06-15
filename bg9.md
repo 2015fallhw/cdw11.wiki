@@ -61,13 +61,11 @@ https://cad.onshape.com/documents/4799e7123fe701837034aac5/w/00a3b1d19e0f55c9af9
 
 齒輪嚙合:http://cdw11-40323250.rhcloud.com/bg9_40323230/fivegear
 
-個人 github 倉儲:
+w11 進度：http://cdw11-40323250.rhcloud.com/static/blog/40323230-w11bao-gao.html
 
-個人 github pages 網頁:
+w13 進度：http://cdw11-40323250.rhcloud.com/static/blog/40323230-w13bao-gao.html
 
-個人其他連結:
-
-OnShape_gear
+OnShape_spur_gear:
 https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd4c216/e/c9ba0e830afd4c98e41b246b
 
 ---------------------------------------
