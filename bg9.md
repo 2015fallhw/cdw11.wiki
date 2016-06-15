@@ -85,10 +85,13 @@ https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd
 ---------------------------------------
 40323233
 
-2D 繪圖: 
+鍊條轉90度:http://cdw11-40323250.rhcloud.com/bg9_40323233_2/eighteenthirty
 
-個人 github 倉儲: 
+齒輪嚙合:http://cdw11-40323250.rhcloud.com/bg9_40323233_2/gear_33
 
-個人 github pages 網頁:
+組別 github 倉儲: https://github.com/40323250/bg9_cdw11 
 
-個人其他連結
+期末報告: http://cdw11-40323250.rhcloud.com/static/blog/40323250-qi-mo-bao-gao.html
+
+Onshape齒輪:
+https://cad.onshape.com/documents/ad7e08b5d2324e669832b02c/w/ba99fc3bf1eccff964bc7010/e/cb6ded88c7b0f77475d82322
