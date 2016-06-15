@@ -23,7 +23,9 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 
 40323214
 
-2D 繪圖:
+垂直鍊條：http://cdw11-40323250.rhcloud.com/bg9_40323218_1/eighteenthirty
+
+四個齒輪嚙合：http://cdw11-40323250.rhcloud.com/bg9_40323218_3/fourcircle
 
 個人 github 倉儲:
 
