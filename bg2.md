@@ -71,7 +71,7 @@
 ---------------------------------------
 40123235
 
-個人 github 倉儲:https://github.com/2014cdbg9/cdw11 
+個人 github 倉儲:https://github.com/2014cdbg9/cdw11-bg2
 
 個人 github pages 網頁
 
