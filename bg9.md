@@ -37,21 +37,6 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 ---------------------------------------
 40323218
 
-2D 繪圖:
-
-個人 github 倉儲:
-
-個人 github pages 網頁:
-
-個人其他連結:
-
-
-
-
-
----------------------------------------
-40323230
-
 2D 繪圖: 
 
 個人 github 倉儲: 
@@ -60,7 +45,20 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 
 個人其他連結:
 
+---------------------------------------
+40323230
 
+2D 繪圖:
+齒輪嚙合:http://cdw11-40323250.rhcloud.com/bg9_40323230/fivegear
+
+個人 github 倉儲:
+
+個人 github pages 網頁:
+
+個人其他連結:
+
+OnShape_gear
+https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd4c216/e/c9ba0e830afd4c98e41b246b
 
 ---------------------------------------
 40323231
