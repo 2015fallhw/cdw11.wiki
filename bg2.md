@@ -18,17 +18,17 @@
 
 2D 繪圖:
 
-個人 github 倉儲:https://github.com/2014cdbg9/cdw11-bg2
+個人 github 倉儲: https://github.com/2014cdbg9/cdw11-bg2
 
 個人 github pages 網頁: 
 
 個人其他連結
 心得:
-http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw11-bao-gao.html
+cdw11:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw11-bao-gao.html
 
-http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw13-bao-gao.html
+cdw:13http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw13-bao-gao.html
 
-http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw14-bao-gao.html
+cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw14-bao-gao.html
 
 
 個人網頁：
