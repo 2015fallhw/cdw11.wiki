@@ -55,9 +55,9 @@
 
 40323145
 
-2D 繪圖:
+2D 繪圖:http://gear40323145-ds77317.rhcloud.com/ag8_40323145/gear
 
-組別 github 倉儲:
+組別 github 倉儲:https://github.com/40323131/cdw2_g8
 
 個人 github 倉儲: 
 
