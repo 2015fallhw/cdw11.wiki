@@ -79,7 +79,7 @@
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
-個人 github pages 網頁: http://cdw11-40323253.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
+個人 github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
 
 其他連結: http://imgur.com/
 
