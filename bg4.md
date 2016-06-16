@@ -60,13 +60,19 @@
 
 40323205
 
-2D 繪圖:
+組別 Github 倉儲 : https://github.com/40323203/bg4_cdw11
 
-個人 github 倉儲:
+個人 Github pages 網頁：
 
-個人 github pages 網頁:
+1.cdw11：[http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw11-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw11-bao-gao.html)
 
-個人其他連結:
+個人 OpenShift 網頁：
+
+1.AAAA：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/AAAAAAAA](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/AAAAAAAA)
+
+2.BADC：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC)
+
+3.ABCD：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD)
 
 ***
 
