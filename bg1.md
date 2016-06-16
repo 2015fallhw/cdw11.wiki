@@ -13,7 +13,9 @@ http://40123129-cdw11.rhcloud.com/bg1_40123129/Spur_Gears
 
 個人 github 倉儲:
 
-個人 OpenShift 連結:http://40123129-cdw11.rhcloud.com/
+網際 3D 正齒輪傳動模擬 報告:
+
+http://40123129-cdw11.rhcloud.com/static/blog/40123129-wang-ji-3d-zheng-chi-lun-chuan-dong-mo-ni.html
 
 OnShape Gear_40123129:
 
