@@ -23,16 +23,20 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 
 40323214
 
-2D 繪圖: 
+鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323214_2/eighteenthirty
 
-個人 github 倉儲: 
+齒輪嚙合: http://cdw11-40323250.rhcloud.com/bg9_40323214/threegear2
 
-個人 github pages 網頁: 
+組別 github 倉儲: https://github.com/40323250/bg9_cdw11
 
-個人其他連結:
+w11: http://cdw11-40323250.rhcloud.com/static/blog/40323214-w11-bao-gao.html
 
+w13: http://cdw11-40323250.rhcloud.com/static/blog/40323214-w13-bao-gao.html
 
-個人網頁：
+final: http://cdw11-40323250.rhcloud.com/static/blog/40323214-qi-mo-bao-gao.html
+
+OnShape_gear_relations: https://cad.onshape.com/documents/19e83bf4e7235cf37470188c/w/85857d093ad9d54e7cec11c5/e/aeb0d9964498ff6b76b836f3
+
 
 ---------------------------------------
 40323218
