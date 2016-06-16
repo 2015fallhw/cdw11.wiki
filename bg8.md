@@ -8,13 +8,13 @@
 
 組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
-w11 心得：
+w11 心得：http://ccc-40323200.rhcloud.com/static/blog/40323213-cdw11-bao-gao.html
 
-w13 心得：
+w13 心得：http://ccc-40323200.rhcloud.com/static/blog/40323213-cdw13-bao-gao.html
 
-w14 心得：
+w14 心得：http://ccc-40323200.rhcloud.com/static/blog/40323213-cdw14-bao-gao.html
 
-期末報告：
+期末報告：http://ccc-40323200.rhcloud.com/static/blog/40323213-qi-mo-bao-gao.html
 
 Onshape：
 https://cad.onshape.com/documents/f908b506442648865f0e8e43/w/d9c7a46af754ae67350bc846/e/e49c75f482fb3fa29f096d79
