@@ -84,14 +84,14 @@
 
 2D 繪圖: 
 
-個人 github 倉儲:
+個人 github 倉儲-
 
 
 1.cdw11作業: 
 
 組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw11-bao-gao.html
 
-個人 openshift網頁:
+個人 openshift網頁-
 
 aaaa:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskaaaa](http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskaaaa)
 
@@ -103,7 +103,7 @@ abcd:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskabcd](http://bg4cdw1
 
 組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw13-bao-gao.html
 
-個人 openshift網頁:
+個人 openshift網頁-
 
 eighteenthirty:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/eighteenthirty](http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/eighteenthirty)
 
