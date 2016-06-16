@@ -18,8 +18,6 @@ https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf51157788186
 
 40323206
 
-2D 繪圖:
-
 垂直鍊條：http://cdw11bg5-40323206.rhcloud.com/bg5_40323206_2/eighteenthirty
 
 組別 github 倉儲：https://github.com/michell1995huang/cdw11_g5
@@ -28,7 +26,8 @@ https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf51157788186
 
 個人 github pages 網頁: http://cdw11bg5-40323206.rhcloud.com/static/blog/40323206-cdw11-bao-gao.html
 
-個人其他連結:
+Onshape齒輪繪製:
+https://cad.onshape.com/documents/0c9c9205a75d6de68a06275b/w/d9cad3f73d10b47057af427f/e/694535ec76f28db658c6f238
 
 
 ---------------------------------------
