@@ -61,7 +61,7 @@ cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123217-cdw14-bao-g
 
 2D 繪圖: 
 
-個人 github 倉儲: 
+個人 github 倉儲: https://github.com/40123226/cdw11-bg2
 
 個人 github pages 網頁: 
 
@@ -80,7 +80,7 @@ cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123226-cdw14-bao-g
 
 2D 繪圖: 
 
-個人 github 倉儲: 
+個人 github 倉儲: https://github.com/40123232-1/cdw11-bg2
 
 個人 github pages 網頁: 
 
@@ -118,7 +118,7 @@ cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw14-bao-g
 
 2D 繪圖: 
 
-個人 github 倉儲: 
+個人 github 倉儲: https://github.com/40123244/cdw11-bg2
 
 個人 github pages 網頁: 
 
