@@ -2,14 +2,19 @@
 
 40323213
 
-2D 繪圖:
+2垂直鍊條：http://ccc-40323200.rhcloud.com/bg8_40323213/oo2
 
-組別 github 倉儲:
+四個齒輪嚙合：http://localhost:5000/bg8_40323213_1/oooo
 
-個人 github 倉儲:
+組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
-個人 pelican 網誌:
+w11 心得：
 
+w13 心得：
+
+w14 心得：
+
+期末報告：
 Onshape：
 https://cad.onshape.com/documents/f908b506442648865f0e8e43/w/d9c7a46af754ae67350bc846/e/e49c75f482fb3fa29f096d79
 
