@@ -66,6 +66,9 @@
 
 1.cdw11：[http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw11-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw11-bao-gao.html)
 
+2.cdw13：http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html)
+
+
 個人 OpenShift 網頁：
 
 1.cdw11：
@@ -75,6 +78,10 @@
 　(2)BADC：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC)
 
 　(3)ABCD：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD)
+
+2.cdw13：
+
+　鍊條翻轉90度：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/eighteenthirty](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/eighteenthirty)
 
 ***
 
