@@ -95,7 +95,7 @@ cdw:13http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123232-cdw13-bao-g
 cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123232-cdw14-bao-gao.html
 
 ---------------------------------------
-40123235
+40123235 ==>偕同參與者ID:2014cdbg9
 
 個人 github 倉儲:https://github.com/2014cdbg9/cdw11-bg2
 
