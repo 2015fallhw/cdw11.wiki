@@ -22,7 +22,7 @@ https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf51157788186
 
 組別 github 倉儲：https://github.com/michell1995huang/cdw11_g5
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/michell1995huang/40323206cdw11
 
 個人 github pages 網頁: http://cdw11bg5-40323206.rhcloud.com/static/blog/40323206-cdw11-bao-gao.html
 
