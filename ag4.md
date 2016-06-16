@@ -94,11 +94,11 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 --------------------------------------------------------------------
 組員:40323130
 
-2D 繪圖:
+2D 繪圖:http://40323130-40323130.rhcloud.com/ag4_40323130/gear
 
 組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323130/cdw11
 
 個人其他連結:
 
@@ -109,5 +109,12 @@ onshape不同齒配合: https://cad.onshape.com/documents/22cb85a60490707745a98b
 onshape四齒輪配合:
 https://cad.onshape.com/documents/2e49d57ffc7a17759d02ac6a/w/2c539d05cf7c08ef10a43bdb/e/792ece27d8554767d02e08e6
 
-自評:62
+2D鍊條(twocircle):
+http://40323130-40323130.rhcloud.com/ag4_40323130/twocircle
+
+2D鍊條(eighteenthirty):
+http://40323130-40323130.rhcloud.com/ag4_40323130/eighteenthirty
+
+自評:70
+
 
