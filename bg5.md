@@ -87,6 +87,9 @@
 40323255
 
 2D 繪圖: 
+垂直鍊條: http://cdw11-40323253.rhcloud.com/bg5_40323255/eighteenthirty
+
+四顆齒輪:http://40323255-40323255.rhcloud.com/bg5_40323255/four_gear
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
