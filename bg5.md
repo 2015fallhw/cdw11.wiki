@@ -6,7 +6,7 @@
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
-個人 github 倉儲:
+個人 github 倉儲: https://github.com/hsungchang/cdw11-40323204
 
 個人 pelican 網誌: http://cdw11g5-40323204sandy.rhcloud.com/static/blog/40323204-cdw11-qi-mo-xin-de-bao-gao.html
 
