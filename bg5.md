@@ -92,13 +92,13 @@ https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf51157788186
 
 2D 繪圖: 
 
-垂直鍊條: http://cdw11-40323253.rhcloud.com/bg5_40323255/eighteenthirty
+垂直鍊條:http://40323255-40323255.rhcloud.com/bg5_40323255/eighteenthirty
 
 四顆齒輪:http://40323255-40323255.rhcloud.com/bg5_40323255/four_gear
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
-個人 github pages 網頁:
+個人 github pages 網頁: http://40323255-40323255.rhcloud.com/static/blog/40323255-qi-mo-bao-gao.html
 
 其他連結
 
