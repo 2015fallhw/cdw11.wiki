@@ -46,7 +46,7 @@ https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf51157788186
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323217?tab=repositories
 
 個人 github pages 網頁:http://cdw11g5web-40323217gm.rhcloud.com/static/blog/40323217-cdw11-bao-gao.html
 
