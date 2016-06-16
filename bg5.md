@@ -10,7 +10,7 @@
 
 個人 github 倉儲:
 
-個人 pelican 網誌: http://cdw11g5-40323204sandy.rhcloud.com/static/blog/40323204-cdw11-bao-gao.html
+個人 pelican 網誌: http://cdw11g5-40323204sandy.rhcloud.com/static/blog/40323204-cdw11-qi-mo-xin-de-bao-gao.html
 
 個人其他連結:
 
