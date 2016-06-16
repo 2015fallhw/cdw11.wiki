@@ -103,6 +103,8 @@ http://python-40123133.rhcloud.com/bg1_40123133_2/test_gear
 
 個人 github pages 網頁: 
 
+個人 OpenShift 連結: http://python-40123131.rhcloud.com/
+
 個人其他連結:
 
 
