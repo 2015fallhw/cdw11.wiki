@@ -52,7 +52,7 @@
 
 個人其他連結:
 
-1.個人 onshape:
+1.個人 onshape:https://cad.onshape.com/documents/0a96b73ec93565d5fb5261cb/w/0c8a3a25599d0955f08aaf6a/e/aa52f98de33c76a2223333de
 
 ***
 
