@@ -77,3 +77,5 @@
 2D鍊條(左18 右30) http://40323154cdw11-eerjthki.rhcloud.com/ag8_40323154/twocircle
 
 2D鍊條(下18 上30) http://40323154cdw11-eerjthki.rhcloud.com/ag8_40323154/eighteenthirty
+
+自評分數: 75分
