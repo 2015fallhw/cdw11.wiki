@@ -4,7 +4,7 @@
 
 2D 繪圖:
 
-垂直鍊條繪圖: http://cdw11g5-40323204sandy.rhcloud.com/bg5_40323204_1/eighteenthirty1
+垂直鍊條繪圖: http://cdw11g5-40323204sandy.rhcloud.com/bg5_40323204_2/eighteenthirty1
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
