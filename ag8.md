@@ -10,10 +10,9 @@
 個人其他連結: http://cdw11-ag100.rhcloud.com/static/blog/40323123-cdw11-qi-mo-bao-gao.html
 
 額外補充:破壞倉儲的人~
-40323204  
-40123129
+40323248檔案取相同名~OverRitten
 2016/06/16
-砍掉index.html以及設定檔
+
 
 
 
