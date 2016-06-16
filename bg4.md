@@ -66,8 +66,7 @@
 
 1.cdw11：[http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw11-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw11-bao-gao.html)
 
-2.cdw13：http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html)
-
+2.cdw13：[http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html)
 
 個人 OpenShift 網頁：
 
