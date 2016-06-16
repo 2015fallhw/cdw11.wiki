@@ -68,11 +68,12 @@
 
 個人 OpenShift 網頁：
 
-1.AAAA：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/AAAAAAAA](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/AAAAAAAA)
+1.cdw11：
+　(1)AAAA：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/AAAAAAAA](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/AAAAAAAA)
 
-2.BADC：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC)
+　(2)BADC：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/BADCBADC)
 
-3.ABCD：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD)
+　(3)ABCD：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/ABCDABCD)
 
 ***
 
