@@ -17,7 +17,7 @@ http://40123129-cdw11.rhcloud.com/bg1_40123129/Spur_Gears
 
 http://40123129-cdw11.rhcloud.com/static/blog/40123129-wang-ji-3d-zheng-chi-lun-chuan-dong-mo-ni.html
 
-OnShape Gear_40123129:
+網際 3D 正齒輪傳動模擬 OnShape Gear_40123129:
 
 https://cad.onshape.com/documents/416bcfb7414468a94d1da8b5/w/bbebd2c36dd7ecb8253760a9/e/2078f4dabf58ed05fbf2f28b
 
