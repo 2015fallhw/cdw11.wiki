@@ -36,6 +36,10 @@
 
 個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
 
+齒輪嚙合(4齒):http://localhost:5000/b40123250_1/fourgear
+
+心得:
+
 個人其他連結:
 
 
