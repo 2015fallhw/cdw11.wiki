@@ -33,16 +33,18 @@ https://cad.onshape.com/documents/f908b506442648865f0e8e43/w/d9c7a46af754ae67350
 
 40323229
 
-2D 繪圖:
+鍊條上30下18齒 : http://cdw11f-40323229.rhcloud.com/bg8_40323229/vertical
 
-組別 github 倉儲:
+齒輪嚙合: 
 
-個人 github 倉儲:
+組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
-個人 pelican 網誌:
+cdw11: 
 
-個人其他連結:
+cdw13: 
 
+個人期末報告: 
+OnShape_gear_relations: 
 ***
 
 40323237
