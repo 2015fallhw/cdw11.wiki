@@ -12,13 +12,24 @@
 
 組員:40323102
 
-2D 繪圖:
+2D 繪圖:  http://40323102final-40323102.rhcloud.com/ag3_40323102/threegear2
 
 組別 github 倉儲:
 
-個人 github 倉儲:
+個人 github 倉儲:  https://github.com/40323102/ag3.git
 
-個人其他連結:
+個人其他連結
+心得:
+
+cdw11:  http://40323102final-40323102.rhcloud.com/static/blog/40323102-w11-bao-gao.html
+
+cdw13:  http://40323102final-40323102.rhcloud.com/static/blog/40323102-w13-bao-gao.html
+
+期末報告:  http://40323102final-40323102.rhcloud.com/static/blog/40323102-final-bao-gao.html
+
+onshape3D齒輪
+
+https://cad.onshape.com/documents/7afa69e8039e8e001bfa3a8c/w/c0ec987897f54f762c2305cf/e/e4028c7de76e45b080503249
 
 -------------------------------------------------------------------------------------------------------
 
