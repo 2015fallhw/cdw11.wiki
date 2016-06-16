@@ -45,7 +45,7 @@
 
 個人 github 倉儲:
 
-個人 github pages 網頁:
+個人 github pages 網頁:http://cdw11g5web-40323217gm.rhcloud.com/static/blog/40323217-cdw11-bao-gao.html
 
 個人其他連結:
 
