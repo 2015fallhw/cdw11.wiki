@@ -100,6 +100,6 @@ https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf51157788186
 
 個人 github pages 網頁:
 
-個人其他連結
+其他連結
 
 http://imgur.com/
