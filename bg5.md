@@ -2,8 +2,6 @@
 
 40323204
 
-2D 繪圖:
-
 垂直鍊條繪圖: http://cdw11g5-40323204sandy.rhcloud.com/bg5_40323204_2/eighteenthirty1
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
@@ -14,10 +12,6 @@
 
 Onshape齒輪繪製:
 https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf511577881863e911/e/2f5927f6835a9194a0e62cd2
-
-個人其他連結:
-
-
 
 -----------------------------------------------------------
 組員:
