@@ -54,6 +54,8 @@ CDW13:http://cdw11-ag100.rhcloud.com/bg1_40123134_3/twocircle
 
 個人 github pages 網頁: 
 
+個人openshift:http://python-40123126.rhcloud.com/
+
 個人其他連結:
 
 
