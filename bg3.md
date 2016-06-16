@@ -26,9 +26,9 @@
 
 個人網頁：
 
-心得 : 
+week11心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
-w
+week14心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao-1.html
 
 oneshape:https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391dfaea91/e/70e0ab08d3abc3089d8c180e
 
