@@ -36,7 +36,7 @@ https://cad.onshape.com/documents/c11cf3b3baaae153c599f095/w/d8e358e88f1eb7fecb2
 
 40323105
 
-2D 繪圖: http://cdw0610-40323105.rhcloud.com/a40323105_1/ag1_2D
+2D 繪圖: http://cdw16-40323105.rhcloud.com/a40323105_1/ag1_2D
 
 個人openshift : http://cdw0610-40323105.rhcloud.com/static/blog/40323105-final-bao-gao.html
 
