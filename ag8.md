@@ -61,6 +61,8 @@
 
 個人 github 倉儲: 
 
+個人網誌:http://gear40323145-ds77317.rhcloud.com/static/blog/40323145-cdw11-bao-gao.html
+
 個人其他連結:
 3D :https://cad.onshape.com/documents/dd57fc2aecf7abd4f684869e/w/fd3eaca6216a313ecb82bd75/e/754ec51af67a7d0682831b3a
 
