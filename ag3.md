@@ -82,4 +82,6 @@ https://cad.onshape.com/documents/f1800ff3b67c0602858b9c13/w/a2b760b15bf8f093d51
 
 cdw11心得:http://ag3-cadp13bg99.rhcloud.com/static/blog/40123254-cdw11-bao-gao.html
 
+cdw12+13心得:http://ag3-cadp13bg99.rhcloud.com/static/blog/40123254-cdw13-bao-gao.html
+
 個人其他連結:
