@@ -80,8 +80,6 @@ https://cad.onshape.com/documents/f1800ff3b67c0602858b9c13/w/a2b760b15bf8f093d51
 
 2D 繪圖:
 
-組別 github 倉儲:
-
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40123254/cdw11-ag3
 
 個人其他連結:
