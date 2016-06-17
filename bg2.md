@@ -99,7 +99,7 @@ cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123232-cdw14-bao-g
 
 個人 github 倉儲:https://github.com/2014cdbg9/cdw11-bg2
 
-個人 github pages 網頁
+github pages 網頁:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/tags.html
 
 3D:https://cad.onshape.com/documents/95d823ef5d63185f528eec7a/w/6abceca113b221603dd73dc0/e/c0f764b1409b9e63ea7b007d
 
@@ -113,7 +113,6 @@ cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw14-bao-g
 
 cdw17:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw17-bao-gao.html
 
-個人其他連結:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/tags.html
 
 
 
