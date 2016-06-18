@@ -1,10 +1,15 @@
 組長:
 
 40323213
+openshift(AAAA):http://cdw11-40323200.rhcloud.com/bg8_40323213/a4
 
-2垂直鍊條：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo2
+openshift(DBAC):http://cdw11-40323200.rhcloud.com/bg8_40323213/DBAC
 
-四個齒輪嚙合：http://cdw11-40323200.rhcloud.com/bg8_40323213_1/oooo
+openshift(ABCD):http://cdw11-40323200.rhcloud.com/bg8_40323213/ABCD
+
+openshift(2垂直鍊條)：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo2
+
+openshift(四個齒輪嚙合)：http://cdw11-40323200.rhcloud.com/bg8_40323213_1/oooo
 
 組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
