@@ -1,7 +1,7 @@
 組長:
 40023139
 
-個人期末報告:
+個人期末報告:http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
 
 2D 正齒輪繪圖:http://cdw161-40023139.rhcloud.com/ag1/gear
 
