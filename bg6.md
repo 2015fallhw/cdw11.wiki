@@ -69,7 +69,7 @@ http://cdw11-40323211.rhcloud.com/static/blog/40323211-cdw11-wang-ji-3d-zheng-ch
 40323210
 2D 繪圖:
 
-組別 github 倉儲:https://github.com/40323210/bg6cdw11
+組別 github 倉儲:https://github.com/40323210/bg6_cdw11
 
 期末報告心得:http://bg6cdw11-40323210.rhcloud.com/static/blog/40323210-qi-mo-bao-gao.html
 
