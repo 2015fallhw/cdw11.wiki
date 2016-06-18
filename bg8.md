@@ -75,7 +75,14 @@ OnShape_gear_relations:
 
 個人 github 倉儲:
 
-個人 pelican 網誌:
+w11 心得：http://cdw11-40323200.rhcloud.com/static/blog/40323237-cdw11-bao-gao.html
+
+w13 心得：http://cdw11-40323200.rhcloud.com/static/blog/40323237-cdw13-bao-gao.html
+
+w14 心得：http://cdw11-40323200.rhcloud.com/static/blog/40323237-cdw14-bao-gao.html
+
+期末報告：http://cdw11-40323200.rhcloud.com/static/blog/40323237-qi-mo-bao-gao.html
+
 
 個人其他連結:
 
