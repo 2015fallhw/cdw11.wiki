@@ -31,9 +31,9 @@ https://cad.onshape.com/documents/f908b506442648865f0e8e43/w/d9c7a46af754ae67350
 
 40323226
 
-垂直鍊條 : http://cdw11-40323200.rhcloud.com/bg8_40323226/1
+垂直鍊條 : http://cdw11-40323200.rhcloud.com/bg8_40323226/2
 
-齒輪嚙合: http://cdw11-40323200.rhcloud.com/bg8_40323226/2
+鍊條: http://cdw11-40323200.rhcloud.com/bg8_40323226/1
 
 組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
