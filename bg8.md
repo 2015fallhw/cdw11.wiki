@@ -4,7 +4,7 @@
 
 2垂直鍊條：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo2
 
-四個齒輪嚙合：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo2
+四個齒輪嚙合：http://cdw11-40323200.rhcloud.com/bg8_40323213_1/oooo
 
 組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
