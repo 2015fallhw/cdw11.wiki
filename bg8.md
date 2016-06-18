@@ -73,9 +73,7 @@ OnShape_gear_relations:
 
 2.openshift網站(四個齒輪嚙合)：http://cdw11-40323200.rhcloud.com/bg8_40323237_1/fourcircle
 
-組別 github 倉儲:
-
-個人 github 倉儲:
+組別 github 倉儲 : https://github.com/tsrnnash/bg8-cdw11
 
 w11 心得：http://cdw11-40323200.rhcloud.com/static/blog/40323237-cdw11-bao-gao.html
 
