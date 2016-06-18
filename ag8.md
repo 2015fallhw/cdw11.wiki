@@ -38,9 +38,15 @@
 
 40323137
 
-2D 繪圖:
+2D 繪圖:http://cdw112d-40323137.rhcloud.com/ag8_40323137/gear
 
-3D :https://cad.onshape.com/documents/d45dee6cc5108983e9981e05/w/c3467511a4cbe742926aa1a9/e/ca5bac8cfeee23d6c9ce11e3
+3D 繪圖:https://cad.onshape.com/documents/115457e789fc4b90eacdeacb/w/409b4f0b1b1a5030ab231e65/e/31f8db14c3cdf4121e43c403
+
+組別 github 倉儲:https://github.com/40323131/cdw2_g8
+
+個人 github 倉儲: https://github.com/40323137/cdw11
+
+自評分數: 70分
 
 40323143
 
