@@ -43,7 +43,7 @@ cdw11:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdw11-bao-gao.html
 
 cdw13:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdw13-bao-gao.html
 
-期末報告:http://cdw11-40323200.rhcloud.com/static/blog/40323226-qi-mo-bao-gao.html
+期末報告:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdwqi-mo-bao-gao.html
 
 onshape:
 
