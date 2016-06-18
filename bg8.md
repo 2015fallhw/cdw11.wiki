@@ -8,7 +8,7 @@ openshift(DBAC):http://cdw11-40323200.rhcloud.com/bg8_40323213/DBAC
 
 openshift(ABCD):http://cdw11-40323200.rhcloud.com/bg8_40323213/ABCD
 
-openshift(2垂直鍊條)：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo
+openshift(鍊條)：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo
 
 openshift(2垂直鍊條)：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo2
 
