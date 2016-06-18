@@ -63,9 +63,7 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 鏈條組合:http://cdw11-40323138.rhcloud.com/a40323138/eighteenthirty
 
-3D製圖齒:https://cad.onshape.com/documents/04367570a69bddb7224a3b87/w/8489c549386051beaa8c7e60/e/79bf506ec972aad91fa11962
-
-3D製圖不同齒:
+3D製圖齒:https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2bcd7c/e/fae938aa85639c88794c46c0
 
 個人 github 倉儲:https://github.com/40323138-1/cdw11
 
