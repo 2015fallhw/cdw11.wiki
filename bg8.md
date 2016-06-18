@@ -8,6 +8,8 @@ openshift(DBAC):http://cdw11-40323200.rhcloud.com/bg8_40323213/DBAC
 
 openshift(ABCD):http://cdw11-40323200.rhcloud.com/bg8_40323213/ABCD
 
+openshift(2垂直鍊條)：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo
+
 openshift(2垂直鍊條)：http://cdw11-40323200.rhcloud.com/bg8_40323213/oo2
 
 openshift(四個齒輪嚙合)：http://cdw11-40323200.rhcloud.com/bg8_40323213_1/oooo
@@ -97,6 +99,7 @@ OnShape_gear_relations:
 
 2D 繪圖:
 
+openshift(垂直鏈條):http://cdw11-40323200.rhcloud.com/bg8_40323242/twocircle2
 組別 github 倉儲:
 
 個人 github 倉儲:
