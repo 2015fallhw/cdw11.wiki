@@ -4,9 +4,9 @@
 
 2D 繪圖:
 
-組別 github 倉儲:
+組別 github 倉儲:https://github.com/40323117/cdw11
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323117/cdw11
 
 個人 pelican 網誌:
 
