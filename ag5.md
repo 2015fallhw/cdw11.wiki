@@ -6,7 +6,7 @@
 
 組別 github 倉儲:
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323138-1/cdw11.git
 
 個人 pelican 網誌:
 
