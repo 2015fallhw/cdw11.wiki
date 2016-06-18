@@ -1,8 +1,9 @@
 組長:
-
 40023139
 
-2D 繪圖:http://cdw161-40023139.rhcloud.com/ag1/gear
+個人期末報告:
+
+2D 正齒輪繪圖:http://cdw161-40023139.rhcloud.com/ag1/gear
 
 個人 github 倉儲:https://github.com/40023139/cdw16                                                                           
 
@@ -11,6 +12,8 @@
 https://cad.onshape.com/documents/2955806994030e25553db6e6/w/03b2c5354f0ef177ff88732c/e/88198c526d3cd53d3faad205
 不同齒
 https://cad.onshape.com/documents/c11cf3b3baaae153c599f095/w/d8e358e88f1eb7fecb2524c2/e/d84e396162d3e4884e00f327
+四齒
+https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01fd72b7/e/bcbe72a470ccd9b4db7ceafd
 
 ----------------------------------
 
