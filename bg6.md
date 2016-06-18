@@ -60,3 +60,28 @@ http://cdw11-40323211.rhcloud.com/static/blog/40323211-cdw11-wang-ji-2d-zheng-ch
 <br/>
 網際 3D 正齒輪傳動模擬 (一) 心得 : 
 http://cdw11-40323211.rhcloud.com/static/blog/40323211-cdw11-wang-ji-3d-zheng-chi-lun-chuan-dong-mo-ni-yi.html
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
+40323210
+2D 繪圖:
+
+組別 github 倉儲:https://github.com/40323210/bg6-cdw11
+
+期末報告心得:http://bg6cdw11-40323210.rhcloud.com/static/blog/40323210-qi-mo-bao-gao.html
+
+2D鍊條畫布:
+
+http://bg6cdw11-40323210.rhcloud.com/bg6_40323210_2/eighteenthirty
+
+2D齒輪畫布:
+
+http://bg6cdw11-40323210.rhcloud.com/bg6_40323210/gear10
+
+onshape3D正齒輪模擬:
+
+https://cad.onshape.com/documents/3072557225fdd691e819c9ed/w/74c367a2b47b332230d5f8a4/e/eff76e142eef7165537b5f01
+
