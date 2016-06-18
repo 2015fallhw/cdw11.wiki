@@ -3,11 +3,11 @@
 -----------------------------------------------------------
 40123129
 
-自行車傳動 2D 鏈條繪圖 報告:
+自行車傳動 2D 鏈條繪圖 報告:http://40123129-cdw11.rhcloud.com/static/blog/40123129-cdw13-bao-gao.html
 
 自行車傳動 2D 鏈條繪圖:http://40123129-cdw11.rhcloud.com/bg1_40123129/Chain
 
-網際 2D 正齒輪傳動囓合繪圖 報告:
+網際 2D 正齒輪傳動囓合繪圖 報告:http://40123129-cdw11.rhcloud.com/static/blog/40123129-wang-ji-2d-zheng-chi-lun-chuan-dong-nie-he-hui-tu.html
 
 網際 2D 正齒輪傳動囓合繪圖:
 http://40123129-cdw11.rhcloud.com/bg1_40123129/Spur_Gears
