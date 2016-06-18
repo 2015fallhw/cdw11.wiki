@@ -54,7 +54,7 @@
 
 個人 github 倉儲:https://github.com/40323122/cdw11
 
-個人 pelican 網誌:
+個人 11周 網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323122-cdw11-bao-gao.html
 
 個人其他連結:
 
