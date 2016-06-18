@@ -36,7 +36,7 @@ https://cad.onshape.com/documents/a0cb0b9f462d8a4256e9915b/w/1f52b144fe0a6e7adbb
 <br/>
 <br/>
 期末報告 心得 : 
-http://cdw11-40328242.rhcloud.com/static/blog/40323243-cdw11-qi-mo-bao-gao.html
+http://cdw11-40323211.rhcloud.com/static/blog/40323211-cdw11-qi-mo-bao-gao.html
 <br/>
 <br/>
 自行車傳動 2D 鏈條繪圖 (二) : 
