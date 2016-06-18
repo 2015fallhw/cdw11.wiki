@@ -25,15 +25,19 @@ https://cad.onshape.com/documents/f908b506442648865f0e8e43/w/d9c7a46af754ae67350
 
 40323226
 
-2D 繪圖:
+垂直鍊條 : 
 
-組別 github 倉儲:
+齒輪嚙合: 
 
-個人 github 倉儲:
+組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
-個人 pelican 網誌:
+cdw11:
 
-個人其他連結:
+cdw13:
+
+期末報告:
+
+onshape:
 
 ***
 
