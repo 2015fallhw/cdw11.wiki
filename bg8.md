@@ -69,9 +69,15 @@ OnShape_gear_relations:
 
 個人2D 繪圖:
 
-1.openshift網站(上30齒下18齒):http://nah2-pythona.rhcloud.com/bg8_40323237/twocircle2
+1.openshift網站(上30齒下18齒):http://cdw11-40323200.rhcloud.com/bg8_40323237_1/twocircle2
 
 2.openshift網站(四個齒輪嚙合)：http://cdw11-40323200.rhcloud.com/bg8_40323237_1/fourcircle
+
+2.openshift網站(AAAA)：http://cdw11-40323200.rhcloud.com/bg8_40323237/a4
+
+2.openshift網站(ABCD)：http://cdw11-40323200.rhcloud.com/bg8_40323237/ABCD
+
+2.openshift網站(BADC)：http://cdw11-40323200.rhcloud.com/bg8_40323237/BADC
 
 組別 github 倉儲 : https://github.com/tsrnnash/bg8-cdw11
 
