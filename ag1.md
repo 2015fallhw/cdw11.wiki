@@ -24,7 +24,7 @@ https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01f
 
 40223153
 
-2D 繪圖:
+2D 繪圖:http://cdw11-ag100.rhcloud.com/aag1/gear
 
 組別 github 倉儲:
 
