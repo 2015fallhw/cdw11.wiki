@@ -25,3 +25,34 @@ https://cad.onshape.com/documents/a0cb0b9f462d8a4256e9915b/w/1f52b144fe0a6e7adbb
 2D齒輪報告: http://cdw11-40323248.rhcloud.com/static/blog/40323248-cdw13bao-gao.html
             
 3D齒輪報告:  http://cdw11-40323248.rhcloud.com/static/blog/40323248-cdw14bao-gao.html    
+
+
+
+組員 : 
+40323211
+<br/>
+<br/>
+期末報告 心得 : 
+http://cdw11-40328242.rhcloud.com/static/blog/40323243-cdw11-qi-mo-bao-gao.html
+<br/>
+<br/>
+自行車傳動 2D 鏈條繪圖 (二) : 
+http://cdw11-40323211.rhcloud.com/bg6_40323211/eighteenthirty
+<br/>
+<br/>
+自行車傳動 2D 鏈條繪圖 (二) 心得 : 
+
+<br/>
+<br/>
+網際 2D 正齒輪傳動囓合繪圖 : 
+http://cdw11-40323211.rhcloud.com/bg6_40323211/threegears
+<br/>
+<br/>
+網際 2D 正齒輪傳動囓合繪圖 心得 : 
+
+<br/>
+<br/>
+網際 3D 正齒輪傳動模擬 (一) onshape : https://cad.onshape.com/documents/3072557225fdd691e819c9ed/w/74c367a2b47b332230d5f8a4/e/eff76e142eef7165537b5f01
+<br/>
+<br/>
+網際 3D 正齒輪傳動模擬 (一) 心得 : 
