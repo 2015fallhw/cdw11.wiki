@@ -44,7 +44,7 @@
 
 40323143
 
-2D 繪圖:http://pythoncdw11-40323143.rhcloud.com/ag8_40323143/gear
+2D 繪圖:http://pythoncdw-40323143.rhcloud.com/ag8_40323143/gear
 
 組別 github 倉儲:https://github.com/40323131/cdw2_g8
 
@@ -52,6 +52,8 @@
 
 個人其他連結:
 3D :https://cad.onshape.com/documents/ea1b4146750171b8d5980d78/w/bf2fb7ac158020c39327c4ab/e/abcdef53f62afc1cf2d37902
+
+自評分數: 70分
 
 40323145
 
