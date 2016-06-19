@@ -48,7 +48,10 @@
 
 >2D鍊條繪圖:http://40323149aa-4460.rhcloud.com/
 
->3D齒輪機構:<br>https://cad.onshape.com/documents/23afa49b7a0869046c631f38/w/5563dda418510cbd34866680/e/48cff9293b3696a4326b282a
+>3D齒輪機構:
+(1)相同齒數齧合:<br>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce<br>
+(2)相異齒數齧合:<br>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/681548d291f3bae17caef8e9<br>
+(3)齒輪齧合組合:<br>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/7369e1e5739ebfa808596728<br>
 
 >40323150 
 
