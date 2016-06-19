@@ -2,12 +2,33 @@
 
 2D 繪圖:
 
-組別 github 倉儲:
+齒輪:
 
-個人 github 倉儲:
+鏈條:
+
+個人 github 倉儲:https://github.com/40323101/cdw11
 
 個人其他連結:
+1.心得
 
+期末報告:
+
+
+2.onshape3D齒輪
+
+同齒:
+
+https://cad.onshape.com/documents/bcb80f7105d74722798f0a60/w/7afacd9b9b078ae0f84bbd52/e/f8ab554a22c155fd48a78d3b
+
+不同齒:
+
+https://cad.onshape.com/documents/8256843fa741d8881ae6ee99/w/5e98be35e8021d42fd4c55c9/e/a0873a8e6d00bc59ac0906d5
+
+4個不同齒:
+
+https://cad.onshape.com/documents/2cac8f7d06665534b012437c/w/306c81dbdf220891ffe757fc/e/f761ee5df7c8251987980c4e
+
+自評:70
 ---------------------------------------------------------------------------------------------------
 
 組員:40323102
