@@ -73,6 +73,8 @@
 
 2.cdw13：[http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-cdw13-bao-gao.html)
 
+3.期末報告：[http://cdw11-40323203.rhcloud.com/static/blog/40323205-qi-mo-bao-gao.html](http://cdw11-40323203.rhcloud.com/static/blog/40323205-qi-mo-bao-gao.html)
+
 個人 OpenShift 網頁：
 
 1.cdw11：
@@ -86,6 +88,12 @@
 2.cdw13：
 
 　鍊條翻轉90度：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/eighteenthirty](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/eighteenthirty)
+
+3.期末報告：
+
+　2D齒輪繪製：[http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/gearwheel](http://bg4cdw11-40323205.rhcloud.com/bg4_40323205/gearwheel)
+
+　3D齒輪繪製(Onshape)：[https://cad.onshape.com/documents/a5188ea933d01b4f6e7d8c12/w/abe881082e9eb6993468896d/e/135634e97d7e02e9a0e4013e](https://cad.onshape.com/documents/a5188ea933d01b4f6e7d8c12/w/abe881082e9eb6993468896d/e/135634e97d7e02e9a0e4013e)
 
 ***
 
