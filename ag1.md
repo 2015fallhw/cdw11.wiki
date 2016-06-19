@@ -70,7 +70,7 @@ https://cad.onshape.com/documents/86fd9d81eea4d1b5476e2c0a/w/edfaeb51623e755ef31
 修改衝突 : 40323145md檔重複 (6/18)
 
 自評 : 
-78
+75
 ----------------------------------
 
 組員:
