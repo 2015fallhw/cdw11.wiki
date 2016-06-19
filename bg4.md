@@ -117,7 +117,15 @@ abcd:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskabcd](http://bg4cdw1
 
 eighteenthirty:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/eighteenthirty](http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/eighteenthirty)
 
-個人其他連結:
+3.cdw15期末報告:
+
+組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw15-bao-gao.html
+
+onshape網址:
+
+https://cad.onshape.com/documents/71aa47b453d21c65071cf6d0/w/2e87e62286d71b9c6966ab09/e/1be9a9c6a5ccf657bd05850b
+
+
 
 ***
 
