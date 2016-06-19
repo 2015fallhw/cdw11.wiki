@@ -46,7 +46,7 @@ https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01f
 
 2D 繪圖: http://cdw16-40323105.rhcloud.com/a40323105_1/ag1_2D
 
-個人openshift : http://cdw0610-40323105.rhcloud.com/static/blog/40323105-final-bao-gao.html
+個人openshift : http://cdw11-ag100.rhcloud.com/static/blog/40323105-qi-mo-bao-gao.html
 
 個人 github 倉儲: https://github.com/40323105/cdw11
 
@@ -66,7 +66,9 @@ https://cad.onshape.com/documents/86fd9d81eea4d1b5476e2c0a/w/edfaeb51623e755ef31
 
 修改衝突 :  40123129 title錯誤導致出現衝突 (6/17)
 
+修改衝突 : 40323145md檔重複 (6/18)
 
+自評 : 75
 ----------------------------------
 
 組員:
