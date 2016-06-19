@@ -109,7 +109,7 @@ badc:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskbadc](http://bg4cdw1
 
 abcd:[http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskabcd](http://bg4cdw11-40323208.rhcloud.com/bg4_40323208/taskabcd)
 
-2.cdw13作業: 
+2.cdw13作業:(翻轉鍊條) 
 
 組別倉儲: http://cdw11-40323203.rhcloud.com/static/blog/40323208-cdw13-bao-gao.html
 
@@ -125,7 +125,11 @@ onshape網址:
 
 https://cad.onshape.com/documents/71aa47b453d21c65071cf6d0/w/2e87e62286d71b9c6966ab09/e/1be9a9c6a5ccf657bd05850b
 
+心得:
 
+一開始其實很茫然，不知道要怎麼著手，也不太清楚重點是什麼，後來組員的努力嘗試，讓我有了頭緒開始動手，雖然不是第一個完成，但是我努力詢問已經會了的同學，自己慢慢地摸索，後來成功後也教不會的同學，這也算是有學習到東西吧!這學期主要是協同的工作，謝謝組員的努力及耐心，也更了解了協同工作下，大家更須努力互相配合。
+
+自評分數: 70分
 
 ***
 
