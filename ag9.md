@@ -58,7 +58,14 @@
 
 >2D鍊條繪圖:http://cdw2aaaa-889988.rhcloud.com/
 
->3D齒輪機構:<br>https://cad.onshape.com/documents/2d1c3dd4f6944e58d354e4d8/w/dc6cce6c312c64ca3a32eb7e/e/772696c36edd2236805f89d4
+>3D齒輪機構:<br>
+(1)相同齒數齧合:<br>https://cad.onshape.com/documents/2d1c3dd4f6944e58d354e4d8/w/dc6cce6c312c64ca3a32eb7e/e/f65e6b6a9cf153d99465e896
+(2)相異齒數齧合:<br>https://cad.onshape.com/documents/2d1c3dd4f6944e58d354e4d8/w/dc6cce6c312c64ca3a32eb7e/e/1aea4c6c9d85742461885530
+(3)齒輪齧合組合:<br>https://cad.onshape.com/documents/2d1c3dd4f6944e58d354e4d8/w/dc6cce6c312c64ca3a32eb7e/e/b063e734fa1a37ebcd1b6033
+心得:
+這學期剛開始覺得還滿放空的，害得很多次上課感覺都沒有學習到新的東西，然後期中時才發覺很多事情都還沒有做，然後才在趕來趕去，也和其他人一起討論，之後感覺有把心漸漸收回來，趁著這段時機 把之前的東西翻了一遍，不懂的就詢問同學，最後終於可以自己完成以ONSHAPE匯出3D齒輪機構。
+一個學期很快又要結束了，希望升上大三 能有個嶄新的開始 不要再像這次拖拖拉拉的了。
+自評:68分
 
 >40323153 
 
