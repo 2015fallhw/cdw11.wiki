@@ -59,7 +59,7 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 第十一週 :http://cdw11-ag100.rhcloud.com/static/blog/40323138-cdw11-bao-gao.html
 
-第十七週期末報告 :
+第十七週期末報告 :http://cdw17-40323138.rhcloud.com/static/blog/40323138-cdw17-qi-mo-bao-gao.html
 
 2D 齒輪組:http://cdw11-40323138.rhcloud.com/a40323138/gears
 
