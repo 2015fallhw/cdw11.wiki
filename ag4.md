@@ -59,15 +59,23 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 第十一週 :http://cdw11-ag100.rhcloud.com/static/blog/40323138-cdw11-bao-gao.html
 
+第十七週期末報告 :
+
 2D 齒輪組:http://cdw11-40323138.rhcloud.com/a40323138/gears
 
 鏈條組合:http://cdw11-40323138.rhcloud.com/a40323138/eighteenthirty
 
-3D製圖齒:https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2bcd7c/e/fae938aa85639c88794c46c0
+2 個 3D製圖同齒齒輪 :
+
+https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2bcd7c/e/fae938aa85639c88794c46c0
+
+4 個 3D製圖齒輪 :
+
+https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2bcd7c/e/fae938aa85639c88794c46c0
+
+作動影片：https://www.youtube.com/watch?v=XLYwZjGHwfk
 
 個人 github 倉儲:https://github.com/40323138-1/cdw11
-
-個人其他連結:
 
 自評:70
 
