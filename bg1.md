@@ -22,13 +22,13 @@ https://cad.onshape.com/documents/416bcfb7414468a94d1da8b5/w/bbebd2c36dd7ecb8253
 -----------------------------------------------------------
 40123144
 
-2D 繪圖:
+CDW11期末報告:http://cdw11-ag100.rhcloud.com/static/blog/40123144-qi-mo-bao-gao-_2.html
 
 個人 github 倉儲:
 
 個人 github pages 網頁: 
 
-個人openshift:http://python-40123144.rhcloud.com//bg40123144/twocircle/0/0
+openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircle/0/0
 
 個人網頁：
 
