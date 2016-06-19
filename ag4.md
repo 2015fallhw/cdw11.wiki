@@ -77,7 +77,7 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 
 個人 github 倉儲:https://github.com/40323138-1/cdw11
 
-自評:70
+自評:75
 
 --------------------------------------------------------------------
 組員:40323144
