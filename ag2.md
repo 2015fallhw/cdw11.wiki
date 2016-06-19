@@ -9,6 +9,12 @@
 
 個人 pelican 網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323117-cdw11-qi-mo-bao-gao.html
 
+AAAA繪圖:http://i.imgur.com/e2gHTad.jpg
+
+BADC繪圖:http://i.imgur.com/US1QJxl.jpg
+
+ABCD繪圖:http://i.imgur.com/FwErOhF.jpg
+
 3D 繪圖:
 
 心得:一轉眼就到期末了，很感謝同學們的教導，讓我從完全不懂到開始懂一些東西，還有大家的分工合作讓我們可以順利完成。
