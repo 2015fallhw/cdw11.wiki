@@ -43,13 +43,16 @@ https://cad.onshape.com/documents/7afa69e8039e8e001bfa3a8c/w/c0ec987897f54f762c2
 
 2D 繪圖:
 
-組別 github 倉儲:
-
 個人 github 倉儲:https://github.com/40323103/cdw11
 
 個人其他連結:
 
-onshape3D齒輪
+1.心得
+
+期末報告:
+
+
+2.onshape3D齒輪
 
 同齒:
 
@@ -63,7 +66,7 @@ https://cad.onshape.com/documents/b077fed82d973439e5bc51cf/w/2657c6fb52a518fd174
 
 https://cad.onshape.com/documents/48e8e8d00cc06fcd0cd20ff2/w/51539761f25122262bdfa598/e/f3d11ae9d9d68d639ef8fb3a
 
-
+自評:70
 
 
 -------------------------------------------------------------------------------------------------------
