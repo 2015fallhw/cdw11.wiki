@@ -27,7 +27,8 @@
 個人 github pages 網頁:
 
 1. cdw11 : http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw11-bao-gao.html
-2. cdw13:http://cdw11-40323203.rhcloud.com/static/blog/tag/40323202.html
+2. cdw13:http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw13-bao-gao.html
+
 個人其他連結:
 
 個人網頁：
