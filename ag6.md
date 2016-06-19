@@ -42,7 +42,7 @@ ABCD:http://final-cdwag6.rhcloud.com/ag6_40323147_1/task50_3
 
 2D齒輪嚙合:http://final-cdwag6.rhcloud.com/ag6_40323147_1/threegear/25/15/20
 
-3D齒輪嚙合:https://cad.onshape.com/documents/92594183cf887fb33e172feb/w/2d6d559e90e247a805f15a9a/e/5aa0ba540622c89bfacb73b7
+3D齒輪嚙合:https://cad.onshape.com/documents/37725b8b59a7a12e66be1c93/w/b889b8bb0aaf2ef21d515959/e/84ef61d9ff849d56b32c0364
 
 期末報告-字母繪製:http://final-cdwag6.rhcloud.com/static/blog/40323147-cdw11-zi-mu-hui-zhi.html
 
