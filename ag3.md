@@ -49,6 +49,23 @@ https://cad.onshape.com/documents/7afa69e8039e8e001bfa3a8c/w/c0ec987897f54f762c2
 
 個人其他連結:
 
+onshape3D齒輪
+
+同齒:
+
+https://cad.onshape.com/documents/ff7c978e0b42168cb66cde3e/w/3314904b026cfff6ceda01c5/e/58b1798848df6d58fa682108
+
+不同齒:
+
+https://cad.onshape.com/documents/b077fed82d973439e5bc51cf/w/2657c6fb52a518fd1743d24d/e/f82e15519404e7c2a5624a2c
+
+4個不同齒:
+
+https://cad.onshape.com/documents/48e8e8d00cc06fcd0cd20ff2/w/51539761f25122262bdfa598/e/f3d11ae9d9d68d639ef8fb3a
+
+
+
+
 -------------------------------------------------------------------------------------------------------
 
 組員:40323108
