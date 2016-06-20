@@ -9,11 +9,11 @@
 
 個人 pelican 網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323117-cdw11-qi-mo-bao-gao.html
 
-AAAA繪圖:http://i.imgur.com/e2gHTad.jpg
+AAAA繪圖:http://i.imgur.com/bqXytEr.png
 
-BADC繪圖:http://i.imgur.com/US1QJxl.jpg
+BADC繪圖:http://i.imgur.com/95b2Vmt.png
 
-ABCD繪圖:http://i.imgur.com/FwErOhF.jpg
+ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 3D 繪圖:
 
