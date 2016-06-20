@@ -46,6 +46,14 @@ Onshape-3D齒輪協同繪圖:
 
 >http://cdw11-40323132.rhcloud.com/ag9_40323132/task1b
 
+>http://32-40323132.rhcloud.com/a40323132_1/ag9_2D
+
+>http://32-40323132.rhcloud.com/a40323132_1/ag9_2D1
+
+>3D齒輪繪圖:
+
+>https://cad.onshape.com/documents/60326a7d3a0e3379d1ff94b6/w/0b513fb234a493a1c2ee6db3/e/8570d1e9ae5df5a97b8e4150
+
 >40323149 
 
 >個人倉儲:<br>https://github.com/40323149/cdw2<br>https://github.com/40323149/cdw11
