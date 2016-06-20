@@ -3,14 +3,21 @@
 40123202
 
 2D 繪圖
+
 * 齒輪 http://40123235bg2-cadp13ag35.rhcloud.com/b40123235_1/fourgear
 * 鍊條 http://40123235bg2-cadp13ag35.rhcloud.com/b40123235/eighteenthirty
+
 github 倉儲
+
 * 組別:https://github.com/2014cdbg9/cdw11-bg2
 * 個人:https://github.com/2014cdbg1/cdw11
+
 github pages 網頁
+
 * http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/tags.html
+
 心得
+
 * cdw11
 * cdw13
 * cdw14
