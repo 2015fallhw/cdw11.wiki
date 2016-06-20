@@ -4,7 +4,7 @@
      
 2D 繪圖:
 
-組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
+組別 github 倉儲:https://github.com/40323130/2016springcd_aG4
 
 個人 github 倉儲:
 
@@ -23,7 +23,7 @@ http://cdw11-40323135.rhcloud.com/ag4_40323138task3/task3
 http://cdw11-40323135.rhcloud.com/ag4/task1
 http://cdw11-40323135.rhcloud.com/ag4_40323135a/aaaa
 
-組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
+組別 github 倉儲:https://github.com/40323130/2016springcd_aG4
 
 個人 github 倉儲:
 
@@ -46,7 +46,7 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 2D 繪圖:
 
-組別 github 倉儲: http://2015fallhw.github.io/cdw2/post/category/ag4.html
+組別 github 倉儲: https://github.com/40323130/2016springcd_aG4
 
 個人 github 倉儲:
 
@@ -75,7 +75,7 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 
 作動影片：https://www.youtube.com/watch?v=XLYwZjGHwfk
 
-個人 github 倉儲:https://github.com/40323138-1/cdw11
+個人 github 倉儲:https://github.com/40323130/2016springcd_aG4
 
 自評:75
 
@@ -89,7 +89,7 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
  http://cdw2-nfu40323144.rhcloud.com/ag4_40323144task3/task3
  http://cdw2-nfu40323144.rhcloud.com/ag4/task1
 
-組別 github 倉儲:  http://2015fallhw.github.io/cdw2/post/category/ag4.html
+組別 github 倉儲:  https://github.com/40323130/2016springcd_aG4.git
 
 個人 github 倉儲:
 
@@ -102,7 +102,7 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 
 2D 繪圖:http://40323130-40323130.rhcloud.com/ag4_40323130/gear
 
-組別 github 倉儲:http://2015fallhw.github.io/cdw2/post/category/ag4.html
+組別 github 倉儲:https://github.com/40323130/2016springcd_aG4.git
 
 個人 github 倉儲:https://github.com/40323130/cdw11
 
