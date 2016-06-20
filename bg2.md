@@ -22,9 +22,9 @@ github pages 網頁
 
 心得
 
-* cdw11 
-* cdw13 
-* cdw14 
+* cdw11  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw11-bao-gao.html
+* cdw13  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw13-bao-gao.html
+* cdw14  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw14-bao-gao.html
 
 
 
