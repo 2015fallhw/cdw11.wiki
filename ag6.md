@@ -25,6 +25,12 @@ ABCD:http://final-cdwag6.rhcloud.com/ag6_40323133_1/task50_3
 
 期末報告-3D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323133-cdw11-3dchi-lun-nie-he-xin-de-bao-gao.html
 
+期末專案報告:https://40323155.github.io/2016springcd_aG6/static/blog//40323133-qi-mo-kao-zhou-zhuan-an-bao-gao.html
+
+期末專案2D繪圖:http://finaltest-cdwag6.rhcloud.com/ag6/a40323133
+
+期末專案3D繪圖:
+
 自評成績:65
 
 <HR>
@@ -53,6 +59,12 @@ ABCD:http://final-cdwag6.rhcloud.com/ag6_40323147_1/task50_3
 期末報告-2D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323147-cdw11-2dchi-lun-nie-he-xin-de-bao-gao.html
 
 期末報告-3D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323147-cdw11-3dchi-lun-nie-he-xin-de-bao-gao.html
+
+期末專案報告:https://40323155.github.io/2016springcd_aG6/static/blog//40323147-qi-mo-kao-zhou-zhuan-an-bao-gao.html
+
+期末專案2D繪圖:http://finaltest-cdwag6.rhcloud.com/ag6/a40323147
+
+期末專案3D繪圖:
 
 自評成績:65
 
@@ -83,6 +95,12 @@ ABCD:http://final-cdwag6.rhcloud.com/ag6_40323152_1/task50_3
 
 期末報告-3D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323152-cdw11-3dchi-lun-nie-he-xin-de-bao-gao.html
 
+期末專案報告:https://40323155.github.io/2016springcd_aG6/static/blog//40323152-qi-mo-kao-zhou-zhuan-an-bao-gao.html
+
+期末專案2D繪圖:http://finaltest-cdwag6.rhcloud.com/ag6/a40323152
+
+期末專案3D繪圖:
+
 自評成績:65
 
 <HR>
@@ -112,6 +130,12 @@ ABCD:http://final-cdwag6.rhcloud.com/ag6_40323155_1/task50_3
 
 期末報告-3D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323155-cdw11-3dchi-lun-nie-he-xin-de-bao-gao.html
 
+期末專案報告:https://40323155.github.io/2016springcd_aG6/static/blog//40323155-qi-mo-kao-zhou-zhuan-an-bao-gao.html
+
+期末專案2D繪圖:http://finaltest-cdwag6.rhcloud.com/ag6/a40323155
+
+期末專案3D繪圖:
+
 自評成績:65
 
 <HR>
@@ -140,5 +164,11 @@ ABCD:http://final-cdwag6.rhcloud.com/ag6_40323156_1/task50_3
 期末報告-2D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323156-cdw11-2dchi-lun-nie-he-xin-de-bao-gao.html
 
 期末報告-3D齒輪嚙合:http://final-cdwag6.rhcloud.com/static/blog/40323156-cdw11-3dchi-lun-nie-he-xin-de-bao-gao.html
+
+期末專案報告:https://40323155.github.io/2016springcd_aG6/static/blog//40323156-qi-mo-kao-zhou-zhuan-an-bao-gao.html
+
+期末專案2D繪圖:http://finaltest-cdwag6.rhcloud.com/ag6/a40323156
+
+期末專案3D繪圖:
 
 自評成績:65
