@@ -26,6 +26,12 @@ Onshape-3D齒輪協同繪圖:
 
 >2D鍊條繪圖:http://python-40323125.rhcloud.com/
 
+http://cdw11-40323125.rhcloud.com/ag9_40323125/gear
+
+http://cdw11-40323125.rhcloud.com/ag9_40323125/twocircle
+
+http://cdw11-40323125.rhcloud.com/ag9_40323125/eighteenthirty
+
 ## 組員:
 
 >40323126 
