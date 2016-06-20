@@ -7,6 +7,10 @@
 * 齒輪 http://40123235bg2-cadp13ag35.rhcloud.com/b40123235_1/fourgear
 * 鍊條 http://40123235bg2-cadp13ag35.rhcloud.com/b40123235/eighteenthirty
 
+3D 繪圖
+
+* 齒輪 https://cad.onshape.com/documents/95d823ef5d63185f528eec7a/w/6abceca113b221603dd73dc0/e/fd49a2f363c0aafaff077505
+
 github 倉儲
 
 * 組別:https://github.com/2014cdbg9/cdw11-bg2
@@ -18,9 +22,9 @@ github pages 網頁
 
 心得
 
-* cdw11
-* cdw13
-* cdw14
+* cdw11 
+* cdw13 
+* cdw14 
 
 
 
