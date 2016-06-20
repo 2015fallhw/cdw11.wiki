@@ -1,5 +1,7 @@
 2016/06/20 更新<br>
-Onshape-3D偕同齒輪繪製:<br>https://cad.onshape.com/documents/c95fce35f555915da5b4c565/w/3bb8865e644f327d2314a238/e/e59c9a138b105a4f441f247b
+Onshape-3D齒輪協同繪圖:
+<br>https://cad.onshape.com/documents/c95fce35f555915da5b4c565/w/3bb8865e644f327d2314a238/e/e59c9a138b105a4f441f247b<br>
+[影片連結請點此](https://vimeo.com/171346543)
 ***
 >AG9-班級協同網址(CDW2網頁):[http://2015fallhw.github.io/cdw2/post/category/ag9.html](http://2015fallhw.github.io/cdw2/post/category/ag9.html)
 
