@@ -38,13 +38,18 @@ _________________________________________________________________
 
 組員 : 40123141
 
+2D齒輪組合 :  http://python2-40123141.rhcloud.com/
+
+3D齒輪嚙合 :https://cad.onshape.com/documents/574b9ad1e4b03afcd8d33eb3/w/9d3f91ed8d3355f80c90b0aa/e/aa68119b8eb17dfcdd8a48e5
+
+個人github 倉儲 :https://github.com/40123141/cdw11
+
+2D鏈條組合 :  http://cdw16-40123141.rhcloud.com/
+
 第十六週心得 : 
 
 開啟最初的齒輪頁面，打開頁面原始碼再進入SciTE修改程式碼，呈現出三個齒輪，並試著修改大小與距離，控制三個齒輪嚙合。我覺得修改程式碼與其他比起來，我反花最多的是openshift，由於金鑰遺失又要重新打一次，但是步驟錯誤，導致一直無法clone下來，只好一直重新回顧影片，最後還是組員幫忙找錯誤才發現順序的小錯誤。而3D繪圖則是使用onshape，修改程式參數，但要注意嚙合兩齒的模數要相同才能嚙合
 
-2D齒輪組合 :  http://python2-40123141.rhcloud.com/
-
-3D齒輪嚙合 :https://cad.onshape.com/documents/574b9ad1e4b03afcd8d33eb3/w/9d3f91ed8d3355f80c90b0aa/e/aa68119b8eb17dfcdd8a48e5
 
 自評分數 : 65
 
@@ -56,9 +61,7 @@ _________________________________________________________________
 
 照著同組組員40123149的心得步驟教學，修改myflaskapp.py中的檔案，增加import users.a.g7.ag7_40123141_1與app.register_blueprint(users.a.g7.ag7_40123141_1.ag7_40123141_1)後存檔
 
-個人github 倉儲 :https://github.com/40123141/cdw11
 
-2D鏈條組合 :  http://cdw16-40123141.rhcloud.com/
 
 自評分數 : 65
 
