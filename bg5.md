@@ -78,6 +78,8 @@ https://cad.onshape.com/documents/813b1be513881a9dca97f215/w/9b903ed923d87c879f3
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
+個人 github 倉儲: https://github.com/40323253/cdw11_40323253
+
 個人 github pages 網頁: http://cdw11-40323253.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
 
 其他連結: http://imgur.com/
