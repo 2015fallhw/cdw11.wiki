@@ -72,11 +72,13 @@ https://cad.onshape.com/documents/813b1be513881a9dca97f215/w/9b903ed923d87c879f3
  
 2D 繪圖(垂直鍊條): http://cdw11-40323253.rhcloud.com/bg5_40323253_1/eighteenthirty
 
-2D 繪圖(四顆齒輪):http://cdw11-40323253.rhcloud.com/bg5_40323253_2/a
+2D 繪圖(四顆齒輪): http://cdw11-40323253.rhcloud.com/bg5_40323253_2/a
+
+3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/bf576c7c18f9b597159f8b27/w/9e432123ecb2ff80dd0b7b3d/e/546c215c5ea353f208c7db2b
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
-個人 github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
+個人 github pages 網頁: http://cdw11-40323253.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
 
 其他連結: http://imgur.com/
 
