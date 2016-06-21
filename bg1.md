@@ -64,15 +64,15 @@ CDW13:http://cdw11-ag100.rhcloud.com/bg1_40123134_3/twocircle
 ---------------------------------------
 40123156
 
-2D 繪圖: http://cdw2bg1-40123156.rhcloud.com/bg1_40123156_2/twocircle
+創造2D鍊條: http://cdw11-ag100.rhcloud.com/static/blog/40123156-chuang-zao-2dlian-tiao.html
 
-http://cdw2bg1-40123156.rhcloud.com/bg1_40123156_2/threegear
+2D鍊條立直: http://cdw11-ag100.rhcloud.com/static/blog/40123156-2dlian-tiao-li-zhi.html
 
 個人 github 倉儲: 
 
 個人 github pages 網頁: 
 
-個人 OpenShift 連結: http://cdw2bg1-40123156.rhcloud.com/
+個人 OpenShift 連結: 
 
 
 
