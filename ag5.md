@@ -31,7 +31,7 @@
 ***
 40123145
 
-2D 繪圖:
+期末報告:
 
 3D齒輪: https://cad.onshape.com/documents/aeb63baf86a0f1cb63c7b0cc/w/236482a88c88d73f7d3b356b/e/be28924879143778a5fe6cdf
 
@@ -51,7 +51,7 @@
 
 
 
-自評分數:60
+自評分數:70
 ***
 40323121
 
