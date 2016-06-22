@@ -71,17 +71,12 @@ openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircl
 ---------------------------------------
 40123156
 
-創造2D鍊條: http://cdw11-ag100.rhcloud.com/static/blog/40123156-chuang-zao-2dlian-tiao.html
+創造2D鍊條: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-2dlian-tiao.html
 
-2D鍊條立直: http://cdw11-ag100.rhcloud.com/static/blog/40123156-2dlian-tiao-li-zhi.html
+2D鍊條立直: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-2dlian-tiao-li-zhi.html
 
 創造3D齒輪: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-3dchi-lun.html
 
-個人 github 倉儲: 
-
-個人 github pages 網頁: 
-
-個人 OpenShift 連結: 
 
 
 
