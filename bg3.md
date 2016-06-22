@@ -35,23 +35,29 @@ oneshape:https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9
 ---------------------------------------
 40123250
 
-2D 繪圖:
+一.各人倉儲及網頁：
 
-個人 github 倉儲:https://github.com/40123250/cdw11
+1.個人 github 倉儲:https://github.com/40123250/cdw11
 
-個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
+2.個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
 
-2016/06/16齒輪嚙合(4齒):http://localhost:5000/b40123250_1/fourgear
+二.成果列表及心得
 
-心得:
+(一)齒輪嚙合作業:
 
-在2016/06/16星期四那天完成近端2D齒輪嚙合
+1.完成項目及日期:2016/06/16完成近端2D齒輪嚙合
+
+2.成果：齒輪嚙合(4齒)http://localhost:5000/b40123250_1/fourgear
+
+3.心得:
+
+  在2016/06/16星期四那天完成近端2D齒輪嚙合
+
+三週期
 
 Week11:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
 
 個人其他連結:
-
-
 
 
 
