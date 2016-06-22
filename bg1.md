@@ -50,12 +50,7 @@ openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircl
 
 
 
-個人 github pages 網頁:
-
-個人其他連結:
-
-
-
+個人 github pages 網頁:http://python-40123134.rhcloud.com/static/blog/search.html?q=40123134
 
 
 ---------------------------------------
