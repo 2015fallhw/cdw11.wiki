@@ -53,7 +53,7 @@ oneshape:https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9
 
   在2016/06/16星期四那天完成近端2D齒輪嚙合
 
-三週期
+三.週期
 
 Week11:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
 
