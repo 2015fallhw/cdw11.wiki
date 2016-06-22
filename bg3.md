@@ -41,9 +41,11 @@ oneshape:https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9
 
 個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
 
-齒輪嚙合(4齒):http://localhost:5000/b40123250_1/fourgear
+2016/06/16齒輪嚙合(4齒):http://localhost:5000/b40123250_1/fourgear
 
 心得:
+
+在2016/06/16星期四那天完成近端2D齒輪嚙合
 
 Week11:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
 
