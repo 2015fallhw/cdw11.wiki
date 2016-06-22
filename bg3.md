@@ -26,6 +26,28 @@
 
 個人網頁：
 
+二.成果列表及心得
+
+(一)直立式鍊條作業:
+
+1.完成項目及日期:
+
+2.成果：
+
+3.心得:
+
+(二)齒輪嚙合作業:
+
+1.完成項目及日期:2016/06/16完成近端2D齒輪嚙合
+
+2.成果：齒輪嚙合(4齒)http://localhost:5000/b40123224_1/fourgear
+
+3.心得:
+
+  在2016/06/16星期四那天完成近端2D齒輪嚙合
+
+三.週期
+
 week11心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
 week14心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao-1.html
