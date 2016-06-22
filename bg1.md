@@ -98,7 +98,7 @@ openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircl
 
 2D 正齒輪傳動囓合繪圖:http://python-40123133.rhcloud.com//static/blog/40123133-wang-ji-2d-zheng-chi-lun-bao-gao.html
 
-個人 OpenShift 連結:http://python-40123133.rhcloud.com/
+
 
 
 
