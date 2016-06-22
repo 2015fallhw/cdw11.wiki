@@ -24,9 +24,9 @@ Openshift 網頁:
 
 3)BADC http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC
 
-4)circlehttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/circle/10
+4)circle http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/circle/10
 
-5)chainhttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/chain
+5)chain http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/chain
 
 個人其他連結:
 
