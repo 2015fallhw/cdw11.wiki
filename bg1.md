@@ -36,9 +36,21 @@ openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircl
 40123134
 
 
+ 2D 鏈條繪圖 繪圖:http://python-40123134.rhcloud.com/bg1_40123134_3/eighteenthirty
 
-個人 github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/category/bg1.html
-CDW13:http://cdw11-ag100.rhcloud.com/bg1_40123134_3/twocircle
+ 2D 鏈條繪圖 報告:http://python-40123134.rhcloud.com/static/blog/40123134-2dlian-tiao-bao-gao.html
+
+ 2D 正齒輪傳動囓合繪圖  繪圖:http://python-40123134.rhcloud.com/bg1_40123134_4/Spur_Gears
+
+ 2D 正齒輪傳動囓合繪圖  報告:http://python-40123134.rhcloud.com/static/blog/40123134-2dchi-lun-bao-gao.html
+ 
+ 3D 正齒輪傳動模擬 繪圖:https://cad.onshape.com/documents/31717918e09aec7183782583/w/696f4f111433834cbed82add/e/e9153cc3664d6d4b47d88789
+
+ 3D 正齒輪傳動模擬 報告:http://python-40123134.rhcloud.com/static/blog/40123134-3dchi-lun-bao-gao.html
+
+
+
+個人 github pages 網頁:
 
 個人其他連結:
 
