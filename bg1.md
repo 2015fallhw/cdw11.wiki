@@ -88,17 +88,18 @@ openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircl
 
 2D 繪圖:
  
-http://python-40123133.rhcloud.com/bg1_40123133_2/twocircle
+2D 鏈條繪圖:http://python-40123133.rhcloud.com/bg1_40123133_2/eighteenthirty
 
-http://python-40123133.rhcloud.com/bg1_40123133_2/test_gear
+2D 正齒輪傳動囓合繪圖:http://python-40123133.rhcloud.com/bg1_40123133_2/test_gear
 
-個人 github 倉儲: 
+心得:
 
-個人 github pages 網頁: 
+2D 鏈條繪圖:http://python-40123133.rhcloud.com/static/blog/40123133-2d-lian-tiao-bao-gao.html
+
+2D 正齒輪傳動囓合繪圖:http://python-40123133.rhcloud.com//static/blog/40123133-wang-ji-2d-zheng-chi-lun-bao-gao.html
 
 個人 OpenShift 連結:http://python-40123133.rhcloud.com/
 
-個人其他連結:
 
 
 
