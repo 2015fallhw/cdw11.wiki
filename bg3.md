@@ -85,6 +85,14 @@ oneshape:https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9
 
   在2016/06/16星期四那天完成近端2D齒輪嚙合
 
+(三)
+
+1.完成項目及日期
+
+2.成果:https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391dfaea91/e/70e0ab08d3abc3089d8c180e
+
+3.心得：
+
 三.週期
 
 Week11:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
