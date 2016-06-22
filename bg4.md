@@ -4,11 +4,29 @@
 
 2D 繪圖:
 
-組別 github 倉儲: 
+組別 github 倉儲:https://github.com/40323203/bg4_cdw11 
 
 個人 github 倉儲: 
 
-個人 pelican 網誌: 
+個人 github pages 網誌: 
+1)11週
+http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw11-bao-gao.html
+2)13週
+http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw13-bao-gao.html
+3)15週
+http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw15-bao-gao.html
+
+Openshift 網頁:
+1)AAAA
+http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/AAAA
+2)ABCD
+http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/ABCD
+3)BADC
+http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC
+4)circle
+http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/circle/10
+5)chain
+http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/chain
 
 個人其他連結:
 
