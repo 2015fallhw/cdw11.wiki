@@ -9,24 +9,24 @@
 個人 github 倉儲: 
 
 個人 github pages 網誌: 
-1)11週
-http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw11-bao-gao.html
-2)13週
-http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw13-bao-gao.html
-3)15週
-http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw15-bao-gao.html
+
+1)11週http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw11-bao-gao.html
+
+2)13週http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw13-bao-gao.html
+
+3)15週http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw15-bao-gao.html
 
 Openshift 網頁:
-1)AAAA
-http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/AAAA
-2)ABCD
-http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/ABCD
-3)BADC
-http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC
-4)circle
-http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/circle/10
-5)chain
-http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/chain
+
+1)AAAAhttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/AAAA
+
+2)ABCDhttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/ABCD
+
+3)BADChttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC
+
+4)circlehttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/circle/10
+
+5)chainhttp://bg4cdw11-40323201.rhcloud.com/bg4_40323201/chain
 
 個人其他連結:
 
