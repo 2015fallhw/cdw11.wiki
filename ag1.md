@@ -69,6 +69,14 @@ https://cad.onshape.com/documents/86fd9d81eea4d1b5476e2c0a/w/edfaeb51623e755ef31
 
 修改衝突 : 40323145md檔重複 (6/18)
 
+cdw18 組別網誌 :
+
+http://ag1finalreport-40323106.rhcloud.com//static/blog/category/ag1.html
+
+個人網頁 :
+
+http://finalreport-40323105.rhcloud.com/static/blog/40323105-final-report.html
+
 自評 : 
 75
 ----------------------------------
