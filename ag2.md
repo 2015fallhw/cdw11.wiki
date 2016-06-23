@@ -81,15 +81,24 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 40323119
 
-2D 繪圖:
+組別 github 倉儲:http://cdw11-ag100.rhcloud.com/static/blog/category/ag2.html
 
-組別 github 倉儲:
+個人 github 倉儲:https://github.com/40323119/cdw11
 
-個人 github 倉儲:
+個人期末網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323119-cdw17-bao-gao.html
 
-個人 pelican 網誌:
+齒輪嚙和圖:http://i.imgur.com/1ZZ7Y7q.png
 
-個人其他連結:
+左18右30鍊條圖:http://i.imgur.com/gIeNHYF.png
+
+上30下18鍊條圖:http://i.imgur.com/Z49PltP.png
+
+## 心得:這學期比前幾學期的課程內容還要有深度，實在跟不太上進度，好在有同學以及學長無私的奉獻和些許上課筆記才能順利繳交出作業。
+　　　最後一周上課，因為急性腸胃炎沒能到課，實在很抱歉，當下沒通報同學請他們代為轉達是錯的方式，還請老師高抬貴手。
+　　　希望協同課程能順利圓滿結束，謝謝老師無私教導、尊尊教誨。
+
+## 自評分數：66
+
 
 ////////////////////////////////////////////////////////////////////
 
