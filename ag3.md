@@ -103,14 +103,37 @@ https://cad.onshape.com/documents/48e8e8d00cc06fcd0cd20ff2/w/51539761f25122262bd
 
 組員:40323108
 
-2D 繪圖:http://cdw11-40323108.rhcloud.com/
-
-組別 github 倉儲:
-
+期末報告:
 個人 github 倉儲:https://github.com/40323108/cdw11
 
-個人其他連結: 
+2D 繪圖:
+
+4個a
+http://cdw11-40323108.rhcloud.com/
+
+直式鏈條
+http://cdw17-40323108.rhcloud.com/a40323108_2/eighteenthirty
+
+橫式鏈條
+http://cdw17-40323108.rhcloud.com/a40323108_1/eighteenthirty
+
+2D齒輪
+http://cdw17-40323108.rhcloud.com/a40323108_1/gears
+
+onshape3D齒輪
+
+同齒:
+
+https://cad.onshape.com/documents/1ecef003b4066d6969e700c6/w/0a84f8be032690b52536d34e/e/6b5136fc616b361b0066d963
+
+不同齒:
+
+https://cad.onshape.com/documents/507828817baca0b51bfbe504/w/500c717be9a970687ce75bf6/e/988c7db367438f7b5c703f73
+4個不同齒:
+
 https://cad.onshape.com/documents/f1800ff3b67c0602858b9c13/w/a2b760b15bf8f093d51cf838/e/229f66cfc5c3f7d1bb028926
+
+自評:70
 
 ------------------------------------------------------------------------------------------------------
 
