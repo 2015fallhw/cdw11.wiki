@@ -45,6 +45,15 @@ http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
 
 四齒： https://cad.onshape.com/documents/5a3fe9db27c3f1d2295db16d/w/3afdd0ead9f33045828c0b5e/e/3112db0706a97066181499d2
 
+Onshape 齒輪：
+
+https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f919b4e/e/8247afaa338832e6affd6183
+
+Onshape 齒輪組裝：
+
+https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f919b4e/e/0e2dd910a5ee026e153f7244
+
+
 --------------------------------------------
 
 組員:
