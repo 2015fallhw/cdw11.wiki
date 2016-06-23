@@ -69,7 +69,7 @@ http://cdw11-40323254.rhcloud.com/static/blog/40323254-cdw11-zi-xing-che-chuan-d
 <br/>
 <br/>
 網際 2D 正齒輪傳動囓合繪圖 : 
-http://cdw11-40323254.rhcloud.com/bg7_40323254/threegears/33/44/11/66/
+http://cdw11-40323254.rhcloud.com/bg7_40323254/threegears
 <br/>
 <br/>
 網際 2D 正齒輪傳動囓合繪圖 心得 : 
