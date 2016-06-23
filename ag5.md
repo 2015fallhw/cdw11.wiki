@@ -2,7 +2,7 @@
 
 40323113
 
-2D 繪圖:
+2D 齒輪嚙和:http://i.imgur.com/sLJkGeQ.png
 
 組別 github 倉儲:https://github.com/40323113/2016springcd_aG5
 
@@ -10,7 +10,11 @@
 
 網誌內容位置:http://cdw11-ag100.rhcloud.com/static/blog/40323113-cdw17-bao-gao.html
 
-個人其他連結:http://i.imgur.com/4Jowdf4.png，http://i.imgur.com/sLJkGeQ.png，http://i.imgur.com/HDRQs9F.png
+個人其他連結
+
+2D繪圖(左18又30):http://i.imgur.com/4Jowdf4.png
+
+2D繪圖(上30下18):http://i.imgur.com/HDRQs9F.png
 
 
 
