@@ -31,7 +31,7 @@
 ***
 40123145
 
-期末報告:
+期末報告:http://cdw11-ag100.rhcloud.com/static/blog/40123145-qi-mo-bao-gao.html
 
 3D齒輪: https://cad.onshape.com/documents/aeb63baf86a0f1cb63c7b0cc/w/236482a88c88d73f7d3b356b/e/be28924879143778a5fe6cdf
 
