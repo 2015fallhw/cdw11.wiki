@@ -66,7 +66,7 @@ onshape 40123224_gears :
 
 https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391dfaea91/e/70e0ab08d3abc3089d8c180e
 
-http://40123224.imgur.com/all/
+http://imgur.com/9NPs37h
 
 (四)期末報告
 
