@@ -116,16 +116,28 @@ onshape : https://cad.onshape.com/documents/8ba5a7a7c3ae04d3784c88f8/w/9813926df
 
 40323242
 
-2D 繪圖:
+openshift(AAAA):
+
+
+openshift(DBAC):
+
+
+openshift(ABCD):http://cdw11-40323200.rhcloud.com/bg8_40323242/ABCD
+
 
 openshift(鍊條):http://cdw11-40323200.rhcloud.com/bg8_40323242/twocircle
+
+
 
 openshift(垂直鏈條):http://cdw11-40323200.rhcloud.com/bg8_40323242/twocircle2
 
 組別 github 倉儲:https://github.com/tsrnnash/bg8-cdw11
 
+
 個人 github 倉儲:
 
+
 個人 pelican 網誌:
+
 
 個人其他連結:
