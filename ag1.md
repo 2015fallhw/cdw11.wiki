@@ -51,6 +51,8 @@ http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
 
 組別 github 倉儲：
 
+組別網誌： http://ag1finalreport-40323106.rhcloud.com//static/blog/category/ag1.html
+
 個人網誌：
 
 Onshape 齒輪：
