@@ -112,6 +112,8 @@ week18心得:
 
 3.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
 
+
+
 二.成果列表及心得
 
 (一)直立式鍊條作業:
@@ -137,6 +139,9 @@ week18心得:
 
 
 ![](http://i.imgur.com/F6ODnP7.png)
+
+
+
 
 
 (二)齒輪嚙合作業:
@@ -174,6 +179,9 @@ week18心得:
 ![](http://i.imgur.com/Tdlf8dk.png)
 
   在2016/06/16星期四那天完成近端2D齒輪嚙合
+
+
+
 
 (三)WEEK18 3D齒輪嚙合
 
