@@ -96,11 +96,13 @@ http://finalreport-40323105.rhcloud.com/static/blog/40323105-final-report.html
 
 40323106
 
-2D 繪圖：
+組別 github 倉儲： 
 
-組別 github 倉儲：
+https://github.com/40323105/2016springcd_aG1
 
 個人 github 倉儲：
+
+
 
 個人 Github Page 網頁：(對應個人 openshift 網頁)
 
