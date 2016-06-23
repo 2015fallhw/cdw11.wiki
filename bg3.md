@@ -216,8 +216,19 @@ week18心得:
 
 
 步驟六.
+
+
+![](http://i.imgur.com/O9BrQfF.png)
+
+
 步驟七.
+
+
+![](http://i.imgur.com/CeW5Nvt.png)
 步驟八.
+
+
+
 步驟九.
 
 4.心得：
