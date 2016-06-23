@@ -79,10 +79,6 @@ W18各組網址:https://github.com/hsungchang/2016springcd_bG5
 
 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/bf576c7c18f9b597159f8b27/w/9e432123ecb2ff80dd0b7b3d/e/546c215c5ea353f208c7db2b
 
-w18 組別 github 倉儲: https://github.com/hsungchang/2016springcd_bG5
-w18 2D 繪圖(五顆齒輪): http://i.imgur.com/jGH3KFR.png 
-w18 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
-
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
 個人 github 倉儲: https://github.com/40323253/cdw11_40323253
@@ -90,6 +86,12 @@ w18 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/4a0f3c870751f01ee
 個人 github pages 網頁(期末報告): http://cdw11-40323253.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
 
 其他連結: http://imgur.com/
+
+w18 組別 github 倉儲: https://github.com/hsungchang/2016springcd_bG5
+
+w18 2D 繪圖(五顆齒輪): http://i.imgur.com/jGH3KFR.png 
+
+w18 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
 
 ---------------------------------------
 40323255
