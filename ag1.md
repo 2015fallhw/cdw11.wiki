@@ -44,9 +44,6 @@ https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01f
 個人 github 倉儲：https://github.com/jack51015/cdw11-1
 
 
-
-個人其他連結：
-
 同齒： https://cad.onshape.com/documents/783b130ace219bf7c747bb2e/w/b0de2b16dd090f2e40b99aa3/e/e0c613499bea76d1ecba2fc1
 
 不同齒： https://cad.onshape.com/documents/783b130ace219bf7c747bb2e/w/b0de2b16dd090f2e40b99aa3/e/f934465416a774e92d2da8d3
