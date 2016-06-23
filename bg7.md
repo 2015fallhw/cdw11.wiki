@@ -2,7 +2,11 @@
 
 個人 github 倉儲:https://github.com/40323212/bg7_cdw11
 
-期末報告:
+W13報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212-eighteenthirty.html
+
+W14報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212-threegears.html
+
+期末報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212_qi-mo-bao-gao.html
 
 OnShape 齒輪:
 https://cad.onshape.com/documents/f81765930fc7a40b9a68a28d/w/ea44c50894c3df3116cf132e/e/a66f024d752abec202c53d02
