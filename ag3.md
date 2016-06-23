@@ -103,13 +103,13 @@ https://cad.onshape.com/documents/48e8e8d00cc06fcd0cd20ff2/w/51539761f25122262bd
 
 組員:40323108
 
-期末報告:
+cdw11網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323108-cdw11-qi-zhong-bao-gao.html
+
+期末報告網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323108-cdw17-qi-mo-bao-gao.html
+
 個人 github 倉儲:https://github.com/40323108/cdw11
 
 2D 繪圖:
-
-4個a
-http://cdw11-40323108.rhcloud.com/
 
 直式鏈條
 http://cdw17-40323108.rhcloud.com/a40323108_2/eighteenthirty
