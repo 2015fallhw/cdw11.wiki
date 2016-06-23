@@ -41,7 +41,7 @@ https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01f
 
 組別 github 倉儲：https://github.com/40323105/2016springcd_aG1
 
-個人 github 倉儲：https://github.com/jack51015/cdw11
+個人 github 倉儲：https://github.com/jack51015/cdw11-1
 
 
 
