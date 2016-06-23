@@ -116,7 +116,7 @@ onshape : https://cad.onshape.com/documents/8ba5a7a7c3ae04d3784c88f8/w/9813926df
 
 40323242
 
-openshift(AAAA):
+openshift(AAAA):http://cdw11-40323200.rhcloud.com/bg8_40323242/AAAA
 
 
 openshift(BADC):http://cdw11-40323200.rhcloud.com/bg8_40323242/BADC
