@@ -3,8 +3,8 @@
 40323113
 
 2D 繪圖:http://i.imgur.com/HDRQs9F.png
-       http://i.imgur.com/sLJkGeQ.png
-       http://i.imgur.com/4Jowdf4.png
+2D 繪圖:http://i.imgur.com/sLJkGeQ.png
+2D 繪圖:http://i.imgur.com/4Jowdf4.png
 
 組別 github 倉儲:https://github.com/40323113/2016springcd_aG5
 
