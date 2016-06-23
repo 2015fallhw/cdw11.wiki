@@ -131,6 +131,12 @@ openshift(鍊條):http://cdw11-40323200.rhcloud.com/bg8_40323242/twocircle
 
 openshift(垂直鏈條):http://cdw11-40323200.rhcloud.com/bg8_40323242/twocircle2
 
+onshape25齒:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/c3a012eee6e3b46284d8ee35
+
+onshape齒論組裝:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
+
 組別 github 倉儲:https://github.com/tsrnnash/bg8-cdw11
 
 
