@@ -2,6 +2,8 @@
 
 40323113
 
+自評分數:65
+
 2D 齒輪嚙和:http://i.imgur.com/sLJkGeQ.png
 
 組別 github 倉儲:https://github.com/40323113/2016springcd_aG5
