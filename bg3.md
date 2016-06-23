@@ -92,6 +92,8 @@ oneshape:
 
 2.成果：齒輪嚙合(4齒)http://localhost:5000/b40123250_1/fourgear
 
+![](http://i.imgur.com/YLrxRQK.png?1)
+
 3.心得:
 
   在2016/06/16星期四那天完成近端2D齒輪嚙合
