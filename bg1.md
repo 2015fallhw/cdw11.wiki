@@ -64,6 +64,8 @@ openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircl
 
 個人openshift:http://python-40123126.rhcloud.com/
 
+網際 3D 正齒輪傳動模擬: https://cad.onshape.com/documents/c46c86d12dcf3816f52b6f09/w/62bf5458477053f89feb7169/e/79df20a9d16604e8e7aa4251
+
 個人其他連結:
 
 
