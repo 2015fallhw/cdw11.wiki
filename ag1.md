@@ -55,7 +55,7 @@ https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01f
 
 期末報告：
 
-組別 github 倉儲：
+組別 github 倉儲：https://github.com/40323105/2016springcd_aG1
 
 組別網誌： http://ag1finalreport-40323106.rhcloud.com//static/blog/category/ag1.html
 
