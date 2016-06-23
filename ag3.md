@@ -76,11 +76,11 @@ http://cdw11-40323103.rhcloud.com/ag3_40323103/eighteenthirty
 
 個人 github 倉儲:https://github.com/40323103/cdw11
 
-個人其他連結:
+個人其他連結
 
 1.心得
 
-期末報告:
+期末報告:http://cdw11-ag100.rhcloud.com/static/blog/40323103-cdw17-bao-gao.html
 
 
 2.onshape3D齒輪
