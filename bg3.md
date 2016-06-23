@@ -96,6 +96,14 @@ oneshape:
 
 3.心得:
 
+![](http://i.imgur.com/as571D9.png)
+
+![](http://i.imgur.com/SJmEcNH.png)
+
+![](http://i.imgur.com/roz0Ux7.png)
+
+![](http://i.imgur.com/Tdlf8dk.png)
+
   在2016/06/16星期四那天完成近端2D齒輪嚙合
 
 (三)3D齒輪嚙合
