@@ -96,11 +96,27 @@ oneshape:
 
 3.心得:
 
+
+步驟1.
+
+
 ![](http://i.imgur.com/as571D9.png)
+
+
+步驟2.
+
 
 ![](http://i.imgur.com/SJmEcNH.png)
 
+
+步驟3.
+
+
 ![](http://i.imgur.com/roz0Ux7.png)
+
+
+步驟4.
+
 
 ![](http://i.imgur.com/Tdlf8dk.png)
 
