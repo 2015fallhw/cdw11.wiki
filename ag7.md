@@ -176,6 +176,10 @@ _________________________________________________________________
 
 3D-Onshape齒輪嚙合 : https://cad.onshape.com/documents/b6034d595ad24a2b5f1d1959/w/2620cd63baa1ebad753dbcad/e/f681639e390f0a5e1d35645b
 
+![](http://i.imgur.com/fPfcnNr.png)
+
+第十一週心得 : 
+
 ![](http://i.imgur.com/ZrBoMvD.png)
 
 第十四週心得 : 
