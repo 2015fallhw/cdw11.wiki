@@ -42,6 +42,7 @@ https://cad.onshape.com/documents/0c9c9205a75d6de68a06275b/w/d9cad3f73d10b47057a
 個人 github 倉儲:https://github.com/40323217/cdw11_g5
 
 個人 github pages 網頁(期末報告心得):http://cdw11g5web-40323217gm.rhcloud.com/static/blog/40323217-cdw11-bao-gao.html
+<註>:老師我期末所做的東西皆在小組倉儲裡面所以在contributors裡會找不到我所推送的紀錄
 
 個人其他連結:Onshape
 https://cad.onshape.com/documents/813b1be513881a9dca97f215/w/9b903ed923d87c879f339905/e/7b15983aac81ee3803567a1c
