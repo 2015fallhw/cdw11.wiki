@@ -14,7 +14,7 @@ http://cdw11-40323101.rhcloud.com/ag3_40323101/eighteenthirty
 
 1.心得
 
-期末報告:
+期末報告:http://cdw11-ag100.rhcloud.com/static/blog/40323101-cdw17-bao-gao.html
 
 
 2.onshape3D齒輪
