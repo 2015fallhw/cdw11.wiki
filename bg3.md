@@ -78,6 +78,8 @@ onshape組立 :
 
 https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee2088fa3/e/3d52bff29b5147033f7542c6
 
+![](http://i.imgur.com/jd7pQxu.png)
+
 心得 : 
 
 三.週期
