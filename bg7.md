@@ -61,7 +61,7 @@ https://cad.onshape.com/documents/e52795e40937c6b4da343e22/w/b5e763412fcde27b99f
 <br/>
 <br/>
 自行車傳動 2D 鏈條繪圖 (二) : 
-
+http://cdw11-40323254.rhcloud.com/bg7_40323254/eighteenthirty
 <br/>
 <br/>
 自行車傳動 2D 鏈條繪圖 (二) 心得 : 
@@ -69,7 +69,7 @@ https://cad.onshape.com/documents/e52795e40937c6b4da343e22/w/b5e763412fcde27b99f
 <br/>
 <br/>
 網際 2D 正齒輪傳動囓合繪圖 : 
-
+http://cdw11-40323254.rhcloud.com/bg7_40323254/threegears/33/44/11/66/
 <br/>
 <br/>
 網際 2D 正齒輪傳動囓合繪圖 心得 : 
