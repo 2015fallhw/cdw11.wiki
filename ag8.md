@@ -97,4 +97,6 @@
 
 2D鍊條(下18 上30) http://40323154cdw11-eerjthki.rhcloud.com/ag8_40323154/eighteenthirty
 
+個人pelican http://ddss-40323123.rhcloud.com/static/blog/40323154-cdw18-qi-mo-bao-gao.html
+
 自評分數: 75分
