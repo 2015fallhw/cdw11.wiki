@@ -170,8 +170,6 @@ _________________________________________________________________
 
 個人Openshift網址 : http://python3-40123216.rhcloud.com/
 
-2D齒輪組合 : http://python3-40123216.rhcloud.com/ag7_40123216/ag7_40123216_2
-
 ![](http://i.imgur.com/fPfcnNr.png)
 
 第十一週心得 : 
@@ -184,7 +182,11 @@ _________________________________________________________________
 
 第十四週心得 : 
 
+2D齒輪組合 : http://python3-40123216.rhcloud.com/ag7_40123216/ag7_40123216_2
+
 四個齒輪嚙合: http://localhost:5000/a40123216_1/fourgear
+
+////////
 
 3D-Onshape齒輪嚙合 : https://cad.onshape.com/documents/b6034d595ad24a2b5f1d1959/w/2620cd63baa1ebad753dbcad/e/f681639e390f0a5e1d35645b
 
