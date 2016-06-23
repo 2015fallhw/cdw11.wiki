@@ -27,6 +27,7 @@ w14 心得：http://cdw11-40323200.rhcloud.com/static/blog/40323213-cdw14-bao-ga
 Onshape：
 https://cad.onshape.com/documents/f908b506442648865f0e8e43/w/d9c7a46af754ae67350bc846/e/e49c75f482fb3fa29f096d79
 
+期末考週onshape:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
 
 ***
@@ -53,6 +54,9 @@ https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca34
 onshape齒論組裝:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
 
+期末考週onshape:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
+
 ***
 
 40323229
@@ -70,6 +74,9 @@ cdw13:
 個人期末報告: 
 OnShape_gear_relations: 
 ***
+期末考週onshape:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
+
 
 40323237
 
@@ -100,6 +107,9 @@ w14 心得：http://cdw11-40323200.rhcloud.com/static/blog/40323237-cdw14-bao-ga
 
 onshape : https://cad.onshape.com/documents/8ba5a7a7c3ae04d3784c88f8/w/9813926df0005c61b3e8529f/e/ed6d84660efa52955a3a9c7b
 
+期末考週onshape:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
+
 ***
 
 40323239
@@ -113,6 +123,9 @@ onshape : https://cad.onshape.com/documents/8ba5a7a7c3ae04d3784c88f8/w/9813926df
 個人 pelican 網誌:
 
 個人其他連結:
+
+期末考週onshape:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
 
 ***
 
@@ -140,6 +153,10 @@ onshape齒論組裝:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
 
 組別 github 倉儲:https://github.com/tsrnnash/bg8-cdw11
+
+期末考週onshape:
+https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
+
 
 
 個人 github 倉儲:
