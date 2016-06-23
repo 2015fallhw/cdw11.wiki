@@ -86,6 +86,19 @@ oneshape:
 
 3.心得:
 
+
+步驟1.
+
+
+![](http://i.imgur.com/wsjuOjE.png)
+
+
+步驟2.
+
+
+![](http://i.imgur.com/F6ODnP7.png)
+
+
 (二)齒輪嚙合作業:
 
 1.完成項目及日期:2016/06/16完成近端2D齒輪嚙合
