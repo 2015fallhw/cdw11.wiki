@@ -9,7 +9,7 @@
 
 個人 cdw18 Github Page 網頁：  http://ag1finalreport-40323106.rhcloud.com//static/blog/40023139-qi-mo-bao-gao.html
 
-cdw17 組別網誌 :
+cdw17 個人網誌 :
 http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
 
 cdw18 組別網誌 :
