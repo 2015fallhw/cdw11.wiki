@@ -6,10 +6,14 @@
 
 組別 github 倉儲: 
 
-個人 github 倉儲:
+個人 github 倉儲:  https://github.com/40123242/cdw11
+
 
 個人其他連結:
 
+心得:
+w11   :  http://cdw11-ag100.rhcloud.com/static/blog/40123242-cdw11-bao-gao.html
+W13   :  http://cdw11-ag100.rhcloud.com/static/blog/40123242-cdw13-bao-gao.html
 
 -----------------------------------------------------------
 組員:
