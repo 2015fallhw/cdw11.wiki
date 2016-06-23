@@ -26,7 +26,7 @@ CDW11期末報告:http://cdw11-ag100.rhcloud.com/static/blog/40123144-qi-mo-bao-
 
 個人 github 倉儲:
 
-個人 github pages 網頁: 
+OpenShoft 2D齒輪繪圖:http://python-40123144.rhcloud.com//bg40123144/threegear 
 
 openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircle/0/0
 
