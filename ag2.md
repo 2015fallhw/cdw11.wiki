@@ -49,9 +49,13 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 個人 github 倉儲:https://github.com/40323120/cdw11
 
-個人 pelican 網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323120-cdw11-qi-mo-bao-gao.html
+個人 pelican 網誌:http://pythonguess-40323120.rhcloud.com/static/blog/
 
 個人其他連結:
+
+心得:這學期非常感謝31號同學還有23號同學的幫忙，讓我度過這學期，而這學期學到2D繪圖及3D繪圖畫齒輪，其中onshape畫齒輪真的比Soildworks還來的方便許多
+
+自評:70
 
 ////////////////////////////////////////////////////////////////////
 
