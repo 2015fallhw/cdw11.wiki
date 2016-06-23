@@ -2,15 +2,15 @@
 
 40323113
 
-2D 繪圖:http://i.imgur.com/HDRQs9F.png
-
-2D 繪圖:http://i.imgur.com/sLJkGeQ.png
-
-2D 繪圖:http://i.imgur.com/4Jowdf4.png
+2D 繪圖:
 
 組別 github 倉儲:https://github.com/40323113/2016springcd_aG5
 
 個人 github 倉儲:https://github.com/40323138-1/cdw11.git
+
+網誌內容位置:http://cdw11-ag100.rhcloud.com/static/blog/40323113-cdw17-bao-gao.html
+
+個人其他連結:http://i.imgur.com/4Jowdf4.png，http://i.imgur.com/sLJkGeQ.png，http://i.imgur.com/HDRQs9F.png
 
 
 
