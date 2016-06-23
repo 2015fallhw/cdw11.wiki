@@ -4,7 +4,7 @@
 
 W13報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212-eighteenthirty.html
 
-W14報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212-threegears.html
+W14報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212-fourgears.html
 
 期末報告:http://cdw11bg7-40323212.rhcloud.com/static/blog/40323212_qi-mo-bao-gao.html
 
