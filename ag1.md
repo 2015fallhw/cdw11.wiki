@@ -7,7 +7,13 @@
 
 個人 github 倉儲： https://github.com/40023139/cdw16 
 
-個人 Github Page 網頁：                                                                        
+個人 cdw18 Github Page 網頁：  http://ag1finalreport-40323106.rhcloud.com//static/blog/40023139-qi-mo-bao-gao.html
+
+cdw17 組別網誌 :
+http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
+
+cdw18 組別網誌 :
+http://ag1finalreport-40323106.rhcloud.com//static/blog/category/ag1.html                                                         
 
 個人其他連結：
 
@@ -20,8 +26,8 @@ https://cad.onshape.com/documents/c11cf3b3baaae153c599f095/w/d8e358e88f1eb7fecb2
 四齒
 https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01fd72b7/e/bcbe72a470ccd9b4db7ceafd
 
-個人期末報告 : 
-http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
+
+
 
 ----------------------------------
 
