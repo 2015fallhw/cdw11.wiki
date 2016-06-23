@@ -177,12 +177,50 @@ week18心得:
 
 (三)3D齒輪嚙合
 
-1.完成項目及日期:2016/06/22完成OnShape 3D齒輪嚙合
+1.完成項目及日期:2016/06/23完成OnShape 3D齒輪嚙合
 
 2.成果:
   https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391dfaea91/e/70e0ab08d3abc3089d8c180e
 
-3.心得：
+3.操作過程:
+
+
+步驟一.
+
+
+![](http://i.imgur.com/h6VHfn5.png)
+
+
+步驟二.
+
+
+![](http://i.imgur.com/BAwDp8j.png)
+
+
+步驟三.
+
+
+![](http://i.imgur.com/0HEBZ7e.png)
+
+
+步驟四.
+
+
+![](http://i.imgur.com/SxBdwvc.png)
+
+
+步驟五.
+
+
+![](http://i.imgur.com/G3I7Mp5.png)
+
+
+步驟六.
+步驟七.
+步驟八.
+步驟九.
+
+4.心得：
 
   雖然期中的時候就有完成OnShape的協同作業，但再次完成這次的齒輪嚙合作業再次覺得OnShape的方便及強大，以前在做這種協同作業都是用Creo， 
   但用慣了Solidworks及CAD的操作介面再使用Creo時覺得很不順手，可能是因為圖標按鈕和擺放位置不太一樣，操作起來卡卡的，需要多次的練習才
