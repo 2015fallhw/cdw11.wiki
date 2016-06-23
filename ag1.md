@@ -33,9 +33,9 @@ http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
 
 個人 openshift 網頁 :http://cdw11-ag100.rhcloud.com/static/blog/40223153-qi-mo-bao-gao.html
 
-組別 github 倉儲：
+組別 github 倉儲：https://github.com/jack51015/cdw11
 
-個人 github 倉儲：
+個人 github 倉儲：https://github.com/40323105/2016springcd_aG1
 
 
 
