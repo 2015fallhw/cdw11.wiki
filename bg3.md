@@ -119,7 +119,7 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 成果圖:
 
-![](http://http://i.imgur.com/jd7pQxu.png)
+![](http://i.imgur.com/jd7pQxu.png)
 
 三.週期
 
