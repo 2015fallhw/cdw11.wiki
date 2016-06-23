@@ -4,7 +4,7 @@
 
 2D 繪圖:
 
-組別 github 倉儲: 
+組別 github 倉儲: https://github.com/40123242/cdw11-bg3
 
 個人 github 倉儲:  https://github.com/40123242/cdw11
 
