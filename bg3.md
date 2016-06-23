@@ -80,11 +80,13 @@ oneshape:
 
 1.完成項目及日期:完成2D近端直立式鍊條
 
-2.成果：http://localhost:5000/b40123250/eighteenthirty
+2.Week網誌:40123250-cdw17-bao-gao.html
+
+3.成果：http://localhost:5000/b40123250/eighteenthirty
 
 ![](http://i.imgur.com/d4gA9n1.png)
 
-3.心得:
+4.心得:
 
 
 步驟1.
