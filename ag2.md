@@ -30,9 +30,10 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 3D 繪圖:https://cad.onshape.com/documents/3579892d3f082353e24140d1/w/a75b4f7219a30b2275cb14c6/e/1feb977ce84c75e684985eff
 
-組別 github 倉儲:
+組別 github 倉儲:http://cdw11-ag100.rhcloud.com/static/blog/category/ag2.html
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323111/cdw11
+
 
 個人 pelican 網誌:
 
