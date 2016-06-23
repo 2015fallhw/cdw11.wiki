@@ -174,6 +174,10 @@ https://cad.onshape.com/documents/71aa47b453d21c65071cf6d0/w/2e87e62286d71b9c696
 
 1.個人 onshape:[https://cad.onshape.com/documents/5762043be4b0abf5b58b11d8/w/aad47d3701c77a8a8358c785/e/2edeb4328a8a8460b09589ef](https://cad.onshape.com/documents/5762043be4b0abf5b58b11d8/w/aad47d3701c77a8a8358c785/e/2edeb4328a8a8460b09589ef)
 
+2.W18 分組網址連結:https://40323203.github.io/2016springcd_bG4/static/blog/
+
+3.W18 個人3D 齒輪組立連結:https://cad.onshape.com/documents/44185f005014906c2cb3df47/w/741bf6c8c8957f523401dcaf/e/a13dd7287c6432553e1c80c8
+
 心得:
 
 其實這門課我一直搞不懂在幹嘛，甚至連leo的md黨是拿來寫報告的都不知道，但我絕沒有放棄，所有程式的部分，直接以近端修改，期望將來的幾週能把上課的東西都學起來。直到16周，我漸漸的開始會推送資料、md黨寫報告，也試著把截圖貼在報告裡，
