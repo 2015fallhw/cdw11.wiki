@@ -19,6 +19,13 @@ w11   :  http://cdw11-ag100.rhcloud.com/static/blog/40123242-cdw11-bao-gao.html
 
 W13   :  http://cdw11-ag100.rhcloud.com/static/blog/40123242-cdw13-bao-gao.html
 
+
+Final  :  
+用Onshape繪製齒輪，組別需要建立多個不同尺數的齒輪，傳到組長的Onshape內，將所有齒輪組合
+我負責的是  T23  M3 內孔 10 槽4*2.5
+
+![](http://i.imgur.com/Bt7XRoB.png)
+
 -----------------------------------------------------------
 組員:
 
