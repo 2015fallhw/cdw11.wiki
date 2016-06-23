@@ -31,7 +31,7 @@ http://cdw161-40023139.rhcloud.com/static/blog/40023139-cdw17-bao-gao.html
 
 2D 繪圖： http://cdw11-ag100.rhcloud.com/aag1/gear
 
-個人 openshift 網頁 :http://cdw11-ag100.rhcloud.com/static/blog/40223153-qi-mo-bao-gao.html
+個人 openshift 網頁 :http://0623-40223153.rhcloud.com/static/blog/40223153-qi-mo-bao-gao.html
 
 組別 github 倉儲：https://github.com/40323105/2016springcd_aG1
 
