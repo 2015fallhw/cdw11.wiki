@@ -16,7 +16,7 @@
 
 40123224
 
-期末G3-github : https://github.com/40123224/2016springcd_bG3
+期末BG3-github : https://github.com/40123224/2016springcd_bG3
 
 2D 繪圖:
 
