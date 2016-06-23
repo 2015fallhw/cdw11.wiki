@@ -59,7 +59,7 @@ https://cad.onshape.com/documents/96a34e61ae09ea1decdfc9c3/w/9c0e571abceec1ed01f
 
 組別網誌： http://ag1finalreport-40323106.rhcloud.com//static/blog/category/ag1.html
 
-個人網誌：
+個人網誌：https://github.com/jack51015/cdw11-1
 
 Onshape 齒輪：
 
