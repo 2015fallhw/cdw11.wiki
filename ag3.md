@@ -72,7 +72,7 @@ https://cad.onshape.com/documents/7afa69e8039e8e001bfa3a8c/w/c0ec987897f54f762c2
 
 鏈條:http://cdw11-40323103.rhcloud.com/ag3_40323103/twocircle
 
-    http://cdw11-40323103.rhcloud.com/ag3_40323103/eighteenthirty
+http://cdw11-40323103.rhcloud.com/ag3_40323103/eighteenthirty
 
 個人 github 倉儲:https://github.com/40323103/cdw11
 
