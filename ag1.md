@@ -102,9 +102,11 @@ https://github.com/40323105/2016springcd_aG1
 
 個人 github 倉儲：
 
+https://github.com/dora40323106/cdw11
 
+個人 openshift 網頁 :
 
-個人 Github Page 網頁：(對應個人 openshift 網頁)
+http://test-40323106.rhcloud.com/static/blog/40323106-final-qi-mo-bao-gao.html
 
 個人其他連結：
 
