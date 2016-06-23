@@ -1,6 +1,6 @@
 組長:40323212
 
-組別 github 倉儲:https://github.com/40323212/bg7_cdw11
+個人 github 倉儲:https://github.com/40323212/bg7_cdw11
 
 期末報告:
 
