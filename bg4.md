@@ -48,7 +48,6 @@ Openshift 網頁:
 
 3D齒輪繪製(Onshape)：
 https://cad.onshape.com/documents/b4b847a1cdd97670243a601b/w/fe9aee484541da87eab1faa3/e/0844902f8bc38209ff06aeb1
-
 個人網頁：
 
 ***
