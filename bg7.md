@@ -7,6 +7,8 @@
 OnShape 齒輪:
 https://cad.onshape.com/documents/f81765930fc7a40b9a68a28d/w/ea44c50894c3df3116cf132e/e/a66f024d752abec202c53d02
 
+W183D齒輪:https://cad.onshape.com/documents/d5039cf8952486856013b222/w/4b8155b292de951e3d89ace9/e/8094e1b8d5057262856b2969
+
 ***
 
 組員:40323216
