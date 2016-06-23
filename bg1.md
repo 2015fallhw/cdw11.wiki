@@ -20,6 +20,9 @@ https://cad.onshape.com/documents/416bcfb7414468a94d1da8b5/w/bbebd2c36dd7ecb8253
 
 期末專案:
 
+Onshape 小組協同 3D 正齒輪
+https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
+
 -----------------------------------------------------------
 40123144
 
