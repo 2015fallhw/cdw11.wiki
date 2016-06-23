@@ -74,14 +74,23 @@
 個人其他連結:
 
 ***
-40323150
+40323151
 
-2D 繪圖:
+2D 齒輪嚙和:http://i.imgur.com/DyRYavb.jpg
 
-組別 github 倉儲:
+組別 github 倉儲:https://github.com/40323113/2016springcd_aG5
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323151
 
-個人 pelican 網誌:
+網誌內容位置:http://cdw11-ag100.rhcloud.com/static/blog/40323151-cdw17-bao-gao.html
 
-個人其他連結:
+其他連結
+
+2D繪圖(左18又30):http://i.imgur.com/zKjIXdX.jpg
+
+2D繪圖(上30下18):http://i.imgur.com/OUpDYqy.png
+
+
+自評分數:65
+
+
