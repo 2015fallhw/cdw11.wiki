@@ -57,7 +57,7 @@ https://cad.onshape.com/documents/e52795e40937c6b4da343e22/w/b5e763412fcde27b99f
 <br/>
 <br/>
 期末報告 心得 : 
-
+http://cdw11-40323254.rhcloud.com/static/blog/40323254-cdw11-qi-mo-bao-gao.html
 <br/>
 <br/>
 自行車傳動 2D 鏈條繪圖 (二) : 
@@ -65,7 +65,7 @@ http://cdw11-40323254.rhcloud.com/bg7_40323254/eighteenthirty
 <br/>
 <br/>
 自行車傳動 2D 鏈條繪圖 (二) 心得 : 
-
+http://cdw11-40323254.rhcloud.com/static/blog/40323254-cdw11-zi-xing-che-chuan-dong-2d-lian-tiao-hui-tu-er-bao-gao.html
 <br/>
 <br/>
 網際 2D 正齒輪傳動囓合繪圖 : 
@@ -73,7 +73,7 @@ http://cdw11-40323254.rhcloud.com/bg7_40323254/threegears/33/44/11/66/
 <br/>
 <br/>
 網際 2D 正齒輪傳動囓合繪圖 心得 : 
-
+http://cdw11-40323254.rhcloud.com/static/blog/40323254-cdw11-wang-ji-2d-zheng-chi-lun-chuan-dong-nie-he-hui-tu-bao-gao.html
 <br/>
 <br/>
 網際 3D 正齒輪傳動模擬 (一) onshape : 
@@ -81,3 +81,4 @@ https://cad.onshape.com/documents/7ea9977644482f3fdcb9a278/w/e4c4614b27dd029fae8
 <br/>
 <br/>
 網際 3D 正齒輪傳動模擬 (一) 心得 : 
+http://cdw11-40323254.rhcloud.com/static/blog/40323254-cdw11-wang-ji-3d-zheng-chi-lun-chuan-dong-mo-ni-yi.html
