@@ -23,6 +23,8 @@ W13心得:http://python-40323216.rhcloud.com/static/blog/40323216-cdw13bao-gao.h
 W11心得:http://python-40323216.rhcloud.com/static/blog/40323216-cdw11bao-gao.html
 
 
+期末報告:https://ll22145683.github.io/2016springcd_bG7/static/blog/category/bg7.html
+
 
 
 
