@@ -29,7 +29,7 @@ github
 * cdw11  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw11-bao-gao.html
 * cdw13  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw13-bao-gao.html
 * cdw14  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw14-bao-gao.html
-* cdw18  http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123202-cdw18bao-gao.html
+* 期末  http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123202-cdw18bao-gao.html
 
 
 
