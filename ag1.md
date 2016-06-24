@@ -187,7 +187,7 @@ https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f9
 
 個人 github 倉儲： https://github.com/40323146/cdw11
 
-個人 github 網頁：http://cdw11-ag100.rhcloud.com/static/blog/40323146-qi-mo-bao-gao.html(對應個人 openshift 網頁)
+個人 github 網頁：http://cdw18-40323146.rhcloud.com//static/blog/40323146-qi-mo-bao-gao.html
 
 個人其他連結：
 
