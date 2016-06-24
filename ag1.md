@@ -66,6 +66,8 @@ Onshape 齒輪組裝：
 
 https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f919b4e/e/0e2dd910a5ee026e153f7244
 
+自評 : 
+65
 
 --------------------------------------------
 
