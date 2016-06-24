@@ -62,13 +62,9 @@ cdw18心得報告:
 ---------------------------------------
 40123126
 
-2D 繪圖: 
-
-個人 github 倉儲: 
-
-個人 github pages 網頁: 
-
 個人openshift:http://python-40123126.rhcloud.com/
+
+2D 正齒輪傳動囓合繪圖:http://python-40123126.rhcloud.com/bg1_40123126_2/threegear
 
 網際 3D 正齒輪傳動模擬: https://cad.onshape.com/documents/c46c86d12dcf3816f52b6f09/w/62bf5458477053f89feb7169/e/79df20a9d16604e8e7aa4251
 
