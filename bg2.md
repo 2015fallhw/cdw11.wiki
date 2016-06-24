@@ -3,6 +3,7 @@
 cdw18分組網誌:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/index.html
 
 cdw18 3D:https://cad.onshape.com/documents/f4e2b46552e7c255bb8f4995/w/1576a0c0b3d5cd2cf64f73f7/e/7e332d2f38be708565c670f8
+-----------------------------------------------------------
 
 組長:
 
@@ -16,11 +17,7 @@ cdw18 3D:https://cad.onshape.com/documents/f4e2b46552e7c255bb8f4995/w/1576a0c0b3
 3D 繪圖
 
 * 齒輪 https://cad.onshape.com/documents/95d823ef5d63185f528eec7a/w/6abceca113b221603dd73dc0/e/fd49a2f363c0aafaff077505
-
-github 倉儲
-
-* 組別:https://github.com/2014cdbg9/cdw11-bg2
-* 個人:https://github.com/2014cdbg1/cdw11
+  https://cad.onshape.com/documents/a0868bc9275e791188a7b5f0/w/487b6d2a52d20d03d6cd299c/e/4847452b2e39335a7649edb5
 
 github pages 網頁
 
