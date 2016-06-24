@@ -28,7 +28,6 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 40323111
 
-自評分數:70
 
 2D齒輪繪圖:http://40323130-40323130.rhcloud.com/ag4_40323130/gear
 
@@ -44,7 +43,7 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 3D齒輪:https://cad.onshape.com/documents/04367570a69bddb7224a3b87/w/8489c549386051beaa8c7e60/e/79bf506ec972aad91fa11962
 
-
+自評分數:70
 
 ***
 
