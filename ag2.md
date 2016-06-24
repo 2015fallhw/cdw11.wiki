@@ -38,10 +38,13 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 個人 github 倉儲:https://github.com/40323111/cdw11
 
-
-個人 pelican 網誌:
+個人 pelican 網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323111-cdw17-bao-gao.html
 
 個人其他連結:
+
+3D齒輪:https://cad.onshape.com/documents/04367570a69bddb7224a3b87/w/8489c549386051beaa8c7e60/e/79bf506ec972aad91fa11962
+
+
 
 ////////////////////////////////////////////////////////////////////
 
