@@ -40,7 +40,8 @@ github
 
 40123214
 
-2D 繪圖:
+2D 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214/eighteenthirty
+http://40123235bg2-cadp13ag35.rhcloud.com/b40123214_1/fivegear
 
 個人 github 倉儲: https://github.com/40123214/cdw11-bg2
 
@@ -63,7 +64,8 @@ final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123214-final-bao-
 ---------------------------------------
 40123217
 
-2D 繪圖:
+2D 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123217/eighteenthirty
+http://40123235bg2-cadp13ag35.rhcloud.com/b40123217_1/fourgear
 
 個人 github 倉儲:
 
@@ -84,7 +86,8 @@ final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123217-final-bao-
 ---------------------------------------
 40123226
 
-2D 繪圖: 
+2D 繪圖: http://40123235bg2-cadp13ag35.rhcloud.com/b40123226/eighteenthirty
+http://40123235bg2-cadp13ag35.rhcloud.com/b40123226_1/fourgear
 
 個人 github 倉儲: https://github.com/40123226/cdw11-bg2
 
@@ -105,7 +108,8 @@ final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123226-final-bao-
 ---------------------------------------
 40123232
 
-2D 繪圖: 
+2D 繪圖: http://40123235bg2-cadp13ag35.rhcloud.com/b40123232/eighteenthirty
+http://40123235bg2-cadp13ag35.rhcloud.com/b40123232_1/fivegear
 
 個人 github 倉儲: https://github.com/40123232-1/cdw11-bg2
 
@@ -153,7 +157,8 @@ final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123235-final-bao-
 ---------------------------------------
 40123244
 
-2D 繪圖: 
+2D 繪圖: http://40123235bg2-cadp13ag35.rhcloud.com/b40123244/eighteenthirty
+http://40123235bg2-cadp13ag35.rhcloud.com/b40123244_1/fourgear
 
 個人 github 倉儲: https://github.com/40123244/cdw11-bg2
 
