@@ -12,7 +12,7 @@ cdw18 3D:https://cad.onshape.com/documents/f4e2b46552e7c255bb8f4995/w/1576a0c0b3
 
 2D 繪圖
 
-* 齒輪 http://40123235bg2-cadp13ag35.rhcloud.com/b40123235_1/fourgear
+* 齒輪 http://40123235bg2-cadp13ag35.rhcloud.com/bg2_40123202_cdw14/fourgear
 * 鍊條 http://40123235bg2-cadp13ag35.rhcloud.com/b40123202/eighteenthirty
 
 3D 繪圖
