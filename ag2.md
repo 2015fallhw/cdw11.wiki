@@ -43,6 +43,8 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 3D齒輪:https://cad.onshape.com/documents/04367570a69bddb7224a3b87/w/8489c549386051beaa8c7e60/e/79bf506ec972aad91fa11962
 
+心得: 3D繪圖時發現onshape真的很好，分工配合真的比以前學過的繪圖軟體快很多，一些人畫零件一些人組合，輕鬆很多。2D鍊條、齒輪摸索很久，還是不懂有些參數的意思，還好有同學的幫忙，才得以完成，還需要多加學習
+
 自評分數:70
 
 ***
