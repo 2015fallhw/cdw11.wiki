@@ -120,7 +120,7 @@ https://cad.onshape.com/documents/576a9868e4b0333fbdf5ab99/w/0c443d23320afd0c627
 
 2D 鏈條繪圖 報告:
 
-2D 正齒輪傳動囓合繪圖 繪圖:
+2D 正齒輪傳動囓合繪圖 繪圖: http://python-40123131.rhcloud.com/bg1/test_gear
 
 2D 正齒輪傳動囓合繪圖 報告:
 
