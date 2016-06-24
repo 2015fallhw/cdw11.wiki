@@ -205,6 +205,10 @@ https://cad.onshape.com/documents/bf6d8a4004c53d0b7824bb46/w/1735f8ee7ea8ff94a64
 
 https://cad.onshape.com/documents/721ab66ca2fec8b457735a79/w/c284c35096b1c8569bea9826/e/2709a7bda1ab0bc1bd182785
 
+(4)個人openshift網址 :
+
+http://ag1finalreport-40323106.rhcloud.com//static/blog/40323146-qi-mo-bao-gao.html
+
 自評分數：65
 
 --------------------------------------
