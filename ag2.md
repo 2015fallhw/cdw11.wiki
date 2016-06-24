@@ -28,6 +28,10 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 40323111
 
+自評分數:70
+
+2D齒輪繪圖:http://40323130-40323130.rhcloud.com/ag4_40323130/gear
+
 3D 繪圖:https://cad.onshape.com/documents/3579892d3f082353e24140d1/w/a75b4f7219a30b2275cb14c6/e/1feb977ce84c75e684985eff
 
 組別 github 倉儲:http://cdw11-ag100.rhcloud.com/static/blog/category/ag2.html
