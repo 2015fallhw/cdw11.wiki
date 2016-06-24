@@ -32,7 +32,7 @@ OpenShoft 2D齒輪繪圖:http://python-40123144.rhcloud.com//bg40123144/threegea
 
 openshift直立式鍊條:http://python-40123144.rhcloud.com//bg40123144/twocircle/0/0
 
-Onshape 3D正齒輪心得報告；
+Onshape 3D正齒輪心得報告；http://cdw11-ag100.rhcloud.com/static/blog/40123144wang-ji-3dchi-lun-hui-tu-bao-gao.html
 
 網際 3D 正齒輪傳動模擬：https://cad.onshape.com/documents/27662d265990398d8b789357/w/19b6432447036312518ccc54/e/a849abd6a244d07018f65483
 
