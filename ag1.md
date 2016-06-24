@@ -183,7 +183,7 @@ https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f9
 
 2D 繪圖：
 
-組別 github 倉儲：
+組別 github 倉儲：https://github.com/40323105/2016springcd_aG1
 
 個人 github 倉儲： https://github.com/40323146/cdw11
 
