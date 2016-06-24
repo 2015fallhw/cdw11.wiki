@@ -144,13 +144,13 @@ http://test-40323106.rhcloud.com/static/blog/40323106-final-qi-mo-bao-gao.html
 
 40323107
 
-2D 繪圖：
+2D 繪圖：http://finalreport-40323107.rhcloud.com/ag1_40323107_cdw14/spur2
 
-組別 github 倉儲：
+補充 :http://finalreport-40323107.rhcloud.com/ag1_40323107_cdw13/twocircle
 
 個人 github 倉儲： https://github.com/40323107/cdw11.git
 
-個人 github 網頁：(對應個人 openshift 網頁)
+個人 github 網頁：http://finalreport-40323107.rhcloud.com/static/blog/search.html?q=40323107
 
 個人其他連結：
 
