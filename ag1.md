@@ -181,7 +181,7 @@ https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f9
 
 40323146
 
-2D 繪圖：
+2D 繪圖：http://cdw18-40323146.rhcloud.com/a40323146_1/ag1_2D
 
 組別 github 倉儲：https://github.com/40323105/2016springcd_aG1
 
