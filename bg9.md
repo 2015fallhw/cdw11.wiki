@@ -1,3 +1,11 @@
+組員共用倉儲 : https://github.com/40323250/2016springcd_bG9
+(Readme順序 : 1.組員期末報告網誌  2.組員自製2d繪圖  3.組員共用onshape齒輪配合)
+
+組員共用網誌 : https://40323250.github.io/2016springcd_bG9/static/blog/
+
+組員共用倉儲(舊版) : https://github.com/40323250/bg9_cdw11
+--------------------------------------------------------------
+
 組長:
 
 40323250
@@ -6,17 +14,9 @@
 
 齒輪嚙合: http://cdw11-40323250.rhcloud.com/bg9_40323250/gear_50
 
-組別 github 倉儲: https://github.com/40323250/bg9_cdw11
-
-cdw11: http://cdw11-40323250.rhcloud.com/static/blog/40323250-cdw11bao-gao.html
-
-cdw13: http://cdw11-40323250.rhcloud.com/static/blog/40323250-cdw13bao-gao.html
-
-個人期末報告: http://cdw11-40323250.rhcloud.com/static/blog/40323250-qi-mo-bao-gao.html
+個人期末報告: https://40323250.github.io/2016springcd_bG9/static/blog/40323233-qi-mo-bao-gao.html
 
 OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1aa2/w/3759f37747438c54b9c06476/e/f768faccff5c411839423f2d
-
-
 
 -----------------------------------------------------------
 組員:
@@ -26,8 +26,6 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323214_2/eighteenthirty
 
 齒輪嚙合: http://cdw11-40323250.rhcloud.com/bg9_40323214/threegear2
-
-組別 github 倉儲: https://github.com/40323250/bg9_cdw11
 
 w11: http://cdw11-40323250.rhcloud.com/static/blog/40323214-w11-bao-gao.html
 
@@ -44,8 +42,6 @@ OnShape_gear_relations: https://cad.onshape.com/documents/19e83bf4e7235cf3747018
 垂直鍊條：http://cdw11-40323250.rhcloud.com/bg9_40323218_1/eighteenthirty
 
 四個齒輪嚙合：http://cdw11-40323250.rhcloud.com/bg9_40323218_3/fourcircle
-
-組別 github 倉儲: https://github.com/40323250/bg9_cdw11
 
 w11 心得：http://cdw11-40323250.rhcloud.com/static/blog/40323218-cdw11bao-gao.html
 
@@ -83,8 +79,6 @@ https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd
 
 四齒輪齒輪嚙合 : http://cdw11-40323250.rhcloud.com/bg9_40323231_4/fourcircle
 
-組別 : github 倉儲: https://github.com/40323250/bg9_cdw11
-
 作業1 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-1bao-gao.html
 
 作業2 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-2bao-gao.html
@@ -103,8 +97,6 @@ OnShape 齒輪 : https://cad.onshape.com/documents/653f7a78f2348bbe113bac8e/w/aa
 鍊條轉90度:http://cdw11-40323250.rhcloud.com/bg9_40323233_2/eighteenthirty
 
 齒輪嚙合:http://cdw11-40323250.rhcloud.com/bg9_40323233_2/gear_33
-
-組別 github 倉儲: https://github.com/40323250/bg9_cdw11 
 
 期末報告: http://cdw11-40323250.rhcloud.com/static/blog/40323233-qi-mo-bao-gao.html
 
