@@ -32,7 +32,19 @@ http://cdw11-40323125.rhcloud.com/ag9_40323125/twocircle
 
 http://cdw11-40323125.rhcloud.com/ag9_40323125/eighteenthirty
 
+3d齒輪:
+
+相同齒:
+https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce
+
+不同齒:
+https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/681548d291f3bae17caef8e9
+
+4齒:
+https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/7369e1e5739ebfa808596728
+
 心得: 這學期也是跟以前一樣，一開始都不知道要做甚麼，後來就開始分配工作，也是畫零件，而這次是學到用ONSHAPE把齒輪聶合起來，還可以讓他轉動，雖然畫好後面的程序好像比以前複雜許多，不過還是請同學的細心幫忙與教學，才知道後面要做的是甚麼，還有這堂課業讓我學習到互相幫忙，到了大三有專題，希望還能跟現在一樣，能互相幫助。
+
 自評:65分
 
 ## 組員:
