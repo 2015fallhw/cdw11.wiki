@@ -86,6 +86,7 @@ https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd52165
 >負責項目:繪製2D協同繪圖、3D鍊條字母D
 
 >2D鍊條繪圖:http://40323149aa-4460.rhcloud.com/
+http://cdw11-4460.rhcloud.com/a40323149_1/twocircle
 
 >3D齒輪機構:
 (1)相同齒數齧合:<br>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce<br>
