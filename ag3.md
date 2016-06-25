@@ -140,13 +140,25 @@ https://cad.onshape.com/documents/f1800ff3b67c0602858b9c13/w/a2b760b15bf8f093d51
 
 組員:40323124
 
-2D 繪圖:
+期末報告網址:http://cdw17-40323124.rhcloud.com/static/blog/40323124-qi-mo-bao-gao.html
+
+2D 繪圖
+
+齒輪:http://cdw17-40323124.rhcloud.com/ag3_40323124/gear
+
+鏈條(橫式):http://cdw17-40323124.rhcloud.com/ag3_40323124/twocircle
+
+鏈條(直式):http://cdw17-40323124.rhcloud.com/ag3_40323124/eighteenthirty
+
+3Donshape:
+兩齒:https://cad.onshape.com/documents/c43683a113bffc4f1cc3b39a/w/7743a547652db0b32c7c9a2a/e/285e1099df8036699bb954e0
+四齒:https://cad.onshape.com/documents/c43683a113bffc4f1cc3b39a/w/7743a547652db0b32c7c9a2a/e/bbefd22f2fb78d52bb145614
 
 組別 github 倉儲:
 
 個人 github 倉儲:https://github.com/40323124/cdw11
 
-個人其他連結:https://cad.onshape.com/documents/c43683a113bffc4f1cc3b39a/w/7743a547652db0b32c7c9a2a/e/bbefd22f2fb78d52bb145614
+
 
 ------------------------------------------------------------------------------------------------------
 
