@@ -1,10 +1,10 @@
-組員共用倉儲 : https://github.com/40323250/2016springcd_bG9
+組員共用倉儲 : https://github.com/40323250/2016springcd_bG9 :+1: 
 
 (Readme順序 : 1.組員期末報告網誌  2.組員自製2d繪圖  3.組員共用onshape齒輪配合)
 
 組員共用網誌 : https://40323250.github.io/2016springcd_bG9/static/blog/
 
-組員共用倉儲(舊版) : https://github.com/40323250/bg9_cdw11  :100: 
+組員共用倉儲(舊版) : https://github.com/40323250/bg9_cdw11  
 
 --------------------------------------------------------------
 
