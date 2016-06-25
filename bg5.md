@@ -60,9 +60,9 @@ W18各組網址: https://github.com/hsungchang/2016springcd_bG5
 
 2D 繪圖(30度鏈條): http://40323251-40323251.rhcloud.com/bg5_40323251_2/eighteenthirty
 
-2D 繪圖(垂直鏈條):
+2D 繪圖(垂直鏈條):https://goo.gl/photos/ktkK8BHquM1457eT9
 
-同齒齒輪:
+同齒齒輪:https://goo.gl/photos/393Eexom8DSaZS978
 
 個人 github 倉儲: https://github.com/40323251/cdw11_g5_40323251
 
@@ -89,7 +89,7 @@ https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52
 
 (存放圖片網站):http://miupix.cc/index.php
 
-
+(存放圖片空間):Google相簿
 
 ---------------------------------------
 40323253 
