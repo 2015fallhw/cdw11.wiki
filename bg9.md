@@ -105,6 +105,8 @@ https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd
 
 作業5 : http://cdw11-40323250.rhcloud.com/static/blog/40323231-5bao-gao.html
 
+W18作業 : https://40323250.github.io/2016springcd_bG9/static/blog/40323231-qi-mo-zuo-ye.html
+
 OnShape 齒輪 : https://cad.onshape.com/documents/653f7a78f2348bbe113bac8e/w/aa6dc32eff7660a0e65f8014/e/b060ad4a9b8e664b3d3228a7
 
 ***
