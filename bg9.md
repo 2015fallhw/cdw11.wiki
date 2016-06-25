@@ -1,5 +1,7 @@
 組員共用倉儲 : https://github.com/40323250/2016springcd_bG9
-(Readme順序 : 1.組員期末報告網誌  2.組員自製2d繪圖  3.組員共用onshape齒輪配合)
+(Readme順序 : 1.組員期末報告網誌  
+              2.組員自製2d繪圖  
+              3.組員共用onshape齒輪配合)
 
 組員共用網誌 : https://40323250.github.io/2016springcd_bG9/static/blog/
 
