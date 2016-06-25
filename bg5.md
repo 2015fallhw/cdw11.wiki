@@ -60,6 +60,10 @@ W18各組網址: https://github.com/hsungchang/2016springcd_bG5
 
 2D 繪圖(30度鏈條): http://40323251-40323251.rhcloud.com/bg5_40323251_2/eighteenthirty
 
+2D 繪圖(垂直鏈條):
+
+同齒齒輪:
+
 個人 github 倉儲: https://github.com/40323251/cdw11_g5_40323251
 
 組別 github 倉儲:https://github.com/hsungchang/cdw11_g5
@@ -68,6 +72,8 @@ W18各組網址: https://github.com/hsungchang/2016springcd_bG5
 http://40323251cdw11g5-40323251.rhcloud.com/static/blog/40323251-cdw11-qi-mo-xin-de-bao-gao.html
 
 第十八週期末專案各組倉儲:https://github.com/hsungchang/2016springcd_bG5
+
+第十八週2D圖案畫布繪製:
 
 第十八週個人3D齒輪繪製(依照學號排列，我繪製的為23齒的齒輪):
 https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/b54d0e6e211da52a62c05f6c
