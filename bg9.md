@@ -4,13 +4,15 @@
 
 組員共用網誌 : https://40323250.github.io/2016springcd_bG9/static/blog/
 
-組員共用倉儲(舊版) : https://github.com/40323250/bg9_cdw11
+組員共用倉儲(舊版) : https://github.com/40323250/bg9_cdw11  :100: 
 
 --------------------------------------------------------------
 
 組長:
 
 40323250
+
+自製2d繪圖 : http://cdw11-40323250.rhcloud.com/bg9_40323250_2/hw_link
 
 鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323250_2/eighteenthirty
 
@@ -24,6 +26,8 @@ OnShape_gear_relations: https://cad.onshape.com/documents/afb9a0ad927a1f96669b1a
 組員:
 
 40323214
+
+自製2d繪圖 : http://cdw11-40323250.rhcloud.com/bg9_40323214/mouse
 
 鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323214_2/eighteenthirty
 
@@ -40,6 +44,8 @@ OnShape_gear_relations: https://cad.onshape.com/documents/19e83bf4e7235cf3747018
 
 ---------------------------------------
 40323218
+
+自製2d繪圖 : http://cdw11-40323250.rhcloud.com/bg9_40323218_3/hw_w18
 
 垂直鍊條：http://cdw11-40323250.rhcloud.com/bg9_40323218_1/eighteenthirty
 
@@ -59,6 +65,8 @@ https://cad.onshape.com/documents/4799e7123fe701837034aac5/w/00a3b1d19e0f55c9af9
 ---------------------------------------
 40323230
 
+自製2d繪圖 : http://cdw11-40323250.rhcloud.com/bg9_40323230/CR
+
 鍊條圈(6個參數)：http://cdw11-40323250.rhcloud.com/bg9_40323230/circle72
 
 垂直鍊條：http://cdw11-40323250.rhcloud.com/bg9_40323230_2/eighteenthirty
@@ -76,6 +84,8 @@ https://cad.onshape.com/documents/6e76f3b8127eb09822f5682e/w/55d1cb559a2f4c4b5bd
 
 ---------------------------------------
 40323231
+
+自製2d繪圖 : http://cdw11-40323250.rhcloud.com/bg9_40323231_4/rabbit
 
 鍊條上30下18齒 : http://cdw11-40323250.rhcloud.com/bg9_40323231_2/eighteenthirty
 
@@ -95,6 +105,8 @@ OnShape 齒輪 : https://cad.onshape.com/documents/653f7a78f2348bbe113bac8e/w/aa
 
 ---------------------------------------
 40323233
+
+自製2d繪圖 : http://cdw11-40323250.rhcloud.com/bg9_40323233_1/hw623
 
 鍊條轉90度:http://cdw11-40323250.rhcloud.com/bg9_40323233_2/eighteenthirty
 
