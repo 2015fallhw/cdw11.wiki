@@ -87,6 +87,7 @@ https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd52165
 
 >2D鍊條繪圖:http://40323149aa-4460.rhcloud.com/
 http://cdw11-4460.rhcloud.com/a40323149_1/twocircle
+http://i.imgur.com/sBl8ucM.png
 
 >3D齒輪機構:
 (1)相同齒數齧合:<br>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce<br>
@@ -103,6 +104,7 @@ http://cdw11-4460.rhcloud.com/a40323149_1/twocircle
 >負責項目:協助組長上傳資料至CDW2及編輯、3D鍊條字母A
 
 >2D鍊條繪圖:http://cdw2aaaa-889988.rhcloud.com/
+http://i.imgur.com/sBl8ucM.png
 
 >3D齒輪機構:<br>
 (1)相同齒數齧合:<br>https://cad.onshape.com/documents/2d1c3dd4f6944e58d354e4d8/w/dc6cce6c312c64ca3a32eb7e/e/f65e6b6a9cf153d99465e896<br>
