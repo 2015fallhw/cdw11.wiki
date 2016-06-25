@@ -48,13 +48,23 @@ Openshift 網頁:
 
 個人 github pages 網頁:
 
-1. cdw11 : http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw11-bao-gao.html
-2. cdw13: http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw13-bao-gao.html
-3. cdw15期末報告: http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw15-qi-mo-bao-gao.html
-4. cdw18 2D: http://cdw11-40323202.rhcloud.com/bg4_40323202/circle1
+1. cdW11 : http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw11-bao-gao.html
+2. cdW13: http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw13-bao-gao.html
+3. cdW15期末報告: http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw15-qi-mo-bao-gao.html
+4. cdW18 2D: 
+
 3D齒輪繪製(Onshape)：
+
 https://cad.onshape.com/documents/b4b847a1cdd97670243a601b/w/fe9aee484541da87eab1faa3/e/0844902f8bc38209ff06aeb1
+
 個人網頁：
+cdW18個人網址連結:
+
+cdW18分組網址連結: https://40323203.github.io/2016springcd_bG4/static/blog/index2.html
+
+cdW18個人2D繪圖連結: http://cdw11-40323202.rhcloud.com/bg4_40323202/circle1
+
+cdW18個人3D齒輪組立連結: https://cad.onshape.com/documents/44185f005014906c2cb3df47/w/741bf6c8c8957f523401dcaf/e/8dc3326e7c45e2fc3e20b6f8
 
 ***
 
