@@ -147,13 +147,13 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 導入組員繪製的齒輪以及自己繪製的板子跟齒輪並進行組立動作，先選擇旋轉組合，再選取齒輪欲放置之軸以及齒輪中心完成組立。
 
-![](http://i.imgur.com/7AbzrHo.jpg)
 ![](http://i.imgur.com/rRYkN7d.png)
 
 步驟四.
 
 將各組員繪製之齒輪導入後，依照步驟三之方法將其他組員之齒輪依序組立完成，完成之後為了讓齒輪與齒輪之間作旋轉動作，故新增了齒輪動作，先選取兩個齒輪之旋轉組合，次之勾選反轉讓齒輪能完整作動，並輸入了齒數比為小齒輪/大齒輪。
 
+![](http://i.imgur.com/7AbzrHo.jpg)
 ![](http://i.imgur.com/ka6bYqz.png)
 
 成果圖:
