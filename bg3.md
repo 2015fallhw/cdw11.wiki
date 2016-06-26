@@ -48,6 +48,14 @@ github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-b
 
 openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/ 
 
+【網誌】
+
+week11 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
+
+week14 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw14-bao-gao.html
+
+week18 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
+
 【實作】
 
 二.成果列表及心得
@@ -103,6 +111,10 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 
 ![](http://i.imgur.com/9NPs37h.png)
 
+【參與者】
+
+![](http://i.imgur.com/ScVxX1P.jpg)
+
 (四)期末報告
 
 week網誌 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
@@ -145,15 +157,11 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 ![](http://i.imgur.com/jd7pQxu.png)
 
+【參與者】
+
+![](http://i.imgur.com/EuWDBvR.jpg)
+
 心得 : 
-
-三.週期
-
-week11心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
-
-week14心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw14-bao-gao.html
-
-week18心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 
 -----------------------------------------------------------
 
