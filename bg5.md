@@ -13,7 +13,6 @@
 Onshape齒輪繪製:
 https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf511577881863e911/e/2f5927f6835a9194a0e62cd2
 
--------------------------
 
 w18
 
