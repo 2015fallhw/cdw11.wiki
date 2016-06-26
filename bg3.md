@@ -48,8 +48,6 @@ http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
 openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/ 
 
-openshift(Applications):https://openshift.redhat.com/app/console/applications
-
 二.成果列表及心得
 
 (一)直立式鍊條作業:
