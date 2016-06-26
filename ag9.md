@@ -101,7 +101,7 @@ Onshape-3D齒輪協同繪圖:
 
 >個人倉儲:<br>https://github.com/40323150/cdw2<br>https://github.com/40323150/cdw11
 
->負責項目:協助組長上傳資料至CDW2及編輯、3D鍊條字母A
+>負責項目:協助組長上傳資料及編輯、3D鍊條字母A、編輯WIKI、期末群組
 
 >2D鍊條繪圖:http://cdw2aaaa-889988.rhcloud.com/
 <br>http://i.imgur.com/sBl8ucM.png
