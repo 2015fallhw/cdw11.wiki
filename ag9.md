@@ -26,26 +26,26 @@ Onshape-3D齒輪協同繪圖:
 
 >2D鍊條繪圖:http://python-40323125.rhcloud.com/
 
-http://cdw11-40323125.rhcloud.com/ag9_40323125/gear
+>http://cdw11-40323125.rhcloud.com/ag9_40323125/gear
 
-http://cdw11-40323125.rhcloud.com/ag9_40323125/twocircle
+>http://cdw11-40323125.rhcloud.com/ag9_40323125/twocircle
 
-http://cdw11-40323125.rhcloud.com/ag9_40323125/eighteenthirty
+>http://cdw11-40323125.rhcloud.com/ag9_40323125/eighteenthirty
 
-3d齒輪:
+>3d齒輪:
 
-相同齒:
-https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce
+>相同齒:
+>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce
 
-不同齒:
-https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/681548d291f3bae17caef8e9
+>不同齒:
+>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/681548d291f3bae17caef8e9
 
-4齒:
-https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/7369e1e5739ebfa808596728
+>4齒:
+>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/7369e1e5739ebfa808596728
 
-心得: 這學期也是跟以前一樣，一開始都不知道要做甚麼，後來就開始分配工作，也是畫零件，而這次是學到用ONSHAPE把齒輪聶合起來，還可以讓他轉動，雖然畫好後面的程序好像比以前複雜許多，不過還是請同學的細心幫忙與教學，才知道後面要做的是甚麼，還有這堂課業讓我學習到互相幫忙，到了大三有專題，希望還能跟現在一樣，能互相幫助。
+>心得: 這學期也是跟以前一樣，一開始都不知道要做甚麼，後來就開始分配工作，也是畫零件，而這次是學到用ONSHAPE把齒輪聶合起來，還可以讓他轉動，雖然畫好後面的程序好像比以前複雜許多，不過還是請同學的細心幫忙與教學，才知道後面要做的是甚麼，還有這堂課業讓我學習到互相幫忙，到了大三有專題，希望還能跟現在一樣，能互相幫助。
 
-自評:65分
+>自評:65分
 
 ## 組員:
 
@@ -86,8 +86,8 @@ https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd52165
 >負責項目:繪製2D協同繪圖、3D鍊條字母D
 
 >2D鍊條繪圖:http://40323149aa-4460.rhcloud.com/
-http://cdw11-4460.rhcloud.com/a40323149_1/twocircle
-http://i.imgur.com/sBl8ucM.png
+<br>http://cdw11-4460.rhcloud.com/a40323149_1/twocircle
+<br>http://i.imgur.com/sBl8ucM.png
 
 >3D齒輪機構:
 (1)相同齒數齧合:<br>https://cad.onshape.com/documents/da1444297918de364da73f50/w/5370d0f4f8dadd521652e2e3/e/5f795d0a5675d48231ca7fce<br>
@@ -104,7 +104,7 @@ http://i.imgur.com/sBl8ucM.png
 >負責項目:協助組長上傳資料至CDW2及編輯、3D鍊條字母A
 
 >2D鍊條繪圖:http://cdw2aaaa-889988.rhcloud.com/
-http://i.imgur.com/sBl8ucM.png
+<br>http://i.imgur.com/sBl8ucM.png
 
 >3D齒輪機構:<br>
 (1)相同齒數齧合:<br>https://cad.onshape.com/documents/2d1c3dd4f6944e58d354e4d8/w/dc6cce6c312c64ca3a32eb7e/e/f65e6b6a9cf153d99465e896<br>
