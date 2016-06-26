@@ -148,9 +148,9 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 week11心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
-week14心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao-1.html
+week14心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw14-bao-gao.html
 
-week18心得:
+week18心得:http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 
 -----------------------------------------------------------
 
