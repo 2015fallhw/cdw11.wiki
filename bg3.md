@@ -62,6 +62,8 @@ http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
 1.完成項目及日期:2016/06/16完成近端2D齒輪嚙合
 
+week網誌 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw14-bao-gao.html
+
 2.成果：齒輪嚙合(4齒)http://localhost:5000/b40123224_1/fourgear
 
 步驟一.
@@ -89,6 +91,8 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 ![](http://i.imgur.com/9NPs37h.png)
 
 (四)期末報告
+
+week網誌 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 
 1.完成項目及日期:2016/06/18完成自組onshape零件組合
 
