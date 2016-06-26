@@ -153,8 +153,8 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 將各組員繪製之齒輪導入後，依照步驟三之方法將其他組員之齒輪依序組立完成，完成之後為了讓齒輪與齒輪之間作旋轉動作，故新增了齒輪動作，先選取兩個齒輪之旋轉組合，次之勾選反轉讓齒輪能完整作動，並輸入了齒數比為小齒輪/大齒輪。
 
-![](http://i.imgur.com/7AbzrHo.jpg)
 ![](http://i.imgur.com/ka6bYqz.png)
+![](http://i.imgur.com/7AbzrHo.jpg)
 
 成果圖:
 
