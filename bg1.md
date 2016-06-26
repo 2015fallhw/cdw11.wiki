@@ -70,7 +70,8 @@ cdw18心得報告:
 
 網際 3D 正齒輪傳動模擬: https://cad.onshape.com/documents/c46c86d12dcf3816f52b6f09/w/62bf5458477053f89feb7169/e/79df20a9d16604e8e7aa4251
 
-個人其他連結:
+期末專案連結:
+Onshape 小組協同 3D 正齒輪:https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
 
 
 
