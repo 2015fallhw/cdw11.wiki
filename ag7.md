@@ -166,7 +166,41 @@ app.register_blueprint(users.a.g7. ag7_a12345678_1. ag7_a12345678_1)
 
 ////////////////////////////////////////////////////////////////////////////////////////////////
 
-第十八週自評分數 : 
+第十八週自評分數 : 60
+
+個人網誌整合
+
+01.	本組代表建立好小組倉儲後，fork到個人倉儲。
+02.	輸入git clone，複製雲端倉儲(小組或是個人)到自己近端倉儲。
+<a href="http://imgur.com/KLfONu6"><img src="http://i.imgur.com/KLfONu6.png" title="source: imgur.com" /></a>
+03.	使本組代表同意自己為協同者後，修改content資料夾下的.md檔。
+<a href="http://imgur.com/PcMcPeK"><img src="http://i.imgur.com/PcMcPeK.png" title="source: imgur.com" /></a>
+04.	輸入git push，把近端網誌推送到遠端倉儲，完成。
+<a href="http://imgur.com/hL7pBCt"><img src="http://i.imgur.com/hL7pBCt.png" title="source: imgur.com" /></a>
+
+
+
+個人2D繪圖
+
+01.	參考期中作業繪製組合鏈條，並組出字母K，以下為程式碼。
+<a href="http://imgur.com/cVXdN0E"><img src="http://i.imgur.com/cVXdN0E.png" title="source: imgur.com" /></a>
+02.	修改程式碼，指定名稱為ag7_40123149_0，此即為2D繪圖的名稱。
+03.	修改myflaskapp.py檔，增加 import users.a.g7.ag7_40123149_0，此為導入ag7_40123149_0檔案。
+<a href="http://imgur.com/RcTj8cK"><img src="http://i.imgur.com/RcTj8cK.png" title="source: imgur.com" /></a>
+04.	增加 app.register_blueprint(users.s2a.g7. ag7_40123149_0. ag7_40123149_0)此為註冊ag7_40123149_0檔案。
+<a href="http://imgur.com/2w0ajlJ"><img src="http://i.imgur.com/2w0ajlJ.png" title="source: imgur.com" /></a>
+05.	檢查沒有衝突後，輸入然後推到git push，把近端資料推送到遠端倉儲與個人openshift，完成。
+<a href="http://imgur.com/Ba217wn"><img src="http://i.imgur.com/Ba217wn.png" title="source: imgur.com" /></a>
+
+
+
+個人3D繪圖
+
+01.	利用Onshape的操作，建立簡單的立體正齒輪模型。
+02.	修改正齒輪的參數，考慮各正齒輪之間的中心距離，使小組個人的模數相同。
+<a href="http://imgur.com/HMrzFXJ"><img src="http://i.imgur.com/HMrzFXJ.png" title="source: imgur.com" /></a>
+03.	小組個人組合完成。
+<a href="http://imgur.com/Tl5kSf1"><img src="http://i.imgur.com/Tl5kSf1.png" title="source: imgur.com" /></a>
 
 第十八週心得 :
 
