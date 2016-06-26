@@ -62,7 +62,7 @@ week18 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 
 (一)直立式鍊條作業:
 
-1.完成項目及日期:
+1.完成項目及日期:完成2D近端直立式組合鍊條
 
 2.成果：http://localhost:5000/b40123224/eighteenthirty
 
@@ -77,6 +77,8 @@ week18 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 ![](http://i.imgur.com/3wYsccy.png)
 
 3.心得:
+
+
 
 (二)齒輪嚙合作業:
 
