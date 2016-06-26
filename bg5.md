@@ -123,13 +123,15 @@ https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52
 
 w18
 
-w18 組別 github 倉儲: https://github.com/hsungchang/2016springcd_bG5
-
 w18 2D 繪圖(五顆齒輪): http://2016springcdbg5-40323204.rhcloud.com/bg5_40323253_2/a
 
 w18 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
 
-w18心得及期末心得 : 
+w18心得及期末心得 : https://40323253.github.io/2016springcd_bG5_40323253/static/blog/40323253-xie-tong-chan-pin-she-ji-shi-xi-qi-mo-kao-zhou-zhuan-an-bao-gao.html
+
+w18 個人 github 倉儲: https://github.com/40323253/2016springcd_bG5_40323253/tree/gh-pages
+
+w18 組別 github 倉儲: https://github.com/hsungchang/2016springcd_bG5
 
 其他連結: http://imgur.com/
 
