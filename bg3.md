@@ -56,6 +56,16 @@ http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
 2.成果：
 
+![](http://i.imgur.com/e1Hta7F.jpg)
+
+步驟1.
+
+![](http://i.imgur.com/TbL8F0L.png)
+
+步驟2.
+
+![](http://i.imgur.com/3wYsccy.png)
+
 3.心得:
 
 (二)齒輪嚙合作業:
