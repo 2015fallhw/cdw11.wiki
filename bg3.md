@@ -54,7 +54,7 @@ openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/
 
 1.完成項目及日期:
 
-2.成果：
+2.成果：http://localhost:5000/b40123224/eighteenthirty
 
 ![](http://i.imgur.com/e1Hta7F.jpg)
 
