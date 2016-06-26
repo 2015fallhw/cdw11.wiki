@@ -36,7 +36,7 @@ Final  :
 
 40123224
 
-期末BG3-github : https://github.com/40123224/2016springcd_bG3
+期末組別倉儲(BG3-github) : https://github.com/40123224/2016springcd_bG3
 
 個人 github 倉儲:https://github.com/40123224/cdw11
 
@@ -67,6 +67,8 @@ openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/
 ![](http://i.imgur.com/3wYsccy.png)
 
 3.心得:
+
+   第一次使用
 
 (二)齒輪嚙合作業:
 
