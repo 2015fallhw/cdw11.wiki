@@ -68,8 +68,6 @@ openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/
 
 3.心得:
 
-   第一次使用
-
 (二)齒輪嚙合作業:
 
 1.完成項目及日期:2016/06/16完成近端2D齒輪嚙合
@@ -88,6 +86,7 @@ week網誌 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw14-bao-gao.h
 ![](http://i.imgur.com/tnhMeQk.jpg)
 成果圖:
 ![](http://i.imgur.com/YBXZyGb.jpg)
+
 3.心得:
 
 (三)網際 3D 正齒輪傳動模擬 (一):
@@ -116,8 +115,6 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 ![](http://i.imgur.com/jd7pQxu.png)
 
-心得 : 
-
 步驟一.
 
 繪製一個放置齒輪的板子，並長出4個軸，依照組員所繪製之齒輪大小訂出軸與軸之間的距離。
@@ -145,6 +142,8 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 成果圖:
 
 ![](http://i.imgur.com/jd7pQxu.png)
+
+心得 : 
 
 三.週期
 
