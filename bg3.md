@@ -121,7 +121,7 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 
 week網誌 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 
-1.完成項目及日期:2016/06/18完成自組onshape零件組合
+1.完成項目及日期:2016/06/23完成各組onshape零件組合
 
 成果 : 
 
