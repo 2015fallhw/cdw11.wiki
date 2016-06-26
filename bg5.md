@@ -34,14 +34,19 @@ w18心得及期末心得 : https://hsungchang.github.io/2016springcd_bG5_4032320
 
 垂直鍊條：http://cdw11bg5-40323206.rhcloud.com/bg5_40323206_2/eighteenthirty
 
-組別 github 倉儲：https://github.com/michell1995huang/cdw11_g5
+組別cdw11的 github 倉儲：https://github.com/michell1995huang/cdw11_g5
+
+組別cdw18的 github 倉儲：https://github.com/hsungchang/2016springcd_bG5.git
 
 個人 github 倉儲:https://github.com/michell1995huang/40323206cdw11
 
-個人 github pages 網頁: http://cdw11bg5-40323206.rhcloud.com/static/blog/40323206-cdw11-bao-gao.html
+個人網頁: http://cdw11bg5-40323206.rhcloud.com/static/blog/40323206-cdw11-bao-gao.html
 
 Onshape齒輪繪製:
 https://cad.onshape.com/documents/0c9c9205a75d6de68a06275b/w/d9cad3f73d10b47057af427f/e/694535ec76f28db658c6f238
+
+組別onshape齒輪協同:
+https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
 
 
 ---------------------------------------
