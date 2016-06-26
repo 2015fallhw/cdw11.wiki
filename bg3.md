@@ -182,7 +182,11 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 3.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
 
+4.週期:
 
+(1)Week11網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
+
+(2)Week17網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw17-bao-gao.html
 
 二.成果列表及心得
 
@@ -340,7 +344,6 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 三.週期
 
-Week11:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
 
 個人其他連結:
 
