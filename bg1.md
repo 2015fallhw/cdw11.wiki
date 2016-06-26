@@ -127,6 +127,9 @@ https://cad.onshape.com/documents/576a9868e4b0333fbdf5ab99/w/0c443d23320afd0c627
 
 3D 正齒輪傳動模擬 報告:
 
+期末專案:
+
+
 個人 OpenShift 連結: http://python-40123131.rhcloud.com/
 
 
