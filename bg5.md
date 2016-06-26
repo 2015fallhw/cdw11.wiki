@@ -36,7 +36,7 @@ w18心得及期末心得 : https://hsungchang.github.io/2016springcd_bG5_4032320
 
 組別cdw11的 github 倉儲：https://github.com/michell1995huang/cdw11_g5
 
-組別cdw18的 github 倉儲：https://github.com/hsungchang/2016springcd_bG5.git
+組別w18的 github 倉儲：https://github.com/hsungchang/2016springcd_bG5.git
 
 個人 github 倉儲:https://github.com/michell1995huang/40323206cdw11
 
