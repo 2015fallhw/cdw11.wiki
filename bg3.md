@@ -36,17 +36,19 @@ Final  :
 
 40123224
 
-期末組別倉儲(BG3-github) : https://github.com/40123224/2016springcd_bG3
+【組別】
 
-個人 github 倉儲:https://github.com/40123224/cdw11
+期末倉儲(BG3-github) : https://github.com/40123224/2016springcd_bG3
 
-個人 github pages 網頁: 
+【個人】
 
-http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
+github 倉儲:https://github.com/40123224/cdw11
 
-個人其他連結:
+github pages 網頁: http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
 openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/ 
+
+【實作】
 
 二.成果列表及心得
 
