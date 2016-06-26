@@ -112,7 +112,7 @@ https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52
 
 2D 繪圖(四顆齒輪): http://cdw11-40323253.rhcloud.com/bg5_40323253_2/a
 
-3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/bf576c7c18f9b597159f8b27/w/9e432123ecb2ff80dd0b7b3d/e/546c215c5ea353f208c7db2b
+3D 繪圖(齒輪配合,100、60、40、20齒): https://cad.onshape.com/documents/bf576c7c18f9b597159f8b27/w/9e432123ecb2ff80dd0b7b3d/e/546c215c5ea353f208c7db2b
 
 組別 github 倉儲: https://github.com/hsungchang/cdw11_g5
 
@@ -125,7 +125,7 @@ w18
 
 w18 2D 繪圖(五顆齒輪): http://2016springcdbg5-40323204.rhcloud.com/bg5_40323253_2/a
 
-w18 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
+w18 3D 繪圖(齒輪配合,負責25齒): https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
 
 w18心得及期末心得 : https://40323253.github.io/2016springcd_bG5_40323253/static/blog/40323253-xie-tong-chan-pin-she-ji-shi-xi-qi-mo-kao-zhou-zhuan-an-bao-gao.html
 
