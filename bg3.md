@@ -178,11 +178,13 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 1.個人 github 倉儲:https://github.com/40123250/cdw11
 
-2.個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
+2.組別 github 倉儲：https://github.com/40123250/2016springcd_bG3
 
-3.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
+3.個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
 
-4.週期:
+4.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
+
+5.週期:
 
 (1)Week11網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
 
