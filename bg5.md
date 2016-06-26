@@ -120,11 +120,15 @@ https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52
 
 個人 github pages 網頁(期末報告): http://cdw11-40323253.rhcloud.com/static/blog/40323253-qi-mo-bao-gao.html
 
+
+w18
 w18 組別 github 倉儲: https://github.com/hsungchang/2016springcd_bG5
 
-w18 2D 繪圖(五顆齒輪): http://i.imgur.com/jGH3KFR.png 
+w18 2D 繪圖(五顆齒輪): http://2016springcdbg5-40323204.rhcloud.com/bg5_40323253_2/a
 
 w18 3D 繪圖(齒輪傳動): https://cad.onshape.com/documents/4a0f3c870751f01ee4527dc8/w/a38b85cf8b16eaa1d52599f9/e/40dcb1e72c21678324724daf
+
+w18心得及期末心得 : 
 
 其他連結: http://imgur.com/
 
