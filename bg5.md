@@ -13,6 +13,8 @@
 Onshape齒輪繪製:
 https://cad.onshape.com/documents/62acae18224e677f2927970c/w/f54d41bf511577881863e911/e/2f5927f6835a9194a0e62cd2
 
+-------------------------
+
 w18
 
 w18網際2D繪圖 : http://2016springcdbg5-40323204.rhcloud.com/bg5_40323204_2/acbd
@@ -24,6 +26,8 @@ w18心得及期末心得 : https://hsungchang.github.io/2016springcd_bG5_4032320
 個人github網址 : https://github.com/hsungchang/2016springcd_bG5_40323204/tree/gh-pages
 
 組別github網址 : https://github.com/hsungchang/2016springcd_bG5/tree/gh-pages/static
+
+
 -----------------------------------------------------------
 組員:
 
