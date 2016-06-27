@@ -1,3 +1,11 @@
+組別共用倉儲 : https://github.com/40323203/2016springcd_bG4
+
+組別共用網誌 : https://40323203.github.io/2016springcd_bG4/static/blog/
+
+組員共用倉儲(舊版) : https://github.com/40323203/bg4_cdw11 
+
+***
+
 組長:
 
 40323201
