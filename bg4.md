@@ -7,29 +7,21 @@
 個人 github pages 網誌:  
 
 1)11週 http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw11-bao-gao.html
-
 2)13週 http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw13-bao-gao.html
-
 3)15週 http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw15-bao-gao.html
 
 Openshift 網頁:
 
 1)AAAA http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/AAAA
-
 2)ABCD http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/ABCD
-
 3)BADC http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC
-
 4)circle http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/circle/10
-
 5)chain http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/chain
 
 個人其他連結:
 
 1)W18個人網址連結: 
-
 2)W18分組網址連結: https://40323203.github.io/2016springcd_bG4/static/blog/index2.html
-
 3)W18個人2D繪圖連結: 
 
 4)W18個人3D齒輪組立連結: https://cad.onshape.com/documents/44185f005014906c2cb3df47/w/741bf6c8c8957f523401dcaf/e/6b9c3ef77c340161738b089e
