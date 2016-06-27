@@ -77,11 +77,11 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 
 https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2bcd7c/e/fae938aa85639c88794c46c0
 
-作動影片：https://www.youtube.com/watch?v=XLYwZjGHwfk
+齒輪作動影片：https://www.youtube.com/watch?v=XLYwZjGHwfk
 
 個人 github 倉儲:https://github.com/40323130/2016springcd_aG4
 
-自評:75
+自評:80
 
 --------------------------------------------------------------------
 組員:40323144
