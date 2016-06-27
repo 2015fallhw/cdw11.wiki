@@ -36,7 +36,12 @@ Onshape 3D正齒輪心得報告；http://cdw11-ag100.rhcloud.com/static/blog/401
 
 網際 3D 正齒輪傳動模擬：https://cad.onshape.com/documents/27662d265990398d8b789357/w/19b6432447036312518ccc54/e/a849abd6a244d07018f65483
 
+期末專案:
+
 cdw18心得報告:
+
+Onshape 小組協同 3D 正齒輪
+https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
 
 ---------------------------------------
 40123134
