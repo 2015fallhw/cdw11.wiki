@@ -18,7 +18,10 @@ Openshift 網頁:
 
 2) ABCD http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/ABCD
 
-3) BADC http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC 
+3) BADC http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC
+
+Onshape個人齒輪組繪:
+https://cad.onshape.com/documents/6c383a4c0aed261844f6f274/w/9ac3b1a78bbc7db08d320453/e/9f2473752c765d58fcabc4b7
 
 個人其他連結:
 
