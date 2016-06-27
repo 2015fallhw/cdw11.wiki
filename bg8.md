@@ -1,3 +1,10 @@
+組員共用倉儲 : https://github.com/tsrnnash/2016springcd_bG8 :100: 
+
+(Readme順序 : 1.組員期末報告網誌 2.組員自製2d繪圖 3.組員共用onshape齒輪配合)
+
+組員共用網誌 : https://tsrnnash.github.io/2016springcd_bG8/static/blog/
+
+組員共用倉儲(舊版) : https://github.com/tsrnnash/bg8-cdw11
 組長:
 
 40323213
