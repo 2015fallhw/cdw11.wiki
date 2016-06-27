@@ -42,7 +42,6 @@ https://cad.onshape.com/documents/2cac8f7d06665534b012437c/w/306c81dbdf220891ffe
 
  鍊條  http://40323102final-40323102.rhcloud.com/ag3_40323102_2/eighteenthirty
 
-組別 github 倉儲:
 
 個人 github 倉儲:  https://github.com/40323102/ag3.git
 
