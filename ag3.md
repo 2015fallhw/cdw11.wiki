@@ -57,8 +57,10 @@ cdw13:  http://40323102final-40323102.rhcloud.com/static/blog/40323102-w13-bao-g
 期末報告:  http://40323102final-40323102.rhcloud.com/static/blog/40323102-final-bao-gao.html
 
 onshape3D齒輪
-同齒: 
+同齒: https://cad.onshape.com/documents/5182b496f14c19c1735b68bc/w/57c6db7ea8b1443fd3ff5483/e/3057c9cafaf8faf638fae9ff
+
 不同齒: https://cad.onshape.com/documents/7afa69e8039e8e001bfa3a8c/w/c0ec987897f54f762c2305cf/e/e4028c7de76e45b080503249
+
 四個不同齒:
 自評:70
 
