@@ -61,7 +61,8 @@ onshape3D齒輪
 
 不同齒: https://cad.onshape.com/documents/7afa69e8039e8e001bfa3a8c/w/c0ec987897f54f762c2305cf/e/e4028c7de76e45b080503249
 
-四個不同齒:
+四個不同齒: https://cad.onshape.com/documents/9d2c6e82259f922cbc6fbfa2/w/2665baebe30efb19045c3ce7/e/3024ceb60d672da091a84057
+
 自評:70
 
 -------------------------------------------------------------------------------------------------------
