@@ -15,7 +15,9 @@
 Openshift 網頁:
 
 1) AAAA http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/AAAA
+
 2) ABCD http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/ABCD
+
 3) BADC http://bg4cdw11-40323201.rhcloud.com/bg4_40323201/BADC 
 
 個人其他連結:
