@@ -118,7 +118,7 @@ Onshape-3D齒輪協同繪圖:
 
 >40323153 
 
->個人倉儲:<br>https://github.com/40323153/cdw2<br>https://github.com/40323153/cdw11
+>個人倉儲:<br>https://github.com/peipei9728/cdw2<br>https://github.com/peipei9728/cdw11
 
 >負責項目:繪製鍊條零組件
 
