@@ -157,20 +157,18 @@ openshift(垂直鏈條):http://cdw11-40323200.rhcloud.com/bg8_40323242/twocircle
 onshape25齒:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/c3a012eee6e3b46284d8ee35
 
-onshape齒論組裝:
-https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
 
 組別 github 倉儲:https://github.com/tsrnnash/bg8-cdw11
+
 
 期末考週onshape:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
 
 
+w11 心得：https://tsrnnash.github.io/2016springcd_bG8/static/blog/40323242-cdw11-bao-gao.html
 
-個人 github 倉儲:
+w13 心得：https://tsrnnash.github.io/2016springcd_bG8/static/blog/40323242-cdw13-bao-gao.html
 
+w14 心得：https://tsrnnash.github.io/2016springcd_bG8/static/blog/40323242-cdw14-bao-gao.html
 
-個人 pelican 網誌:
-
-
-個人其他連結:
+期末報告：https://tsrnnash.github.io/2016springcd_bG8/static/blog/40323242-cdw18-qi-mo-bao-gao.html
