@@ -43,7 +43,7 @@
 
 3D齒輪: https://cad.onshape.com/documents/aeb63baf86a0f1cb63c7b0cc/w/236482a88c88d73f7d3b356b/e/be28924879143778a5fe6cdf
 
-組別 github 倉儲:
+組別 github 倉儲:https://github.com/40323113/2016springcd_aG5
 
 個人 github 倉儲:https://github.com/40123145
 
