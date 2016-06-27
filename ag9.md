@@ -122,5 +122,10 @@ Onshape-3D齒輪協同繪圖:
 
 >負責項目:繪製鍊條零組件
 
+>3D齒輪機構:<br>
+(1)相同齒數齧合:<br>https://cad.onshape.com/documents/1c8e91437ee25a99af04a51c/w/1adbf3d5d832e4807653abdc/e/125d607903b7ea17dbb49601<br>
+(2)相異齒數齧合:<br>https://cad.onshape.com/documents/1c8e91437ee25a99af04a51c/w/1adbf3d5d832e4807653abdc/e/2f6f3db28be4f2b0aff6138b<br>
+(3)齒輪齧合組合:<br>https://cad.onshape.com/documents/1c8e91437ee25a99af04a51c/w/1adbf3d5d832e4807653abdc/e/8940fd2eee6a7b2be619813e<br>
+
 >一開始學期初在上課時就聽老師說了這學期會用使用的一些工具，在3D上的繪圖也好，在新軟體的操作也好，每個新的嘗試對我都是一個新的挑戰。在開始學系後也就是開始在做作業了就發現其實這個挑戰還頗困難的，還好這個功課也是小組分工的使的我們可以互相幫忙。這學期學到了很多東西，也知道了如何安排自己的時間。
 <br>自評:60分
