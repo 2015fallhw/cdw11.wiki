@@ -122,6 +122,16 @@ Onshape-3D齒輪協同繪圖:
 
 >負責項目:繪製鍊條零組件
 
+>2D鍊條繪圖:
+
+>http://ag9cdw11-peipei.rhcloud.com/ag9_40323153/aaaa
+
+>http://ag9cdw11-peipei.rhcloud.com/ag9_40323153/badc
+
+>http://ag9cdw11-peipei.rhcloud.com/ag9_40323153/abcd
+
+>http://ag9cdw11-peipei.rhcloud.com/ag9_40323153/eighteenthirty
+
 >3D齒輪機構:<br>
 (1)相同齒數齧合:<br>https://cad.onshape.com/documents/1c8e91437ee25a99af04a51c/w/1adbf3d5d832e4807653abdc/e/125d607903b7ea17dbb49601<br>
 (2)相異齒數齧合:<br>https://cad.onshape.com/documents/1c8e91437ee25a99af04a51c/w/1adbf3d5d832e4807653abdc/e/2f6f3db28be4f2b0aff6138b<br>
