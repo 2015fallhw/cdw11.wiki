@@ -81,6 +81,8 @@ ABCD繪圖:http://i.imgur.com/4htdLvd.png
 
 3D 繪圖:https://cad.onshape.com/documents/d323777ee3cdbccb14a3fca2/w/74f3fc05dd97d9f0702d42fb/e/0cf8b2e0e5846fff15764cf9
 
+2D個人繪圖:http://lin22-40323122.rhcloud.com/ag2_40323122/NEW
+
 心得:這學期也告一段落了，不會了可以請教同學，大家分享意見，也因為組別讓大家分工合作，不單單只是一個人的事情。在ONSHAPE上畫齒輪真的方便又快速，而且零件又可以共享，相對有效率。而這門課的意義不只是技術層面，大家互相幫助也能激發正面的能量，把自己能做的，盡量做，才叫負責。
 
 自評分數:70
