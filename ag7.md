@@ -274,15 +274,16 @@ W17自評分數 : 63
 
 ![](http://i.imgur.com/MIPTHlM.png)
 
-步驟1 : 
+步驟1 : 建立齒輪零件，模數統一0.1、齒輪中心孔設定0.5(單位 : 英吋) 
+每位組員齒輪依序建立 : n=17、19、21、23、25、27
 
 ![](http://i.imgur.com/pid5xiw.png)
 
-步驟2 : 
+步驟2 : 新建立一固定板，齒輪中心距=(D+d)/2、模數M=D/T
 
 ![](http://i.imgur.com/1ayLXLQ.jpg)
 
-步驟3 : 
+步驟3 : 利用onshape的share分享至每一位組員，即可insert零件共用，設定為公開，聯結才可以讓大家點入查看
 
 ![](http://i.imgur.com/nTxCDow.jpg)
 
