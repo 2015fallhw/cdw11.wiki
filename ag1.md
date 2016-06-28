@@ -228,7 +228,7 @@ https://github.com/40323105/2016springcd_aG1
 
 個人 github 倉儲：
 
-ttps://github.com/40323148/cdw11
+https://github.com/40323148/cdw11
 
 個人 github 網頁：(對應個人 openshift 網頁)
 
