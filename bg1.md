@@ -89,11 +89,15 @@ https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea3
 
 2D 正齒輪傳動囓合繪圖:http://python-40123126.rhcloud.com/bg1_40123126_2/threegear
 
+2D 正齒輪傳動嚙合報告:http://python-40123126.rhcloud.com/static/blog/40123126-2dzheng-chi-lun-bao-gao.html
+
 2D 鏈條繪圖:http://python-40123126.rhcloud.com/bg1_40123126_2/twocircle
 
-2D鏈條報告:
+2D鏈條報告:http://python-40123126.rhcloud.com//static/blog/40123126-2dlian-tiao-bao-gao.html
 
 網際 3D 正齒輪傳動模擬: https://cad.onshape.com/documents/c46c86d12dcf3816f52b6f09/w/62bf5458477053f89feb7169/e/79df20a9d16604e8e7aa4251
+
+網際 3D 正齒輪傳動報告:http://python-40123126.rhcloud.com/static/blog/40123126-onshape-3dchi-lun-bao-gao.html
 
 期末專案連結:
 Onshape 小組協同 3D 正齒輪:https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
