@@ -1,6 +1,7 @@
 期末專案:
 
-組員共用倉儲 : https://github.com/40123156/2016springcd_bG1
+組別共用倉儲 : https://github.com/40123156/2016springcd_bG1
+組別共用openshift:http://2016springcdbg1-40123134.rhcloud.com/static/blog/
 
 -----------------------------------------------------------
 
