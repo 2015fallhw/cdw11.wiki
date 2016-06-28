@@ -63,11 +63,9 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 第十七週期末報告 :主要 http://g4cdw17-40323136.rhcloud.com//static/blog/40323138-cdw17-qi-mo-bao-gao.html
 
-                備用http://cdw17-40323138.rhcloud.com/static/blog/40323138-cdw17-qi-mo-bao-gao.html
-
 2D 齒輪組:http://g4cdw18-40323138.rhcloud.com/a40323138/cdw18gears
         
-          http://cdw17-40323138.rhcloud.com/a40323138/gears
+ http://cdw17-40323138.rhcloud.com/a40323138/gears
 
 鏈條組合:http://cdw17-40323138.rhcloud.com/a40323138/eighteenthirty
         http://cdw17-40323138.rhcloud.com/a403231381/eighteenthirty
@@ -82,7 +80,7 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 
 齒輪作動影片：https://www.youtube.com/watch?v=XLYwZjGHwfk
 
-個人 github 倉儲:https://github.com/40323130/2016springcd_aG4
+個人 github 倉儲:https://github.com/40323138-1/cdw11
 
 自評:80
 
