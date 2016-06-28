@@ -252,6 +252,8 @@ _________________________________________________________________
 
 ////////////////////////////////////////////////////////////////////////////////////////////////
 
+![](http://i.imgur.com/ZVU006o.jpg)
+
 3D-Onshape齒輪嚙合 : https://cad.onshape.com/documents/b6034d595ad24a2b5f1d1959/w/2620cd63baa1ebad753dbcad/e/f681639e390f0a5e1d35645b
 
 第十六週心得 : 運用修改程式參數，將齒輪搭配完成聶合，需透過齒輪
@@ -278,9 +280,11 @@ W17自評分數 : 63
 
 步驟2 : 
 
-![](http://i.imgur.com/IcqjSJ3.png)
+![](http://i.imgur.com/1ayLXLQ.jpg)
 
 步驟3 : 
+
+![](http://i.imgur.com/nTxCDow.jpg)
 
 Onshape齒輪組立 : 
 https://cad.onshape.com/documents/e3a501bf1452c94a0ea51ae7/w/8d2ced7bf2f46de00954e456/e/bdeece34d3ede4767c12f0b5
