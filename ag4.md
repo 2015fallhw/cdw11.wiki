@@ -61,7 +61,7 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 
 第十一週 :http://cdw11-ag100.rhcloud.com/static/blog/40323138-cdw11-bao-gao.html
 
-第十七週期末報告 :主要 http://g4cdw17-40323136.rhcloud.com//static/blog/40323138-cdw17-qi-mo-bao-gao.html
+第十七週期末報告 : http://g4cdw17-40323136.rhcloud.com//static/blog/40323138-cdw17-qi-mo-bao-gao.html
 
 2D 齒輪組:http://g4cdw18-40323138.rhcloud.com/a40323138/cdw18gears
         
@@ -81,7 +81,12 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 
 齒輪作動影片：https://www.youtube.com/watch?v=XLYwZjGHwfk
 
+分組網誌cdw18: http://g4cdw18-40323138.rhcloud.com/static/blog/40323138-cdw18-qi-mo-ke-tang-zuo-ye-bao-gao.html
+
 個人 github 倉儲:https://github.com/40323138-1/cdw11
+
+解決衝突:多次解決,最後一次http://imgur.com/XpFeOXF 
+40323247 分組地方分別打bg11. bg13  bg15 語法又錯誤 ,導致網頁至錯誤,放假了身邊近端環境無法解絕
 
 自評:80
 
