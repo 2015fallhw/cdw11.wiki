@@ -132,6 +132,17 @@ https://cad.onshape.com/documents/576a9868e4b0333fbdf5ab99/w/0c443d23320afd0c627
 
 3D 正齒輪傳動模擬:http://python-40123133.rhcloud.com//static/blog/40123133-3d-zheng-chi-lun-chuan-dong-mo-ni-bao-gao.html
 
+## 期末專案:
+
+個人 Github Page 網頁:
+
+2D期末繪圖:
+
+2D期末繪圖心得:
+
+Onshape 小組協同 3D 正齒輪:
+https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
+
 
 
 
