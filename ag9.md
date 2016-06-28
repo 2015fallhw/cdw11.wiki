@@ -57,22 +57,20 @@ Onshape-3D齒輪協同繪圖:
 
 >2D鍊條繪圖:
 
->gear
+>http://cdw11-40323126.rhcloud.com/ag9_40323126/aaaa
 
->twocircle
+>http://cdw11-40323126.rhcloud.com/ag9_40323126/badc
 
->eighteenthirty
+>http://cdw11-40323126.rhcloud.com/ag9_40323126/abcd
 
->3d齒輪:
+>http://cdw11-40323126.rhcloud.com/ag9_40323126/eighteenthirty
 
->相同齒:
->
+>http://cdw11-40323126.rhcloud.com/ag9_40323126/gearwheel
 
->不同齒:
->
-
->4齒:
->
+>3D齒輪機構:<br>
+(1)相同齒數齧合:<br>https://cad.onshape.com/documents/aacf34ef629814b3776a1d0b/w/a3949612041899fe3c21a54a/e/4ce8fd2c57789589e444af8d<br>
+(2)相異齒數齧合:<br>https://cad.onshape.com/documents/aacf34ef629814b3776a1d0b/w/a3949612041899fe3c21a54a/e/7cc52278aec04bde532a4554<br>
+(3)齒輪齧合組合:<br>https://cad.onshape.com/documents/aacf34ef629814b3776a1d0b/w/a3949612041899fe3c21a54a/e/7cc52278aec04bde532a4554<br>
 
 
 >40323132 
