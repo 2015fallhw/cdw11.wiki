@@ -40,6 +40,8 @@ Final  :
 
 期末倉儲(BG3-github) : https://github.com/40123224/2016springcd_bG3
 
+組別網誌:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/index.html
+
 【個人】
 
 github 倉儲:https://github.com/40123224/cdw11
