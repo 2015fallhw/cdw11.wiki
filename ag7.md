@@ -287,6 +287,21 @@ ________________________________________________________________
 
 組員: 40123227
 
+
+
+個人github : https://github.com/40123227/cdw2
+
+2D鏈輪 : http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_2
+
+2D齒輪嚙合 : http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_
+
+3D齒輪嚙合 : https://cad.onshape.com/documents/27fec51d027c23793c146f50/w/7e0656ca8cc33f9e03ad99cd/e/2afc15dc30dada0fd05c26ea
+
+
+
+
+
+
 第十六週學習成果 :
 
 ![](http://i.imgur.com/6x2gma4.png)
