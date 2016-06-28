@@ -18,7 +18,7 @@
 
 2)13週 http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw13-bao-gao.html
 
-3)15週 http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw15-bao-gao.html
+3)15週期末 http://cdw11-40323203.rhcloud.com/static/blog/40323201-cdw15-bao-gao.html
 
 Openshift 網頁:
 
