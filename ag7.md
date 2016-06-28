@@ -289,7 +289,7 @@ ________________________________________________________________
 
 第十六週學習成果 :
 
-![](http://imgur.com/6x2gma4)
+![](http://i.imgur.com/6x2gma4.png)
 
 http://40123227gear-cadp13bg8.rhcloud.com/ (舊)                                                
 http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_1 (新)
@@ -308,11 +308,13 @@ http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_1 (新)
 
 第十七週學期成果 : 
 
-![](http://imgur.com/aF9qZzn)
+![](http://i.imgur.com/aF9qZzn.png)
 鏈輪任務 : http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_2
 
 
-http://imgur.com/8pkDEZj
+
+![](http://i.imgur.com/8pkDEZj.png)
+
 3D齒輪試繪 : https://cad.onshape.com/documents/27fec51d027c23793c146f50/w/7e0656ca8cc33f9e03ad99cd/e/2afc15dc30dada0fd05c26ea
 
 第十七週心得 : 本週進度太慢，導致3D齒輪尚未完成，期許下週繪製完成，目前對於onshape還不太熟悉，透過今天試繪，讓整體架構出現，下週開始在讓其能互相嚙合作動，本週也已經將之前所繪製的鏈輪使用openshift連結產生成果。
