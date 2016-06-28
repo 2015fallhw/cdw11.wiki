@@ -174,8 +174,8 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-
-40123250
+姓名：鄭宇成
+學號：40123250
 
 
 
@@ -189,11 +189,16 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 4.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
 
-5.週期:
+5.週期網誌:
 
 (1)Week11網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
 
-(2)Week17網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw17-bao-gao.html
+(2)Week14網誌:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/40123250-cdw14-bao-gao.html
+
+(3)Week17網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw17-bao-gao.html
+
+(4)Week18網誌:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/40123250-cdw18-bao-gao.html
+
 
 二.成果列表及心得
 
