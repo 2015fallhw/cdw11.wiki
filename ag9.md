@@ -55,6 +55,26 @@ Onshape-3D齒輪協同繪圖:
 
 >負責項目:繪製鍊條零組件
 
+>2D鍊條繪圖:
+
+>gear
+
+>twocircle
+
+>eighteenthirty
+
+>3d齒輪:
+
+>相同齒:
+>
+
+>不同齒:
+>
+
+>4齒:
+>
+
+
 >40323132 
 
 >個人倉儲:<br>https://github.com/40323132/cdw2<br>https://github.com/40323132/cdw11
