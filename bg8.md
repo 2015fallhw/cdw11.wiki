@@ -123,15 +123,30 @@ https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca34
 
 40323239
 
-2D 繪圖:
+openshift(AAAA):http://cdw11-40323239.rhcloud.com/bg8_40323239/aaaa
 
-組別 github 倉儲:https://github.com/tsrnnash/bg8-cdw11
+openshift(DBAC):http://cdw11-40323239.rhcloud.com/bg8_40323239/BADC
 
-個人 github 倉儲:
+openshift(ABCD):http://cdw11-40323239.rhcloud.com/bg8_40323239/ABCD
 
-個人 pelican 網誌:
+openshift(鍊條)：http://cdw11-40323239.rhcloud.com/bg8_40323239/twocircle
 
-個人其他連結:
+openshift(2垂直鍊條)：http://cdw11-40323239.rhcloud.com/bg8_40323239/twocircle2
+
+openshift(四個齒輪嚙合)：http://cdw11-40323239.rhcloud.com/bg8_40323239_1/fourcircle
+
+組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
+
+w11 心得：http://cdw11-40323239.rhcloud.com/static/blog/40323239-cdw11-bao-gao.html
+
+w13 心得：http://cdw11-40323239.rhcloud.com/static/blog/40323239-cdw13-bao-gao.html
+
+w14 心得：http://cdw11-40323239.rhcloud.com/static/blog/40323239-cdw14-bao-gao.html
+
+期末報告：http://cdw11-40323239.rhcloud.com/static/blog/40323239-cdw18-qi-mo-bao-gao.html
+
+Onshape：
+
 
 期末考週onshape:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/91e3267af93592dbf492d37d
