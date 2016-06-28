@@ -54,7 +54,11 @@ openshift(bg3cdw11):http://bg3cdw11-40123224.rhcloud.com/
 
 week11 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw11-bao-gao.html
 
+week13 : https://github.com/2015fallhw/cdw11/blob/master/static/content/b/g3/40123224_cdw13.md
+
 week14 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw14-bao-gao.html
+
+week17 : https://github.com/2015fallhw/cdw11/blob/master/static/content/b/g3/40123224_cdw17.md
 
 week18 : http://cdw11-ag100.rhcloud.com/static/blog/40123224-cdw18-bao-gao.html
 
