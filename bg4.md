@@ -33,7 +33,7 @@ https://cad.onshape.com/documents/6c383a4c0aed261844f6f274/w/9ac3b1a78bbc7db08d3
 
 個人其他連結:
 
-1)W18個人網址連結: 
+1)W18個人網址連結: https://40323203.github.io/2016springcd_bG4/static/blog/search.html?q=40323201
 
 2)W18分組網址連結: https://40323203.github.io/2016springcd_bG4/static/blog/index2.html
 
