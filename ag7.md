@@ -1,8 +1,8 @@
-期末倉儲 : 
+期末倉儲 : https://github.com/40123227/2016springcd_aG7
 
+期末組別網誌 : http://2016springag7-cadp13bg8.rhcloud.com/static/blog/index.html
 
-https://github.com/40123227/2016springcd_aG7-/tree/master
-
+期末組別齒輪嚙合 : https://cad.onshape.com/documents/e3a501bf1452c94a0ea51ae7/w/8d2ced7bf2f46de00954e456/e/f1da3451aef665ca273f6894
 ////////////////////////////////////////////////////////////////
 組長 : 40023234
 
