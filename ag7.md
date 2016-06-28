@@ -2,7 +2,7 @@
 
 期末組別網誌 : http://2016springag7-cadp13bg8.rhcloud.com/static/blog/index.html
 
-期末組別齒輪嚙合 : https://cad.onshape.com/documents/e3a501bf1452c94a0ea51ae7/w/8d2ced7bf2f46de00954e456/e/f1da3451aef665ca273f6894
+期末3D齒輪嚙合 : https://cad.onshape.com/documents/e3a501bf1452c94a0ea51ae7/w/8d2ced7bf2f46de00954e456/e/f1da3451aef665ca273f6894
 
 
 
@@ -15,7 +15,7 @@
 組長 : 40023234
 
 第十六週心得 :  2D齒輪http://a40023234-40023234.rhcloud.com/
-  修改好幾次座標才完成  乍看以為數字增幅一樣會剛好  其實右邊齒輪比左邊遠一點點 首先在上面建立齒數以及節圓半徑，再利用角度的偏移更改spur(cx, cy, m, n, pa, theta)的theta來算出囓合的角度 從中我了解了齒輪齒數的重要性  先利用theta2跟theta3 再推算theta4與5。得到的結果再放在theta的格子上，就完成四跟五的齒輪囓合
+  修改好幾次座標才完成  乍看以為數字增幅一樣會剛好  其實右邊齒輪比左邊遠一點點 首先在上面建立齒數以及節圓半徑，再利用角度的偏移更改spurD(cx, cy, m, n, pa, theta)的theta來算出囓合的角度 從中我了解了齒輪齒數的重要性  先利用theta2跟theta3 再推算theta4與5。得到的結果再放在theta的格子上，就完成四跟五的齒輪囓合
 
 第十七週心得 :  2D鍊條 : http://40023234b-40023234.rhcloud.com/  首先使用solvespace分析鏈條 再藉由分析所得出的數據畫出 然後再更改為可調式參數
 
@@ -338,11 +338,16 @@ http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_1 (新)
 第十七週學期成果 : 
 
 ![](http://i.imgur.com/aF9qZzn.png)
+
+
+
 鏈輪任務 : http://python3-cadp13bg8.rhcloud.com/ag7_40123227/ag7_40123227_2
 
 
 
 ![](http://i.imgur.com/8pkDEZj.png)
+
+
 
 3D齒輪試繪 : https://cad.onshape.com/documents/27fec51d027c23793c146f50/w/7e0656ca8cc33f9e03ad99cd/e/2afc15dc30dada0fd05c26ea
 
