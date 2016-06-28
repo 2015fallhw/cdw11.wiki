@@ -48,8 +48,6 @@ https://cad.onshape.com/documents/a0cb0b9f462d8a4256e9915b/w/1f52b144fe0a6e7adbb
 <br/>
 <br/>
 <br/>
-<br/>
-<br/>
 組員 : 
 40323211
 <br/>
