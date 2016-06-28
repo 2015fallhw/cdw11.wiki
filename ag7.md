@@ -225,6 +225,8 @@ _________________________________________________________________
 
 個人Openshift網址 : http://python3-40123216.rhcloud.com/
 
+期末網誌 : http://2016springag7-cadp13bg8.rhcloud.com/static/blog/40123216-qi-mo-bao-gao.html
+
 ![](http://i.imgur.com/fPfcnNr.png)
 
 ![](http://i.imgur.com/YOrYt67.jpg)
