@@ -220,13 +220,20 @@ http://ag1finalreport-40323106.rhcloud.com//static/blog/40323146-qi-mo-bao-gao.h
 40323148
 
 2D 繪圖：
+http://181-40323148.rhcloud.com/ag1/gear
+
 
 組別 github 倉儲：
+https://github.com/40323105/2016springcd_aG1
 
 個人 github 倉儲：
-
+ttps://github.com/40323148/cdw11
 個人 github 網頁：(對應個人 openshift 網頁)
-
+http://40323148-40323148.rhcloud.com/static/blog/
 個人其他連結：
-
+組別(備份用)
+http://ag1finalreport-40323148.rhcloud.com//static/blog/40323148-zong-zheng-li.html
+3D齒輪組合
+https://cad.onshape.com/documents/e2c4fc56f30f9d95e2f1d64f/w/1d3af589c594e9ac8f919b4e/e/0e2dd910a5ee026e153f7244
+自評分數：70
 ----------------------------------------
