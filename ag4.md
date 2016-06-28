@@ -86,7 +86,7 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
 個人 github 倉儲:https://github.com/40323138-1/cdw11
 
 解決衝突:多次解決,最後一次http://imgur.com/XpFeOXF 
-40323247 分組地方分別打bg11. bg13  bg15 語法又錯誤 ,導致網頁至錯誤,放假了身邊近端環境無法解絕
+40323247 分組地方分別打bg11. bg13  bg15 語法又錯誤 ,導致網頁至錯誤,放假身邊近端壞掉環境無法幫忙解決
 
 自評:80
 
