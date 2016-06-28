@@ -105,7 +105,7 @@ Onshape 小組協同 3D 正齒輪:https://cad.onshape.com/documents/d2313bbf0f98
 
 2D鍊條立直: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-2dlian-tiao-li-zhi.html
 
-創造2D齒輪: http://cdw11-ag100.rhcloud.com/static/blog/40123156-chuang-zao-2dchi-lun.html
+創造2D齒輪: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-2dchi-lun.html
 
 創造3D齒輪: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-3dchi-lun.html
 
