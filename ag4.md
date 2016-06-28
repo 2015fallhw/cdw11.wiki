@@ -96,6 +96,8 @@ https://cad.onshape.com/documents/37e915cf4aee035da1cf5ddb/w/cb62ad9df02ae7feca2
  http://cdw2-nfu40323144.rhcloud.com/ag4_40323144task3/task3
  http://cdw2-nfu40323144.rhcloud.com/ag4/task1
 
+第十七周期末報告: http://g4cdw17-40323136.rhcloud.com/static/blog/40323144-cdw17-bao-gao.html
+
 組別 github 倉儲:  https://github.com/40323130/2016springcd_aG4.git
 
 個人 github 倉儲:
