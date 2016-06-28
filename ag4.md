@@ -68,7 +68,8 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
  http://cdw17-40323138.rhcloud.com/a40323138/gears
 
 鏈條組合:http://cdw17-40323138.rhcloud.com/a40323138/eighteenthirty
-        http://cdw17-40323138.rhcloud.com/a403231381/eighteenthirty
+        
+http://cdw17-40323138.rhcloud.com/a403231381/eighteenthirty
 
 2 個 3D製圖同齒齒輪 :
 
