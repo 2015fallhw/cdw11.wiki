@@ -151,13 +151,23 @@ final 3D:https://cad.onshape.com/documents/42eab5ffc617e5b56073f8f7/w/584101c4d0
 
 cdw11:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw11-bao-gao.html
 
+cdw11自評:70分
+
 cdw13:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw13-bao-gao.html
+
+cdw13自評:70分
 
 cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw14-bao-gao.html
 
+cdw14自評:70分
+
 cdw17:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123235-cdw17-bao-gao.html
 
+cdw17自評:70分
+
 final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123235-final-bao-gao.html
+
+final自評:80分
 
 
 ---------------------------------------
