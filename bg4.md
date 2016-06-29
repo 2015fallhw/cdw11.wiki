@@ -57,9 +57,9 @@ https://cad.onshape.com/documents/6c383a4c0aed261844f6f274/w/9ac3b1a78bbc7db08d3
 
 個人 github pages 網頁:
 
-1. cdW11 : https://40323203.github.io/2016springcd_bG4/static/blog/40323202-cdw11-bao-gao.html
-2. cdW13: https://40323203.github.io/2016springcd_bG4/static/blog/40323202-cdw13-bao-gao.html
-3. cdW15期末報告: https://40323203.github.io/2016springcd_bG4/static/blog/40323202-qi-mo-bao-gao.html
+1. cdW11 : http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw11-bao-gao.html
+2. cdW13: http://cdw11-40323203.rhcloud.com/static/blog/40323202-cdw13-bao-gao.html
+3. cdW15期末報告: http://cdw11-40323203.rhcloud.com/static/blog/40323202-qi-mo-bao-gao.html
 
 3D齒輪繪製(Onshape)：
 
