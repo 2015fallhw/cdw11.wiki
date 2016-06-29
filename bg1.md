@@ -107,11 +107,17 @@ Onshape 小組協同 3D 正齒輪:https://cad.onshape.com/documents/d2313bbf0f98
 ---------------------------------------
 40123156
 
-創造2D鍊條: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-2dlian-tiao.html
+創造2D鍊條: http://cdw11-ag100.rhcloud.com/static/blog/40123156-chuang-zao-2dlian-tiao.html
 
-創造2D齒輪: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-2dchi-lun.html
+(備份: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-2dlian-tiao.html )
 
-創造3D齒輪: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-3dchi-lun.html
+創造2D齒輪: http://cdw11-ag100.rhcloud.com/static/blog/40123156-chuang-zao-2dchi-lun.html
+
+(備份: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-2dchi-lun.html )
+
+創造3D齒輪: http://cdw11-ag100.rhcloud.com/static/blog/40123156-chuang-zao-3dchi-lun.html
+
+(備份: http://cdw2bg1-40123156.rhcloud.com/static/blog/40123156-chuang-zao-3dchi-lun.html )
 
 
 
