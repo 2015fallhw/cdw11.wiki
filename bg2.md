@@ -152,7 +152,7 @@ http://40123235bg2-cadp13ag35.rhcloud.com/b40123232_1/fivegear
 
 個人 github 倉儲: https://github.com/40123232-1/cdw11-bg2
 
-個人 github pages 網頁: 
+個人 github pages 網頁: http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/tags.html
 
 個人其他連結:
 
