@@ -29,16 +29,19 @@
 
 2D 繪圖:http://imgur.com/ZqkAgHE
 
+http://i.imgur.com/BOnioHB.png
+
+http://i.imgur.com/QJeS618.png
+
+http://i.imgur.com/RNVTEce.png
+
 組別 github 倉儲:http://cdw11-ag100.rhcloud.com/static/blog/category/ag5.html
 
 個人 github 倉儲:https://github.com/pkluke22
 
 個人 pelican 網誌:http://cdw11-ag100.rhcloud.com/static/blog/40323116-cdw17-bao-gao.html
 
-個人其他連結:https://github.com/pkluke22/2dW14(2D) 
-http://i.imgur.com/BOnioHB.png
-http://i.imgur.com/QJeS618.png
-http://i.imgur.com/RNVTEce.png
+個人其他連結:
 
 3D同大小:https://cad.onshape.com/documents/8ed08345d77951b6a01d3ee2/w/ee09b2abd42052a484b16be2/e/72ecef8940005778912ab975(3D)
 
