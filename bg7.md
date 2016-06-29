@@ -86,3 +86,25 @@ https://cad.onshape.com/documents/7ea9977644482f3fdcb9a278/w/e4c4614b27dd029fae8
 <br/>
 網際 3D 正齒輪傳動模擬 (一) 心得 : 
 http://cdw11-40323254.rhcloud.com/static/blog/40323254-cdw11-wang-ji-3d-zheng-chi-lun-chuan-dong-mo-ni-yi.html
+
+***
+組員 : 
+40323256
+
+個人倉儲: https://github.com/starstarchen/40323256_cdw11
+<br/>
+<br/>
+自行車傳動 2D 鏈條繪圖:
+file:///Y:/add/40323256_cdw11/2D
+<br/>
+<br/>
+網際 2D 正齒輪傳動囓合繪圖:
+file:///Y:/add/40323256_cdw11/gear
+<br/>
+<br/>
+網際 3D 正齒輪傳動模擬 : 
+https://cad.onshape.com/documents/35973e4d8bb3e81632d6aad2/w/d9cf2f8b2367b8cf294d90fb/e/aadb86df4838a1a62177a880
+<br/>
+<br/>
+W18齒輪:
+https://cad.onshape.com/documents/d5039cf8952486856013b222/w/4b8155b292de951e3d89ace9/e/8094e1b8d5057262856b2969
