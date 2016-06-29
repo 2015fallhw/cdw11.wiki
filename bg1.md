@@ -188,11 +188,15 @@ https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea3
 近端報告顯示圖:1. http://imgur.com/E3vw3ld.jpg
              2. http://imgur.com/WNLUYsd.jpg
 
-期末專案3D: https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
+期末專案:
 
+2D期末繪圖: http://2016springcdbg1-40123134.rhcloud.com/bg1_40123131/2D
+
+2D期末繪圖 報告: http://2016springcdbg1-40123134.rhcloud.com/static/blog/40123131-2dqi-mo-zhuan-an.html
+
+Onshape 小組協同 3D 正齒輪: https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
 
 個人 OpenShift 連結: http://python-40123131.rhcloud.com/
-
 
 
 ---------------------------------------
