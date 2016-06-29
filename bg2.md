@@ -44,7 +44,9 @@ github
 
 2D 齒輪 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214_1/fivegear
 
-3D組合圖:https://cad.onshape.com/documents/f4e2b46552e7c255bb8f4995/w/1576a0c0b3d5cd2cf64f73f7/e/7e332d2f38be708565c670f8
+3D齒輪 組合圖:
+https://cad.onshape.com/documents/f4e2b46552e7c255bb8f4995/w/1576a0c0b3d5cd2cf64f73f7/e/7e332d2f38be708565c670f8
+
 
 個人 github 倉儲:https://github.com/40123214/cdw11-bg2
 
