@@ -184,7 +184,7 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 [學號：40123250]
 
-
+[期末報告-詳盡內容在Wiki]:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/index.html
 
 [一.各人倉儲及網頁]：
 
@@ -328,12 +328,14 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 
 步驟一.
 
+點選Create建立新檔。
 
 ![](http://i.imgur.com/h6VHfn5.png)
 
 
 步驟二.
 
+點選Public並在Document name輸入欲建立檔名。
 
 ![](http://i.imgur.com/BAwDp8j.png)
 
