@@ -180,13 +180,13 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-姓名：鄭宇成
+[姓名：鄭宇成]
 
-學號：40123250
+[學號：40123250]
 
 
 
-一.各人倉儲及網頁：
+[一.各人倉儲及網頁]：
 
 1.個人 github 倉儲:https://github.com/40123250/cdw11
 
@@ -194,9 +194,11 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 3.個人 github pages 網頁:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao.html
 
-4.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
+4.個人OpenShift:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/index.html
 
-5.OnShape作業:
+5.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
+
+6.OnShape作業:
 
 (1)Week18-Gear-T40：https://cad.onshape.com/documents/06bb4617a2a3bccb719a958e/w/82eaa4c9e3369a854a3bd25b/e/1b358a091b54fbf2c768752f
 
@@ -218,7 +220,7 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391dfaea91/e/70e0ab08d3abc3089d8c180e
 
 
-6.週期網誌:
+7.週期網誌:
 
 
 (1)Week11網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
@@ -232,7 +234,7 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 (5)BG3網誌:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/index.html
 
 
-二.成果列表及心得
+[二.成果列表及心得]
 
 (一)直立式鍊條作業:
 
@@ -302,9 +304,7 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 
 ![](http://i.imgur.com/Tdlf8dk.png)
 
-  在2016/06/16星期四那天完成近端2D齒輪嚙合
-
-
+  
 
 
 (三)WEEK18 3D齒輪嚙合
