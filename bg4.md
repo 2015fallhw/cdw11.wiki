@@ -53,11 +53,7 @@ https://cad.onshape.com/documents/6c383a4c0aed261844f6f274/w/9ac3b1a78bbc7db08d3
 
 40323202
 
-2D 繪圖:
-
 組別 github 倉儲 : https://github.com/40323203/bg4_cdw11
-
-個人 github 倉儲:
 
 個人 github pages 網頁:
 
