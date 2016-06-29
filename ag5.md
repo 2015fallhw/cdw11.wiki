@@ -28,9 +28,9 @@
 
 自評65
 
-2D 繪圖:http://imgur.com/ZqkAgHE
+2D 繪圖(齒輪1):http://imgur.com/ZqkAgHE
 
-http://i.imgur.com/BOnioHB.png
+齒輪2 http://i.imgur.com/BOnioHB.png
 
 2D繪圖(左18又30):http://i.imgur.com/QJeS618.png
 
