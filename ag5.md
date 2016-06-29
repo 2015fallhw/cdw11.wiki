@@ -47,6 +47,7 @@ http://i.imgur.com/RNVTEce.png
 
 3D不同大 https://cad.onshape.com/documents/db28ab6a13f13fddf8bac700/w/ca90c772fdd159286ccf43c5/e/04629e1f921a67c1215abaf1
 
+3D4齒輪https://cad.onshape.com/documents/0a23f808e32ea7e6c2cb562b/w/57aa8cdb1c30c98528c5213e/e/73331f7723bc314d945faca8
 ***
 40123145
 
