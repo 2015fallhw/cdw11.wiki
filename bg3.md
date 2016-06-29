@@ -196,7 +196,29 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 4.個人OnShape:https://cad.onshape.com/documents?filter=recently-opened&column=modifiedAt&order=desc&viewMode=0
 
-5.週期網誌:
+5.OnShape作業:
+
+(1)Week18-Gear-T40：https://cad.onshape.com/documents/06bb4617a2a3bccb719a958e/w/82eaa4c9e3369a854a3bd25b/e/1b358a091b54fbf2c768752f
+
+
+(2)Week18-Gear-T20：https://cad.onshape.com/documents/1c072db6be529460c0b57256/w/fe1f19748da138137cc76bd0/e/435177087ea2c7a67c3f6478
+
+
+(3)Week18-組合:
+https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee2088fa3/e/3d52bff29b5147033f7542c6
+
+
+(4)Week17-Gear-T19：https://cad.onshape.com/documents/e2ec7e260be54af3b8b0e162/w/f51509107f7ccae759066f2f/e/63c37860dc5702ba4b54da8f
+
+
+(5)Week17-Gear-T23：https://cad.onshape.com/documents/d9a0c4ae252342946a184652/w/b4abe688a68a86f12036d342/e/5ca5815ba792afb11a797fe9
+
+
+(6)Week17-組合:
+https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391dfaea91/e/70e0ab08d3abc3089d8c180e
+
+
+6.週期網誌:
 
 
 (1)Week11網誌:http://cdw11-ag100.rhcloud.com/static/blog/40123250-cdw11-bao-gao-1.html
