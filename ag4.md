@@ -2,11 +2,11 @@
 
 第十一週心得 :https://github.com/2015fallhw/cdw11/blob/master/static/content/a/g4/40323109-20160507.md
      
-2D 繪圖:
+2D 繪圖:http://g4cdw18-40323138.rhcloud.com/ag4_1/gears09
 
 組別 github 倉儲:https://github.com/40323130/2016springcd_aG4
 
-個人 github 倉儲:
+個人 github 倉儲:https://github.com/40323109/cdw11
 
 個人其他連結:
 
