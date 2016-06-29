@@ -27,12 +27,19 @@ github
 心得
 
 * cdw11  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw11-bao-gao.html
+
 cdw11自評:70分
+
 * cdw13  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw13-bao-gao.html
+
 cdw13自評:70分
+
 * cdw14  http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123202-cdw14-bao-gao.html
+
 cdw14自評:70分
+
 * 期末  http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123202-cdw18bao-gao.html
+
 期末自評:75分
 
 
