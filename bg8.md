@@ -52,11 +52,11 @@ https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca34
 
 組別 github 倉儲: https://github.com/tsrnnash/bg8-cdw11
 
-w11:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdw11-bao-gao.html
+w11心得:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdw11-bao-gao.html
 
-w13:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdw13-bao-gao.html
+w13心得:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdw13-bao-gao.html
 
-期末報告:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdwqi-mo-bao-gao.html
+期末報告心得:http://cdw11-40323200.rhcloud.com/static/blog/40323226-cdwqi-mo-bao-gao.html
 
 onshape19齒:
 https://cad.onshape.com/documents/3318d0e2223f46eaf5e01270/w/26e223a77291816ca348ced8/e/702218e5734804f728922724
