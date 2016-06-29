@@ -142,14 +142,14 @@ https://cad.onshape.com/documents/576a9868e4b0333fbdf5ab99/w/0c443d23320afd0c627
 
 個人 Github Page 網頁:
 
-2D期末繪圖:
+2D期末繪圖:http://2016springcdbg1-40123134.rhcloud.com/bg1/circle
 
-2D期末繪圖心得:
+2D期末繪圖心得:http://2016springcdbg1-40123134.rhcloud.com/static/blog/40123133-2dqi-mo-hui-tu-zhuan-an.html
 
 Onshape 小組協同 3D 正齒輪:
 https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
 
-期末心得:
+期末心得:http://2016springcdbg1-40123134.rhcloud.com/static/blog/40123133-qi-mo-xin-de.html
 
 
 
