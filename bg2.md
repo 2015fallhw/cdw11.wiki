@@ -40,8 +40,8 @@ github
 
 40123214
 
-2D 齒輪 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214/eighteenthirty
-            http://40123235bg2-cadp13ag35.rhcloud.com/b40123214_1/fivegear
+2D 鍊條 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214/eighteenthirty
+2D 齒輪 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214_1/fivegear
 
 個人 github 倉儲:https://github.com/40123214/cdw11-bg2
 
