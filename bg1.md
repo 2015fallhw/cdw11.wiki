@@ -99,16 +99,15 @@ https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea3
 
 網際 3D 正齒輪傳動報告:http://python-40123126.rhcloud.com/static/blog/40123126-onshape-3dchi-lun-bao-gao.html
 
-期末報告:file:///Y:/tmp/2016springcdbg1/static/blog/40123126-qi-mo-bao-gao.html
+期末心得:file:///Y:/tmp/2016springcdbg1/static/blog/40123126-qi-mo-bao-gao.html
 
 期末專案連結:
-Onshape 小組協同 3D 正齒輪:https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
 
 2D幾何繪圖:http://2016springcdbg1-40123134.rhcloud.com/bg1_40123126/face
 
 2D幾何繪圖報告:file:///Y:/tmp/2016springcdbg1/static/blog/40123126-qi-mo-zhuan-an-bao-gao.html
 
-
+Onshape 小組協同 3D 正齒輪:https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea36314f/e/20f765202658d1143b5950ab
 
 ---------------------------------------
 40123156
