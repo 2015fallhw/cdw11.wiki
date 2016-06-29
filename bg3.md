@@ -184,7 +184,7 @@ https://cad.onshape.com/documents/a47987e8113685db5b0a1722/w/60c9aee39f617d2ee20
 
 [學號：40123250]
 
-[期末報告詳盡內容在Wiki]:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/index.html
+期末報告詳盡內容在Wiki:http://2016g3spring-cadp40123250.rhcloud.com/static/blog/index.html
 
 [一.各人倉儲及網頁]：
 
