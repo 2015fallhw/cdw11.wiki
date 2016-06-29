@@ -1,8 +1,24 @@
 組長:40323109
 
 第十一週心得 :https://github.com/2015fallhw/cdw11/blob/master/static/content/a/g4/40323109-20160507.md
-     
-2D 繪圖:http://g4cdw18-40323138.rhcloud.com/ag4_1/gears09
+
+第十七周期末:   http://g4cdw17-40323136.rhcloud.com/static/blog/40323109-cdw17-bao-gao.html
+
+2D 繪圖:
+齒輪
+
+http://g4cdw18-40323138.rhcloud.com/ag4_1/gears09
+
+鍊條
+
+橫式 http://cdw17-40323138.rhcloud.com/a40323138/eighteenthirty
+
+直式http://cdw17-40323138.rhcloud.com/a403231381/eighteenthirty
+3d ONSHAPE
+
+2個齒輪:https://cad.onshape.com/documents/c68c5f0bfd3e9ca18b53ee84/w/9b2f4941548d778208efff66/e/19933cbe837f376946f8f6f2
+
+4個齒輪:https://cad.onshape.com/documents/f0aba2aed557d51c451158fb/w/da2f3fba80693a0f8530a405/e/d03c61c47f81a93b83976f85
 
 組別 github 倉儲:https://github.com/40323130/2016springcd_aG4
 
