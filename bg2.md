@@ -58,13 +58,19 @@ github
 
 cdw11:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw11-bao-gao.html
 
+cdw11自評:65分
+
 cdw13:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw13-bao-gao.html
+
+cdw13自評:65分
 
 cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw14-bao-gao.html
 
+cdw14自評:65分
+
 期末:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123214-final-bao-gao.html
 
-
+期末自評:70分
 
 
 ---------------------------------------
@@ -83,11 +89,19 @@ http://40123235bg2-cadp13ag35.rhcloud.com/b40123217_1/fourgear
 
 cdw11:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123217-cdw11-bao-gao.html
 
+cdw11自評:65分
+
 cdw13:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123217-cdw13-bao-gao.html
+
+cdw13自評:65分
 
 cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123217-cdw14-bao-gao.html
 
+cdw14自評:65分
+
 final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123217-final-bao-gao.html
+
+期末自評:70分
 
 ---------------------------------------
 40123226
@@ -105,11 +119,19 @@ http://40123235bg2-cadp13ag35.rhcloud.com/b40123226_1/fourgear
 
 cdw11:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123226-cdw11-bao-gao.html
 
+cdw11自評:65分
+
 cdw13:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123226-cdw13-bao-gao.html
+
+cdw13自評:65分
 
 cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123226-cdw14-bao-gao.html
 
+cdw14自評:65分
+
 final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123226-final-bao-gao.html
+
+期末自評:70分
 
 ---------------------------------------
 40123232
