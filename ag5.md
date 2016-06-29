@@ -33,8 +33,9 @@ http://i.imgur.com/BOnioHB.png
 
 2D繪圖(左18又30):http://i.imgur.com/QJeS618.png
 
+2D繪圖(上30下18):http://i.imgur.com/RNVTEce.png
 
-http://i.imgur.com/RNVTEce.png
+
 
 組別 github 倉儲:http://cdw11-ag100.rhcloud.com/static/blog/category/ag5.html
 
