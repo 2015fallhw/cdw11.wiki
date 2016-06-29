@@ -40,14 +40,16 @@ github
 
 40123214
 
-2D 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214/eighteenthirty
+2D 齒輪 繪圖:http://40123235bg2-cadp13ag35.rhcloud.com/b40123214/eighteenthirty
 http://40123235bg2-cadp13ag35.rhcloud.com/b40123214_1/fivegear
 
-個人 github 倉儲: https://github.com/40123214/cdw11-bg2
+個人 github 倉儲:https://github.com/40123214/cdw11-bg2
 
-個人 github pages 網頁: 
+個人 github pages 網頁:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/tags.html
+
 
 個人其他連結
+齒輪 3D: https://cad.onshape.com/documents/752241c705c126bd73e51a90/w/279978c7a4a80d8705d9544f/e/749f66fcf8934ea8d4d55ea7
 
 心得:
 
@@ -57,9 +59,10 @@ cdw13:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw13-bao-g
 
 cdw14:http://40123235bg2-cadp13ag35.rhcloud.com/static/blog/40123214-cdw14-bao-gao.html
 
-final:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123214-final-bao-gao.html
+期末:http://2016springcd-cadp13ag35.rhcloud.com/static/blog/40123214-final-bao-gao.html
 
-個人網頁：
+
+
 
 ---------------------------------------
 40123217
