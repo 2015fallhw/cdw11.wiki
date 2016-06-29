@@ -62,9 +62,15 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
           http://task-40323136.rhcloud.com/ag4_40323136bacd/bacd
           http://task-40323136.rhcloud.com/ag4_40323136task3/task3
 
-第十七周期末報告: http://g4cdw17-40323136.rhcloud.com/static/blog/40323136-cdw17-bao-gao.html
+第十七周期末報告: 
+          http://g4cdw17-40323136.rhcloud.com/static/blog/40323136-cdw17-bao-gao.html
 
-2D 繪圖:
+2D 繪圖:  
+          http://g4cdw18-40323138.rhcloud.com/ag4_1/gears36
+
+2D鍊條:  
+           http://cdw17-40323138.rhcloud.com/a40323138/eighteenthirty
+           http://cdw17-40323138.rhcloud.com/a403231381/eighteenthirty
 
 組別 github 倉儲: https://github.com/40323130/2016springcd_aG4
 
@@ -73,6 +79,8 @@ https://cad.onshape.com/documents/88f63668fcc867379d593b27/w/1e42913b91b4da1622b
 個人其他連結:
 
 3D齒輪繪圖:
+           https://cad.onshape.com/documents/fdcfec19ec926b1d4b965aee/w/194705714ff6c6488b5422c4/e/cea4afbc088af5c465d386f5
+
 
 自評:65
 
