@@ -166,7 +166,7 @@ https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea3
 
 2D 鏈條繪圖 報告: http://python-40123131.rhcloud.com/static/blog/40123131-2dlian-tiao-bao-gao.html
 
-近端報告顯示圖:1. http://imgur.com/08TtENo.jpg  遠端暫且有問題，先附近端圖表示
+近端報告顯示圖:1. http://imgur.com/08TtENo.jpg 
             
 2D 正齒輪傳動囓合繪圖 繪圖: http://python-40123131.rhcloud.com/bg1/test_gear
 
@@ -178,7 +178,7 @@ https://cad.onshape.com/documents/d2313bbf0f98b86adf127cf3/w/0eabb3a3f39ee11fea3
 
 網際 3D 正齒輪傳動模擬: https://cad.onshape.com/documents/1e81b9bdc3a50a35a4c1fcba/w/319a936eb7912f085e8940a5/e/5fe06ec27e364d0b056d014a
 
-3D 正齒輪傳動模擬 報告:
+3D 正齒輪傳動模擬 報告: http://python-40123131.rhcloud.com/static/blog/40123131-3dchi-lun-bao-gao.html
 
 近端報告顯示圖:1. http://imgur.com/E3vw3ld.jpg
              2. http://imgur.com/WNLUYsd.jpg
