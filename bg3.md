@@ -342,24 +342,28 @@ https://cad.onshape.com/documents/5f479feb60b6179d86b297bb/w/fc32029ad9730a391df
 
 步驟三.
 
+點選"+"號呼叫零件。
 
 ![](http://i.imgur.com/0HEBZ7e.png)
 
 
 步驟四.
 
+點選FeaturScript samples。
 
 ![](http://i.imgur.com/SxBdwvc.png)
 
 
 步驟五.
 
+點選FeaturScript Spur Gear呼叫齒輪。
 
 ![](http://i.imgur.com/G3I7Mp5.png)
 
 
 步驟六.
 
+點選"+"號旁的"SG"，會跳出一視窗來設定齒輪參數，並點選前視圖建立齒輪。
 
 ![](http://i.imgur.com/O9BrQfF.png)
 
